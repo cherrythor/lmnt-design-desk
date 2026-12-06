@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03",
+  "checked": "2026-12-07",
   "target": {
     "global": 41,
     "asia": 27
@@ -155,6 +155,120 @@
   ],
   "projects": [
     {
+      "id": "sdl-sigma",
+      "studio": "sdl",
+      "brand": "Sigma",
+      "title": "Sigma",
+      "url": "https://www.stockholmdesignlab.se/work/sigma",
+      "date": {
+        "published": "2025",
+        "basis": "SDL project page (\"Launched globally early 2025\")",
+        "press": []
+      },
+      "sum": {
+        "en": "A full rebrand for the family-owned Japanese lens and camera maker, from a new sigma symbol and custom type to packaging, characters and spaces.",
+        "ko": "가족 경영 일본 렌즈·카메라 제조사 시그마의 전면 리브랜딩. 새 시그마 심벌과 전용 서체부터 패키지, 캐릭터, 공간까지 아울렀다."
+      },
+      "context": {
+        "en": "Sigma, founded in 1961 and still making its lenses in-house at its factory in Aizu, Japan, asked Stockholm Design Lab to rebuild its brand strategy and identity. The work spans visual identity, typography, photography, illustration, packaging, spatial design and launch campaigns, and the identity launched globally in early 2025.",
+        "ko": "1961년 창업해 지금도 일본 아이즈 공장에서 렌즈를 직접 생산하는 시그마가 스톡홀름 디자인 랩에 브랜드 전략과 아이덴티티 재구축을 맡겼다. 비주얼 아이덴티티, 타이포그래피, 사진, 일러스트, 패키지, 공간 디자인, 런칭 캠페인까지 다뤘고, 2025년 초 전 세계에 공개됐다."
+      },
+      "decisions": [
+        {
+          "en": "Logo: the sigma character returns as the brand signifier in an updated geometric symbol, with the circle appearing twice as a nod to the lens.",
+          "ko": "로고: 시그마 문자를 기하학적 심벌로 다시 브랜드의 중심에 세우고, 원을 두 번 써 렌즈를 연상시켰다."
+        },
+        {
+          "en": "Custom typefaces Sigma Sans and Sigma Serif; the serif is a semi-serif built on the same letterform geometry as the sans.",
+          "ko": "전용 서체 시그마 산스와 시그마 세리프. 세리프는 산스와 같은 글자 구조를 바탕으로 한 세미 세리프다."
+        },
+        {
+          "en": "Subdued colours and tactile materials add a natural softness against the sharpness of the engineered products.",
+          "ko": "차분한 색과 촉감 있는 소재로, 정밀하게 설계된 제품의 날카로움에 자연스러운 부드러움을 더했다."
+        },
+        {
+          "en": "Packaging combines Japanese craft paper with premium printing, carrying the colour system and typography through to manuals and warranties.",
+          "ko": "패키지는 일본 크라프트지에 고급 인쇄를 더했고, 색 체계와 타이포그래피를 설명서·보증서까지 이어갔다."
+        },
+        {
+          "en": "Support characters 'Light and Shadow', drawn by comic artist nerunodaisuki, guide customers through Sigma's services.",
+          "ko": "만화가 nerunodaisuki가 그린 캐릭터 '빛과 그림자'가 고객 지원 서비스를 안내한다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/6uvtz1ot/production/e3db9594f9daee2258409ee6963acbe4319fc6b1-2000x1252.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/347576437796d13f3feea5278ecc1fde029ee1ab-6966x4670.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/86bb17b4fd33e53f1c8771f2c6b2eb5c3e736075-3840x2160.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/f5aa9a82cdda0165adc7e4f912956bf630046ab3-2160x2160.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/876a1117a15d94c395c57d9d2e3930ec722c2fb4-3840x2160.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/7e59ebdc55e3a2c3aa911ac68d92475384882008-2160x2700.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/a4d58fe0da90065408cb01db90b100cb4d9cefaa-3840x2160.png"
+      ],
+      "video": {
+        "type": "mp4",
+        "src": "https://stream.mux.com/W301I1JWTDLd5JaypRRTPVRSZLDS00g5PeXbfxTSnpVvM/low.mp4"
+      },
+      "embed": false,
+      "lang": "en",
+      "headline": "The art of engineering. Engineering for art.",
+      "headlineLang": "en"
+    },
+    {
+      "id": "koto-amazon",
+      "studio": "koto",
+      "brand": "Amazon",
+      "title": "Amazon",
+      "url": "https://koto.com/projects/amazon",
+      "date": {
+        "published": "2025",
+        "basis": "Koto project page (Marketplaces, 2025)",
+        "press": []
+      },
+      "sum": {
+        "en": "An 18-month global brand transformation unifying Amazon across 15 markets and 50+ sub-brands with a deeper smile, one orange and an evolved typeface.",
+        "ko": "15개 시장, 50여 개 하위 브랜드를 하나로 묶은 18개월간의 아마존 글로벌 브랜드 전환. 더 깊어진 스마일, 하나의 오렌지, 다듬은 전용 서체가 핵심이다."
+      },
+      "context": {
+        "en": "Over 18 months Koto reworked Amazon's brand across more than 15 marketplaces and over 50 sub-brands, with the stated goal \"to make Amazon feel unified again.\" The system covers the parent and retail brand plus Prime, Grocery, Devices and Health.",
+        "ko": "코토는 18개월에 걸쳐 15개 이상 시장과 50개 넘는 하위 브랜드에 걸친 아마존 브랜드를 다시 정비했다. 목표는 '아마존이 다시 하나로 느껴지게 하는 것'. 모회사·리테일 브랜드와 프라임, 그로서리, 디바이스, 헬스까지 포괄한다."
+      },
+      "decisions": [
+        {
+          "en": "Logo: the update puts less emphasis on the arrow and more on a deeper, more emphatic smile.",
+          "ko": "로고: 화살표보다 더 깊고 뚜렷한 스마일에 무게를 뒀다."
+        },
+        {
+          "en": "Colour: the many oranges across the brand are unified into a single 'Smile Orange'.",
+          "ko": "색: 브랜드 곳곳에 흩어진 여러 오렌지를 하나의 '스마일 오렌지'로 통일했다."
+        },
+        {
+          "en": "Typeface: Ember Modern, an evolved custom family supporting 364 languages.",
+          "ko": "서체: 364개 언어를 지원하도록 발전시킨 전용 서체 Ember Modern."
+        },
+        {
+          "en": "Architecture: sub-brands are organised into like-minded groups called 'cohorts', backed by a logotype system and an icon system.",
+          "ko": "브랜드 구조: 하위 브랜드를 성격이 비슷한 '코호트'로 묶고, 로고타입 시스템과 아이콘 시스템으로 뒷받침했다."
+        },
+        {
+          "en": "Applications run from boxes, tape and delivery vans to app icons, billboards and Kindle.",
+          "ko": "적용 범위는 상자·테이프·배송 밴부터 앱 아이콘, 옥외광고, 킨들까지 이른다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/sbsn7wuy/production/1215e875c046471acbe2215915a85be376b7583e-3840x2160.jpg",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/2e3c223ecff0216d7799e6614932457c9dd90774-2160x1296.jpg",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/ff5375ea7c8edfedb90ab112fefa6bf81167a691-2160x1296.jpg",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/95f5f61206ecc96e373f53336f3ef5514fcffa0c-2160x2700.jpg",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/a393c3793e9637b3a1ad2467b07684bd1b6a8277-3840x2160.jpg",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/4690f138bb51412422ce5eb8b819b4b909448b19-2160x2700.jpg",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/c67dcdd12d0b3e4d9bf8e2d61b44cf7c6eecd636-3840x2160.jpg"
+      ],
+      "embed": false,
+      "lang": "en",
+      "headline": "Global brand transformation",
+      "headlineLang": "en"
+    },
+    {
       "id": "pentagram-seeing-red-overdrawn-antalya",
       "studio": "pentagram",
       "brand": "Ackroyd & Harvey · COP31",
@@ -259,65 +373,6 @@
       "embed": true,
       "lang": "en",
       "headline": "Drawing from the source to carry queer art forward",
-      "headlineLang": "en"
-    },
-    {
-      "id": "koto-franki",
-      "studio": "koto",
-      "brand": "Franki",
-      "title": "Franki",
-      "url": "https://koto.com/projects/franki",
-      "date": {
-        "published": null,
-        "basis": "Koto project page shows no date; press date below",
-        "press": [
-          {
-            "outlet": "Transform",
-            "date": "2026-08-10",
-            "url": "https://www.transformmagazine.net/articles/2026/koto-crafts-new-franki-identity-based-on-the-joy-of-restaurant-discovery/"
-          }
-        ]
-      },
-      "sum": {
-        "en": "“Making Time Dance”: a curious character symbol and a jester’s voice turn a restaurant app into a community-led guide.",
-        "ko": "‘Making Time Dance’. 호기심 많은 캐릭터 심볼과 광대(Jester)의 말투로 맛집 앱을 커뮤니티가 이끄는 가이드로 바꿨다."
-      },
-      "context": {
-        "en": "Restaurant recommendations are dominated by star ratings and strangers’ reviews, so choices often disappoint. Franki answers with video recommendations from real people, ranked by relevance rather than popularity. Koto repositioned it from a discovery tool to a community platform, launched alongside the Franki Social Club.",
-        "ko": "맛집 추천은 별점과 낯선 사람의 리뷰에 좌우되고, 그래서 실망하기 쉽다. 프랭키는 인기 대신 관련성을 기준으로 실제 사람들의 영상 추천을 보여 준다. 코토는 프랭키를 탐색 도구에서 커뮤니티 플랫폼으로 재정의했고, 리브랜드는 ‘Franki Social Club’과 함께 출시됐다."
-      },
-      "decisions": [
-        {
-          "en": "Strategy: “Making Time Dance” — Franki exists to help people spend their time well.",
-          "ko": "전략: ‘Making Time Dance’. 프랭키의 역할은 사람들이 시간을 잘 쓰게 돕는 것이다."
-        },
-        {
-          "en": "Identity built around “the insider’s guide”: a character symbol that is alert, curious and always looking for what’s next.",
-          "ko": "‘인사이더의 가이드’라는 아이디어 아래, 늘 깨어 있고 호기심 많으며 다음을 찾는 캐릭터 심볼을 중심에 뒀다."
-        },
-        {
-          "en": "Motion drives the system across typography, UI and content.",
-          "ko": "모션이 타이포그래피·UI·콘텐츠 전반의 시스템을 이끈다."
-        },
-        {
-          "en": "Voice follows the Jester archetype, swapping exclusivity and expertise for warmth, wit and honesty.",
-          "ko": "브랜드 보이스는 광대(Jester) 원형을 따른다. 배타성과 전문가 티 대신 따뜻함·재치·솔직함을 택했다."
-        },
-        {
-          "en": "A video-first app puts real people and places up front; Franki Social Club rewards creators and diners for good recommendations.",
-          "ko": "영상 중심 앱이 실제 사람과 장소를 앞세우고, Franki Social Club은 좋은 추천을 한 크리에이터와 손님에게 보상한다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/sbsn7wuy/production/6767755f1548ea57f85d1cff76be8fa3d16fc5e2-3840x2160.png",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/01f5347634b66fd8862e9800d1678690a0c7f200-1900x2376.png",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/625ef912790732ddb2ab70f17a9df8caaa8cd90f-3840x2160.png",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/c744f4ff35ff9029cbf3b407cbf8003d973be880-3840x2160.png",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/3ef0f23e6938bdba100745e4dae50cd492b1dc9a-3840x2160.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Life's too short to waste on a bad meal",
       "headlineLang": "en"
     },
     {
@@ -3696,59 +3751,6 @@
         "type": "mp4",
         "src": "https://stream.mux.com/m3sPeLkV6agGyPs024Eb8IvbO2rVcG14eCyeGsHIf00SI/high.mp4"
       }
-    },
-    {
-      "id": "sdl-sana",
-      "studio": "sdl",
-      "brand": "Sana",
-      "title": "Sana",
-      "url": "https://www.stockholmdesignlab.se/work/sana-labs",
-      "date": {
-        "published": null,
-        "basis": "SDL project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "An AI learning company positioned against traditional e-learning, with backlit silhouettes and gradient light.",
-        "ko": "전통 e러닝과 선을 그은 AI 학습 기업. 역광 실루엣과 빛의 그라데이션으로 표현했다."
-      },
-      "context": {
-        "en": "Sana applies AI and learning science to personalise learning for large organisations, with teams from Google AI, Spotify, Imperial College and BCG Gamma. SDL worked with Sana’s design, product, marketing and management teams on a brand strategy and identity meant to disrupt a very traditional e-learning sector.",
-        "ko": "사나는 AI와 학습과학으로 기업의 학습을 개인화하는 회사로, 구글 AI·스포티파이·임페리얼 칼리지·BCG 감마 출신이 모여 있다. SDL은 사나의 디자인·제품·마케팅·경영진과 함께, 보수적인 e러닝 시장을 흔들 브랜드 전략과 아이덴티티를 만들었다."
-      },
-      "decisions": [
-        {
-          "en": "Typography developed with Letters from Sweden.",
-          "ko": "타이포그래피는 Letters from Sweden과 함께 만들었다."
-        },
-        {
-          "en": "A colour palette with specific colours tuned for digital use.",
-          "ko": "디지털 화면에 맞춰 따로 조정한 색을 포함한 컬러 팔레트를 짰다."
-        },
-        {
-          "en": "Studio backgrounds and light gradients built from the identity colour scale.",
-          "ko": "아이덴티티 컬러 스케일을 섞어 스튜디오 배경과 빛 그라데이션을 만들었다."
-        },
-        {
-          "en": "Backlight turns people into silhouettes for abstraction where needed.",
-          "ko": "필요할 때는 역광으로 인물을 실루엣으로 만들어 추상적으로 표현했다."
-        },
-        {
-          "en": "A social system designed for brand building and referrals to web, podcasts and events.",
-          "ko": "소셜 시스템은 브랜드 구축과 웹·팟캐스트·이벤트로의 유입을 목표로 설계했다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/6uvtz1ot/production/9c846ab0f41a8d72dbef07b3ae818c14f3a42ad0-1920x1080.jpg",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/c72956547a134a7d334e8189b12da6e633a684e3-2560x1706.jpg",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/8891c8ff73043433d27b254657ca2fd58fb83efe-2560x2150.jpg",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/e9a2e2d965163e0ace032e6620e3395ea2ee7680-2560x1583.jpg",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/d18c6d6c50164a034e51b6a38cc1c3d1b49d0b69-2000x1333.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Learning made human",
-      "headlineLang": "en"
     },
     {
       "id": "wo-benefit",
