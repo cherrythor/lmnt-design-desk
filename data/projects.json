@@ -10,7 +10,8 @@
       "region": "global",
       "work": "https://www.pentagram.com/work",
       "short": "Pentagram",
-      "color": "#FFD9CC"
+      "color": "#FFD9CC",
+      "order": "unchecked"
     },
     {
       "id": "koto",
@@ -18,7 +19,8 @@
       "region": "global",
       "work": "https://koto.com/work",
       "short": "Koto",
-      "color": "#FFF4A8"
+      "color": "#FFF4A8",
+      "order": "unchecked"
     },
     {
       "id": "wolffolins",
@@ -26,7 +28,8 @@
       "region": "global",
       "work": "https://www.wolffolins.com/work",
       "short": "Wolff Olins",
-      "color": "#D6E6FF"
+      "color": "#D6E6FF",
+      "order": "unchecked"
     },
     {
       "id": "sdl",
@@ -34,7 +37,8 @@
       "region": "global",
       "work": "https://www.stockholmdesignlab.se/work",
       "short": "SDL",
-      "color": "#D8F2E0"
+      "color": "#D8F2E0",
+      "order": "unchecked"
     },
     {
       "id": "further",
@@ -43,7 +47,8 @@
       "work": "https://www.further.group/work",
       "note": "formerly DesignStudio",
       "short": "Further",
-      "color": "#E6DCFF"
+      "color": "#E6DCFF",
+      "order": "unchecked"
     },
     {
       "id": "saffron",
@@ -51,7 +56,8 @@
       "region": "global",
       "work": "https://saffron-consultants.com/work",
       "short": "Saffron",
-      "color": "#FFE2A3"
+      "color": "#FFE2A3",
+      "order": "unchecked"
     },
     {
       "id": "portorocha",
@@ -59,7 +65,8 @@
       "region": "global",
       "work": "https://www.portorocha.com/all",
       "short": "Porto Rocha",
-      "color": "#FFD1DC"
+      "color": "#FFD1DC",
+      "order": "unchecked"
     },
     {
       "id": "mother",
@@ -67,7 +74,8 @@
       "region": "global",
       "work": "https://www.motherdesign.com/work",
       "short": "Mother",
-      "color": "#CCF0EE"
+      "color": "#CCF0EE",
+      "order": "unchecked"
     },
     {
       "id": "redantler",
@@ -75,7 +83,8 @@
       "region": "global",
       "work": "https://www.redantler.com/work",
       "short": "Red Antler",
-      "color": "#FFC8BF"
+      "color": "#FFC8BF",
+      "order": "unchecked"
     },
     {
       "id": "plusx",
@@ -84,7 +93,8 @@
       "work": "https://www.plus-ex.com/experience",
       "note": "Project list at /experience (links like /experience#essenherb); each case study is readable at https://www.plus-ex.com/source/iframe/portfolio/<slug>.html",
       "short": "Plus X",
-      "color": "#E3F6BF"
+      "color": "#E3F6BF",
+      "order": "unchecked"
     },
     {
       "id": "cfc",
@@ -92,7 +102,8 @@
       "region": "asia",
       "work": "https://contentformcontext.com/work",
       "short": "CFC",
-      "color": "#EFE2D0"
+      "color": "#EFE2D0",
+      "order": "unchecked"
     },
     {
       "id": "huskyfox",
@@ -100,7 +111,8 @@
       "region": "asia",
       "work": "https://huskyfox.com/projects",
       "short": "HuskyFox",
-      "color": "#D9DDFF"
+      "color": "#D9DDFF",
+      "order": "unchecked"
     },
     {
       "id": "samseoul",
@@ -108,7 +120,8 @@
       "region": "asia",
       "work": "https://samseoul.com/branding",
       "short": "SAM SEOUL",
-      "color": "#FBDDF1"
+      "color": "#FBDDF1",
+      "order": "unchecked"
     },
     {
       "id": "fnt",
@@ -116,7 +129,8 @@
       "region": "asia",
       "work": "https://studiofnt.com/Projects",
       "short": "studio fnt",
-      "color": "#E4E4E0"
+      "color": "#E4E4E0",
+      "order": "unchecked"
     },
     {
       "id": "named",
@@ -124,7 +138,8 @@
       "region": "asia",
       "work": "https://www.named-labs.com/",
       "short": "named",
-      "color": "#D2EEFF"
+      "color": "#D2EEFF",
+      "order": "unchecked"
     },
     {
       "id": "tomandnick",
@@ -132,7 +147,8 @@
       "region": "asia",
       "work": "https://www.tomandnick.com/portfolio",
       "short": "Tom&Nick",
-      "color": "#F7E5C4"
+      "color": "#F7E5C4",
+      "order": "unchecked"
     },
     {
       "id": "okgo",
@@ -140,7 +156,8 @@
       "region": "asia",
       "work": "https://okgocorp.com/works",
       "short": "OKGO",
-      "color": "#FFE3E3"
+      "color": "#FFE3E3",
+      "order": "unchecked"
     },
     {
       "id": "basedesign",
@@ -149,7 +166,8 @@
       "work": "https://www.basedesign.com/",
       "short": "Base",
       "color": "#FFF0C7",
-      "note": "Offices incl. BaseNYC; project list on the homepage, case studies at /projects/<slug>"
+      "note": "Offices incl. BaseNYC; project list on the homepage, case studies at /projects/<slug>",
+      "order": "unchecked"
     }
   ],
   "projects": [
@@ -210,62 +228,8 @@
       "embed": false,
       "lang": "en",
       "headline": "The art of engineering. Engineering for art.",
-      "headlineLang": "en"
-    },
-    {
-      "id": "koto-amazon",
-      "studio": "koto",
-      "brand": "Amazon",
-      "title": "Amazon",
-      "url": "https://koto.com/projects/amazon",
-      "date": {
-        "published": "2025",
-        "basis": "Koto project page (Marketplaces, 2025)",
-        "press": []
-      },
-      "sum": {
-        "en": "An 18-month global brand transformation unifying Amazon across 15 markets and 50+ sub-brands with a deeper smile, one orange and an evolved typeface.",
-        "ko": "15개 시장, 50여 개 하위 브랜드를 하나로 묶은 18개월간의 아마존 글로벌 브랜드 전환. 더 깊어진 스마일, 하나의 오렌지, 다듬은 전용 서체가 핵심이다."
-      },
-      "context": {
-        "en": "Over 18 months Koto reworked Amazon's brand across more than 15 marketplaces and over 50 sub-brands, with the stated goal \"to make Amazon feel unified again.\" The system covers the parent and retail brand plus Prime, Grocery, Devices and Health.",
-        "ko": "코토는 18개월에 걸쳐 15개 이상 시장과 50개 넘는 하위 브랜드에 걸친 아마존 브랜드를 다시 정비했다. 목표는 '아마존이 다시 하나로 느껴지게 하는 것'. 모회사·리테일 브랜드와 프라임, 그로서리, 디바이스, 헬스까지 포괄한다."
-      },
-      "decisions": [
-        {
-          "en": "Logo: the update puts less emphasis on the arrow and more on a deeper, more emphatic smile.",
-          "ko": "로고: 화살표보다 더 깊고 뚜렷한 스마일에 무게를 뒀다."
-        },
-        {
-          "en": "Colour: the many oranges across the brand are unified into a single 'Smile Orange'.",
-          "ko": "색: 브랜드 곳곳에 흩어진 여러 오렌지를 하나의 '스마일 오렌지'로 통일했다."
-        },
-        {
-          "en": "Typeface: Ember Modern, an evolved custom family supporting 364 languages.",
-          "ko": "서체: 364개 언어를 지원하도록 발전시킨 전용 서체 Ember Modern."
-        },
-        {
-          "en": "Architecture: sub-brands are organised into like-minded groups called 'cohorts', backed by a logotype system and an icon system.",
-          "ko": "브랜드 구조: 하위 브랜드를 성격이 비슷한 '코호트'로 묶고, 로고타입 시스템과 아이콘 시스템으로 뒷받침했다."
-        },
-        {
-          "en": "Applications run from boxes, tape and delivery vans to app icons, billboards and Kindle.",
-          "ko": "적용 범위는 상자·테이프·배송 밴부터 앱 아이콘, 옥외광고, 킨들까지 이른다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/sbsn7wuy/production/1215e875c046471acbe2215915a85be376b7583e-3840x2160.jpg",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/2e3c223ecff0216d7799e6614932457c9dd90774-2160x1296.jpg",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/ff5375ea7c8edfedb90ab112fefa6bf81167a691-2160x1296.jpg",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/95f5f61206ecc96e373f53336f3ef5514fcffa0c-2160x2700.jpg",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/a393c3793e9637b3a1ad2467b07684bd1b6a8277-3840x2160.jpg",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/4690f138bb51412422ce5eb8b819b4b909448b19-2160x2700.jpg",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/c67dcdd12d0b3e4d9bf8e2d61b44cf7c6eecd636-3840x2160.jpg"
-      ],
-      "embed": false,
-      "lang": "en",
-      "headline": "Global brand transformation",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "pentagram-seeing-red-overdrawn-antalya",
@@ -314,7 +278,8 @@
       "embed": false,
       "lang": "en",
       "headline": "Art installation for the Red List, showing 6,000 species of plant, insect and animal in critical danger of extinction.",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "pr-tom-of-finland",
@@ -372,7 +337,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Drawing from the source to carry queer art forward",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "sdl-w-plus",
@@ -430,7 +396,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Essential Light",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "tn-adorish",
@@ -484,7 +451,8 @@
         "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1785982251303_1000.jpg"
       ],
       "embed": true,
-      "lang": "ko"
+      "lang": "ko",
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "pentagram-esika",
@@ -539,7 +507,8 @@
       "embed": false,
       "lang": "en",
       "headline": "Brand identity and photoshoot art direction for the Latin American beauty brand.",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "pentagram-parker",
@@ -589,7 +558,8 @@
         "type": "vimeo",
         "id": "1248482343",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "pentagram-philharmonia",
@@ -644,7 +614,8 @@
         "type": "vimeo",
         "id": "1247379725",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "koto-nubank",
@@ -710,7 +681,8 @@
         "type": "vimeo",
         "id": "1238907986",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "mother-mlb",
@@ -770,7 +742,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Steering an American legend toward the future without abandoning its past",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "koto-lyft",
@@ -816,7 +789,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Your Lyft is arriving",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "pr-tinder",
@@ -874,7 +848,8 @@
       "video": {
         "type": "mp4",
         "src": "https://video.gumlet.io/691c9f27d854cacb98e883ba/6abbe81ea5cc0051908a7aef/main.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "pr-fursys",
@@ -924,7 +899,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Making room for workplace reinvention",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "pr-momaps1",
@@ -974,7 +950,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Establishing MoMA PS1 as Your Place for experimental art and culture in Queens",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "wo-blank-street",
@@ -1024,7 +1001,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Adding a spark to the coffee run",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "wo-decathlon",
@@ -1077,7 +1055,8 @@
       "video": {
         "type": "mp4",
         "src": "https://videos.ctfassets.net/4rnblstkg79m/1NLrEDiKE9KkvlgBnmOAbY/422a5b601062c5312b8af15a920c48e8/DKT_CS_01_Header_Footage_3000x2000_1.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "wo-sandals",
@@ -1127,7 +1106,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Rooted in Caribbean soul",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "further-krafton",
@@ -1181,7 +1161,8 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/1247944111/rendition/720p/file.mp4%20%28720p%29.mp4?loc=external&signature=4bf2e5b8dcfa5b7645bf8ea22e74b4346a6cdf06d59f47571e7cad38c3f46a35"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "saffron-newton",
@@ -1232,7 +1213,8 @@
         "type": "vimeo",
         "id": "1161851973",
         "ratio": 1.7899
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "mother-ms",
@@ -1282,7 +1264,8 @@
       "embed": true,
       "lang": "en",
       "headline": "How can you evolve packaging to work harder for you and your customers?",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "mother-purplegarden",
@@ -1337,7 +1320,8 @@
         "type": "vimeo",
         "id": "1239866533",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "ra-webbys",
@@ -1390,7 +1374,8 @@
       "video": {
         "type": "mp4",
         "src": "https://cdn.sanity.io/files/6q3eaif3/production/7c710b7a1d88eba168cd136985e7dfa21712d893.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "ra-cotopaxi",
@@ -1442,7 +1427,8 @@
       "video": {
         "type": "mp4",
         "src": "https://cdn.sanity.io/files/6q3eaif3/production/b224e887e90e6c21c121564e55b352df2466d5f2.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "cfc-keep-korea-green",
@@ -1497,7 +1483,8 @@
         "type": "vimeo",
         "id": "1189940092",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "cfc-hanssem",
@@ -1552,7 +1539,8 @@
         "type": "vimeo",
         "id": "1211273139",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "tn-biblian",
@@ -1599,7 +1587,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Proven by Results, Nature Derma Science",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "sam-usimsa",
@@ -1650,7 +1639,8 @@
       "embed": true,
       "lang": "ko",
       "headline": "여행의 시작을 켜는 스위치, 유심사",
-      "headlineLang": "ko"
+      "headlineLang": "ko",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "px-unni",
@@ -1707,7 +1697,8 @@
       "embed": true,
       "lang": "ko",
       "headline": "글로벌 시장으로 향하는 뷰티 내비게이터, 강남언니 리브랜딩",
-      "headlineLang": "ko"
+      "headlineLang": "ko",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "fnt-63",
@@ -1765,7 +1756,8 @@
       "embed": true,
       "lang": "ko",
       "headline": "새 옷 입은 63빌딩, 브랜드 아이덴티티 디자인",
-      "headlineLang": "ko"
+      "headlineLang": "ko",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "hf-alta",
@@ -1814,7 +1806,8 @@
         "type": "vimeo",
         "id": "1156796874",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "hf-gymboxx",
@@ -1866,7 +1859,8 @@
         "type": "vimeo",
         "id": "1111943245",
         "ratio": 1.3667
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "sdl-hagloefs",
@@ -1920,7 +1914,8 @@
       "video": {
         "type": "mp4",
         "src": "https://stream.mux.com/kmZhl8L00102yX4wr5OKyD3k5xobYS9XEogW6lHh45Zi4/high.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "sdl-polestar",
@@ -1974,7 +1969,8 @@
       "video": {
         "type": "mp4",
         "src": "https://stream.mux.com/n9nd88YrqO98p20201BrmkH9USj01b4yILpeS7HB00I8MXA/high.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "further-wimbledon",
@@ -2028,7 +2024,8 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/1206749411/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=b1890d5e74ecc8594afce843b1c5899c26d1e60591b1eaeec7fd1e1be585bd5d"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "further-eurostar",
@@ -2084,7 +2081,8 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/853368596/rendition/1080p/file.mp4?loc=external&signature=e4305d083ff9b357d3d620c6b15c6d05edd5ee10d43895dd6bd9c91a8bcc5530"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "saffron-cupra",
@@ -2139,7 +2137,8 @@
         "type": "vimeo",
         "id": "1168032878",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "saffron-galp",
@@ -2194,7 +2193,8 @@
         "type": "vimeo",
         "id": "1189101273",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "pentagram-poetry",
@@ -2253,7 +2253,8 @@
         "type": "vimeo",
         "id": "1247294386",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "koto-oxford-street",
@@ -2307,7 +2308,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Where London meets culture",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "ra-hinge",
@@ -2359,7 +2361,8 @@
       "video": {
         "type": "mp4",
         "src": "https://cdn.sanity.io/files/6q3eaif3/production/de8dce8c3a4bdff95e39788d175b958980920999.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "wo-hyundai-card",
@@ -2413,7 +2416,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Staying ahead of Seoul",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "mother-keen",
@@ -2470,7 +2474,8 @@
         "type": "vimeo",
         "id": "1225566163",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "named-mybaby",
@@ -2513,7 +2518,8 @@
       "embed": true,
       "lang": "en",
       "headline": null,
-      "headlineLang": null
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "named-kkaesukkang",
@@ -2562,7 +2568,8 @@
       "embed": true,
       "lang": "en",
       "headline": null,
-      "headlineLang": null
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "named-lacfido",
@@ -2611,7 +2618,8 @@
       "video": {
         "type": "mp4",
         "src": "https://named-s3.s3.ap-northeast-2.amazonaws.com/portfolio/17852313340101.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "okgo-ephemera",
@@ -2665,7 +2673,8 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/1143687776/rendition/1440p/file.mp4?loc=external&signature=9ec376382e2013f7a8e6c95e723a8d26127030b5ec4e4587af583e789544532d"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "okgo-theventures",
@@ -2718,7 +2727,8 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/1107336930/rendition/1080p/file.mp4?loc=external&signature=c1a5647f0c94751f25d1a19f5aebcc6ed14f205082f088789a3637c20a2b0622"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "okgo-slamburger",
@@ -2772,7 +2782,8 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/1101107097/rendition/1080p/file.mp4?loc=external&signature=0f92c2f5c4364e1d9fc553f8a365447a5e66559a85f01602ac3ce2c4242a3a28"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "sam-smc",
@@ -2827,7 +2838,8 @@
       "embed": true,
       "lang": "ko",
       "headline": "신뢰와 온기를 하나의 언어로.",
-      "headlineLang": "ko"
+      "headlineLang": "ko",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "sam-kbank",
@@ -2876,7 +2888,8 @@
         "type": "vimeo",
         "id": "1211576204",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "tn-torriden",
@@ -2934,7 +2947,8 @@
         "type": "vimeo",
         "id": "1231566199",
         "ratio": 1.0
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "px-essenherb",
@@ -2988,7 +3002,8 @@
       "embed": true,
       "lang": "ko",
       "headline": null,
-      "headlineLang": null
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "px-kt",
@@ -3043,7 +3058,8 @@
       "embed": true,
       "lang": "ko",
       "headline": null,
-      "headlineLang": null
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "px-worxphere",
@@ -3100,7 +3116,8 @@
       "embed": true,
       "lang": "ko",
       "headline": null,
-      "headlineLang": null
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "px-pledis",
@@ -3157,7 +3174,8 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/1109581558/rendition/1080p/file.mp4?loc=external&signature=2a0d629c761fd71abb71d0cf33515eee19b07b96a7561cb3cfb0c524d1fac696"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "px-dorco",
@@ -3215,7 +3233,8 @@
       "embed": true,
       "lang": "ko",
       "headline": null,
-      "headlineLang": null
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "sam-pulmuone",
@@ -3267,7 +3286,8 @@
         "type": "vimeo",
         "id": "1153999843",
         "ratio": 1.6083
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "sam-teamcj",
@@ -3320,7 +3340,8 @@
         "type": "vimeo",
         "id": "1168816071",
         "ratio": 1.775
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "okgo-lbox",
@@ -3374,7 +3395,8 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/1012622602/rendition/1080p/file.mp4?loc=external&signature=34557f80369f39ab2f9a0dca96c8e2f6892e282dfb6a9d2ff36b734d59391c37"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "tn-therawave",
@@ -3423,7 +3445,8 @@
       "embed": true,
       "lang": "en",
       "headline": null,
-      "headlineLang": null
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "base-visa",
@@ -3488,7 +3511,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Everywhere in the world. Everywhere in our lives.",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "base-thehyundai",
@@ -3543,7 +3567,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Browsing as leisure, shopping as joy.",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "base-mocala",
@@ -3592,7 +3617,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Geometry becomes navigation. Identity becomes interface.",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "koto-instagram",
@@ -3644,7 +3670,8 @@
       "embed": true,
       "lang": "en",
       "headline": "A new mark with old memories",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "pr-gemini",
@@ -3692,7 +3719,8 @@
       "embed": true,
       "lang": "en",
       "headline": "Ushering in a new era for Google",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "sdl-jlindeberg",
@@ -3749,7 +3777,8 @@
       "video": {
         "type": "mp4",
         "src": "https://stream.mux.com/m3sPeLkV6agGyPs024Eb8IvbO2rVcG14eCyeGsHIf00SI/high.mp4"
-      }
+      },
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "wo-benefit",
@@ -3800,7 +3829,68 @@
       "embed": true,
       "lang": "en",
       "headline": "Blazing new trails in beauty",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "koto-franki",
+      "studio": "koto",
+      "brand": "Franki",
+      "title": "Franki",
+      "url": "https://koto.com/projects/franki",
+      "date": {
+        "published": null,
+        "basis": "Koto project page shows no date; press date below",
+        "press": [
+          {
+            "outlet": "Transform",
+            "date": "2026-08-10",
+            "url": "https://www.transformmagazine.net/articles/2026/koto-crafts-new-franki-identity-based-on-the-joy-of-restaurant-discovery/"
+          }
+        ]
+      },
+      "sum": {
+        "en": "“Making Time Dance”: a curious character symbol and a jester’s voice turn a restaurant app into a community-led guide.",
+        "ko": "‘Making Time Dance’. 호기심 많은 캐릭터 심볼과 광대(Jester)의 말투로 맛집 앱을 커뮤니티가 이끄는 가이드로 바꿨다."
+      },
+      "context": {
+        "en": "Restaurant recommendations are dominated by star ratings and strangers’ reviews, so choices often disappoint. Franki answers with video recommendations from real people, ranked by relevance rather than popularity. Koto repositioned it from a discovery tool to a community platform, launched alongside the Franki Social Club.",
+        "ko": "맛집 추천은 별점과 낯선 사람의 리뷰에 좌우되고, 그래서 실망하기 쉽다. 프랭키는 인기 대신 관련성을 기준으로 실제 사람들의 영상 추천을 보여 준다. 코토는 프랭키를 탐색 도구에서 커뮤니티 플랫폼으로 재정의했고, 리브랜드는 ‘Franki Social Club’과 함께 출시됐다."
+      },
+      "decisions": [
+        {
+          "en": "Strategy: “Making Time Dance” — Franki exists to help people spend their time well.",
+          "ko": "전략: ‘Making Time Dance’. 프랭키의 역할은 사람들이 시간을 잘 쓰게 돕는 것이다."
+        },
+        {
+          "en": "Identity built around “the insider’s guide”: a character symbol that is alert, curious and always looking for what’s next.",
+          "ko": "‘인사이더의 가이드’라는 아이디어 아래, 늘 깨어 있고 호기심 많으며 다음을 찾는 캐릭터 심볼을 중심에 뒀다."
+        },
+        {
+          "en": "Motion drives the system across typography, UI and content.",
+          "ko": "모션이 타이포그래피·UI·콘텐츠 전반의 시스템을 이끈다."
+        },
+        {
+          "en": "Voice follows the Jester archetype, swapping exclusivity and expertise for warmth, wit and honesty.",
+          "ko": "브랜드 보이스는 광대(Jester) 원형을 따른다. 배타성과 전문가 티 대신 따뜻함·재치·솔직함을 택했다."
+        },
+        {
+          "en": "A video-first app puts real people and places up front; Franki Social Club rewards creators and diners for good recommendations.",
+          "ko": "영상 중심 앱이 실제 사람과 장소를 앞세우고, Franki Social Club은 좋은 추천을 한 크리에이터와 손님에게 보상한다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/sbsn7wuy/production/6767755f1548ea57f85d1cff76be8fa3d16fc5e2-3840x2160.png",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/01f5347634b66fd8862e9800d1678690a0c7f200-1900x2376.png",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/625ef912790732ddb2ab70f17a9df8caaa8cd90f-3840x2160.png",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/c744f4ff35ff9029cbf3b407cbf8003d973be880-3840x2160.png",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/3ef0f23e6938bdba100745e4dae50cd492b1dc9a-3840x2160.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Life's too short to waste on a bad meal",
+      "headlineLang": "en",
+      "firstSeen": "2026-12-02"
     }
   ],
   "priority": [
@@ -3809,5 +3899,6 @@
     "sdl",
     "wolffolins",
     "pentagram"
-  ]
+  ],
+  "pending": []
 }

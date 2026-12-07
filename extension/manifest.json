@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "LMNT Design Desk",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Opens the LMNT Design Desk dashboard and checks which original pages can be shown inside it.",
   "minimum_chrome_version": "155",
   "action": {
@@ -17,8 +17,7 @@
   "content_scripts": [
     {
       "matches": [
-        "https://cherrythor.github.io/lmnt-design-desk/*",
-        "https://cherrythor.github.io/brand-design-desk/*"
+        "https://cherrythor.github.io/lmnt-design-desk/*"
       ],
       "js": [
         "bridge.js"

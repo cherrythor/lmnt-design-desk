@@ -10,7 +10,10 @@ window.addEventListener('message', e => { if (e.source !== window || !e.data || 
 function ext(type, url) { return new Promise(res => { if (!hasExt()) return res(null); const id = ++reqId; pending[id] = res; window.postMessage({ desk: 'req', id, type, url }, location.origin); setTimeout(() => { if (pending[id]) { delete pending[id]; res(null); } }, 15000); }); }
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmt = d => { if (!d) return ''; const [y,m,dd] = d.split('-'); return dd ? `${+dd} ${MON[m-1]} ${y}` : m ? `${MON[m-1]} ${y}` : y; };
-const eff = p => p.date.published || (p.date.press[0] && p.date.press[0].date) || '';
+// Recency key: the newest date the studio page or the press shows (full, month or year), else the day the
+// project first appeared on a studio's work page as seen by this dashboard (firstSeen). Ties keep file order,
+// which follows each studio's own work-page order.
+const eff = p => { const ds = [p.date.published, ...(p.date.press || []).map(x => x && x.date)].filter(d => /^\d{4}(-\d{2}){0,2}$/.test(d || '')).sort(); return ds.length ? ds[ds.length - 1] : (p.firstSeen || ''); };
 const daysBetween = (a, b) => (new Date(b) - new Date(a)) / 864e5;
 
 let P = null, N = null, S = {}, byStudio = {};
@@ -150,7 +153,7 @@ function renderHome() {
   const st = byStudio[hero.studio];
   $('#content').innerHTML = `
   <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img">${badge(st, hero)}<img src="${esc(hero.images[0])}" alt="">${vid(hero)}</div>
-    <div class="hero__cap"><div><p class="label">Latest confirmed project</p><h2>${esc(hero.title)}</h2><p class="hero__head" lang="${esc(hero.headline ? hero.headlineLang : 'ko')}">${esc(hero.headline || hero.sum.ko)}</p><span class="mute">${esc(dateLine(hero))}</span></div></div></a>
+    <div class="hero__cap"><div><p class="label">Latest project</p><h2>${esc(hero.title)}</h2><p class="hero__head" lang="${esc(hero.headline ? hero.headlineLang : 'ko')}">${esc(hero.headline || hero.sum.ko)}</p><span class="mute">${esc(dateLine(hero))}</span></div></div></a>
   <p class="sect">Earlier work from followed studios <span class="mute">· ${list.length - 1}</span></p>
   <div class="masonry" id="homeGrid"></div>`;
   layoutHome();
