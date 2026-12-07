@@ -12,7 +12,7 @@
       "work": "https://www.pentagram.com/work",
       "short": "Pentagram",
       "color": "#FFD9CC",
-      "order": "unchecked"
+      "order": "newest-first"
     },
     {
       "id": "koto",
@@ -21,7 +21,7 @@
       "work": "https://koto.com/work",
       "short": "Koto",
       "color": "#FFF4A8",
-      "order": "unchecked"
+      "order": "curated"
     },
     {
       "id": "wolffolins",
@@ -95,7 +95,7 @@
       "note": "Project list at /experience (links like /experience#essenherb); each case study is readable at https://www.plus-ex.com/source/iframe/portfolio/<slug>.html",
       "short": "Plus X",
       "color": "#E3F6BF",
-      "order": "unchecked"
+      "order": "newest-first"
     },
     {
       "id": "cfc",
@@ -104,7 +104,7 @@
       "work": "https://contentformcontext.com/work",
       "short": "CFC",
       "color": "#EFE2D0",
-      "order": "unchecked"
+      "order": "newest-first"
     },
     {
       "id": "huskyfox",
@@ -131,7 +131,7 @@
       "work": "https://studiofnt.com/Projects",
       "short": "studio fnt",
       "color": "#E4E4E0",
-      "order": "unchecked"
+      "order": "newest-first"
     },
     {
       "id": "named",
@@ -158,7 +158,7 @@
       "work": "https://okgocorp.com/works",
       "short": "OKGO",
       "color": "#FFE3E3",
-      "order": "unchecked"
+      "order": "newest-first"
     },
     {
       "id": "basedesign",
@@ -172,6 +172,52 @@
     }
   ],
   "projects": [
+    {
+      "id": "sdl-1998-2025",
+      "studio": "sdl",
+      "brand": "Stockholm Design Lab",
+      "title": "Stockholm Design Lab: 1998–2025",
+      "url": "https://www.stockholmdesignlab.se/work/sdl-1998-2025",
+      "date": {
+        "published": null,
+        "basis": "SDL project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "SDL’s second monograph: 456 pages and 1,016 images on 27 years of process.",
+        "ko": "SDL의 두 번째 작품집. 27년의 작업 과정을 456쪽, 이미지 1,016장에 담았다."
+      },
+      "context": {
+        "en": "Stockholm Design Lab published its second monograph covering the studio’s 27 years, with Victionary in Hong Kong and Thames & Hudson distribution. Rather than a list of finished work, it shows creative processes, inspiration and behind-the-scenes material.",
+        "ko": "스톡홀름 디자인 랩이 27년의 작업을 정리한 두 번째 작품집을 홍콩 Victionary에서 냈다. 배본은 Thames & Hudson이 맡았다. 완성작 목록보다 작업 과정, 영감, 작업 뒤편을 보여주는 데 초점을 뒀다."
+      },
+      "decisions": [
+        {
+          "en": "Organised into 15 subject chapters — optics, restaurants, AI, vehicles, sports, art, tape, fashion, music, light, theatres, architecture, typography, technology, flowers — not by client.",
+          "ko": "클라이언트가 아니라 주제별 15개 챕터로 구성했다: 광학, 레스토랑, AI, 탈것, 스포츠, 예술, 테이프, 패션, 음악, 빛, 극장, 건축, 타이포그래피, 기술, 꽃."
+        },
+        {
+          "en": "456 pages, 1,016 images.",
+          "ko": "456쪽, 이미지 1,016장."
+        },
+        {
+          "en": "Shown as a pair with the first monograph.",
+          "ko": "첫 번째 작품집과 나란히 보여준다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/6uvtz1ot/production/e3db9594f9daee2258409ee6963acbe4319fc6b1-2000x1252.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/f46848759a67ec8efd5aa2b2ed1d9debdbf73cde-3840x2160.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/14961909c6869e37d6c469e1cf84235cd270f7e0-3840x2560.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/6d2e7818027288301d93f553afc499e3f0099764-3840x2560.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/86889851a7f0b4121137bc9bc21ef153adcae1e7-1920x1920.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "A book about the creative processes and design of Stockholm Design Lab",
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
+    },
     {
       "id": "sdl-sigma",
       "studio": "sdl",
@@ -231,56 +277,6 @@
       "headline": "The art of engineering. Engineering for art.",
       "headlineLang": "en",
       "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "pentagram-seeing-red-overdrawn-antalya",
-      "studio": "pentagram",
-      "brand": "Ackroyd & Harvey · COP31",
-      "title": "‘Seeing Red..Overdrawn’, Antalya",
-      "url": "https://www.pentagram.com/work/seeing-red-overdrawn-antalya",
-      "date": {
-        "published": "2026-12-01",
-        "basis": "Pentagram news listing (Dec 01, 2026)",
-        "press": []
-      },
-      "sum": {
-        "en": "A 10-metre typographic wall of nearly 6,000 threatened species, traced by hand in red and black ink at COP31.",
-        "ko": "멸종위기종 약 6,000종의 이름을 새긴 10m 타이포그래피 벽. COP31 방문객이 빨강·검정 잉크로 직접 덧썼다."
-      },
-      "context": {
-        "en": "Artists Ackroyd & Harvey commissioned Pentagram (partner Harry Pearce, London) to create a new version of an installation first shown in 2016 at Cambridge’s David Attenborough Building. Shown in Türkiye during the UN’s COP31 climate conference as part of COPArt, this edition focuses on species on the IUCN Red List affected by climate change and severe weather, using 2026 data.",
-        "ko": "아티스트 듀오 애크로이드 & 하비의 의뢰로 펜타그램(파트너 해리 피어스, 런던)이 2016년 케임브리지 데이비드 애튼버러 빌딩에서 처음 선보인 설치 작업의 새 버전을 만들었다. UN 기후회의 COP31 기간 튀르키예에서 COPArt의 일환으로 전시됐고, 이번에는 2026년 데이터를 바탕으로 기후변화와 극단적 기상의 영향을 받는 IUCN 적색목록 종에 집중했다."
-      },
-      "decisions": [
-        {
-          "en": "Scale: the wall grows to 10 m wide by 2.5 m high to hold nearly 6,000 species, up from about 2,700 in the original.",
-          "ko": "규모: 가로 10m·세로 2.5m로 키워 원작의 약 2,700종에서 6,000종 가까이로 늘렸다."
-        },
-        {
-          "en": "Typography follows scientific naming conventions, referencing Linnaeus and Darwin.",
-          "ko": "타이포그래피는 린네와 다윈을 참조한 학명 표기 관습을 따른다."
-        },
-        {
-          "en": "Names are printed faintly; visitors trace over them in red and black indelible ink, so the list is completed by hand.",
-          "ko": "종 이름은 흐리게 인쇄하고, 방문객이 빨강·검정 지워지지 않는 잉크로 덧써 목록을 손으로 완성하게 했다."
-        },
-        {
-          "en": "Species are grouped as Extinct, Extinct in the Wild, Critically Endangered or Endangered; species endemic to Türkiye are set in bold.",
-          "ko": "절멸·야생절멸·위급·위기로 분류하고, 튀르키예 고유종은 굵게 표시했다."
-        },
-        {
-          "en": "Heads of state and thousands of visitors took part; the UN added the work to its Legacy Programme and the canvas was gifted to the Turkish ministry.",
-          "ko": "각국 정상과 수천 명의 방문객이 참여했다. UN은 이 작업을 레거시 프로그램에 올렸고, 캔버스는 튀르키예 정부 부처에 기증됐다."
-        }
-      ],
-      "images": [
-        "https://pentagram-production.imgix.net/896120d0-142e-40cd-8d5f-e0df4b5dedea/HP_COPart-00777_Image1_1500px.jpeg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=0%2C30%2C1500%2C937&w=900&s=1ca4aef90bf1afe9a2bbf260a5620186"
-      ],
-      "embed": false,
-      "lang": "en",
-      "headline": "Art installation for the Red List, showing 6,000 species of plant, insect and animal in critical danger of extinction.",
-      "headlineLang": "en",
-      "firstSeen": "2026-12-02"
     },
     {
       "id": "pr-tom-of-finland",
@@ -1432,62 +1428,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "cfc-keep-korea-green",
-      "studio": "cfc",
-      "brand": "Yuhan-Kimberly · Keep Korea Green",
-      "title": "Keep Korea Green",
-      "titleKo": "우리강산 푸르게 푸르게",
-      "url": "https://contentformcontext.com/16a631a6255bab",
-      "date": {
-        "published": "2026",
-        "basis": "Year on CFC project list; campaign’s 42nd year",
-        "press": []
-      },
-      "sum": {
-        "en": "A 42-year-old environmental campaign gets a hand-drawn heart made of forest, river and bird.",
-        "ko": "42년 된 환경 캠페인에, 숲·강·새로 이뤄진 손그림 하트를 다시 그렸다."
-      },
-      "context": {
-        "en": "Keep Korea Green, Yuhan-Kimberly’s campaign since 1984, reached its 42nd year in 2026. CFC worked with the company’s sustainability and design teams to put forests at the centre as a climate response while keeping the campaign’s original spirit.",
-        "ko": "유한킴벌리가 1984년부터 이어온 ‘우리강산 푸르게 푸르게’가 2026년 42주년을 맞았다. CFC는 지속가능경영팀·디자인팀과 함께, 캠페인 정신은 지키면서 기후 위기에 대한 답으로서 숲을 중심에 뒀다."
-      },
-      "decisions": [
-        {
-          "en": "The emblem returns to the heart in the original 1984 logo; the heart is now built from a forest, a river and a small bird.",
-          "ko": "엠블럼은 1984년 원래 로고의 하트로 돌아갔다. 이번 하트는 숲, 강, 작은 새로 이뤄진다."
-        },
-        {
-          "en": "A soft, hand-drawn organic outline instead of geometric construction.",
-          "ko": "기하학적 구성이 아니라 부드러운 손그림 윤곽을 택했다."
-        },
-        {
-          "en": "Campaign type balances strength and warmth.",
-          "ko": "캠페인 서체는 힘과 따뜻함 사이의 균형을 잡았다."
-        },
-        {
-          "en": "Four-season illustrations expand into a wide palette and one system for many campaign activities.",
-          "ko": "사계절 일러스트가 넓은 팔레트로 확장되고, 다양한 캠페인 활동을 하나의 시스템으로 묶는다."
-        }
-      ],
-      "images": [
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/76217680-ae3f-4849-922e-2a3e180a95ae_rw_3840.png?h=1912215100a9333e8ed7515f71387c4d",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c4a70117-4ce6-45f1-870c-0b9654487718_rw_3840.png?h=d4a6bfe210645b7d5dc1475253755fc3",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/80fce166-46ae-4373-bd1a-118fa5d2636b_rw_3840.png?h=461db1ecf49e215bce20f897bd33ce1f",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c072b9f7-9053-47cc-9354-b50297df2a52_rw_1920.gif?h=9d69bad7d23bee5d01831c7901cee153",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/da17216c-9cd7-4635-bc73-c6835570e514_rw_1920.jpg?h=3c4a7addf569a2a3363c98b707338b7c",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/a0f759a9-a3e9-4185-bc42-a9e8c289db63_rw_3840.png?h=b1418dfaa2a57f9d5129e8b6f7c6face"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": null,
-      "video": {
-        "type": "vimeo",
-        "id": "1189940092",
-        "ratio": 1.775
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "cfc-hanssem",
       "studio": "cfc",
       "brand": "Hanssem",
@@ -1541,6 +1481,58 @@
         "id": "1211273139",
         "ratio": 1.775
       },
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "cfc-time-flagship",
+      "studio": "cfc",
+      "brand": "TIME",
+      "title": "TIME Flagship",
+      "titleKo": "타임 플래그십",
+      "url": "https://contentformcontext.com/time-flagship",
+      "date": {
+        "published": "2026",
+        "basis": "Year label on CFC project list",
+        "press": []
+      },
+      "sum": {
+        "en": "One flagship, three identities: TIME SEOUL, TIME PARIS and Cafe TIME, tied by light and frames.",
+        "ko": "한 플래그십 안의 세 아이덴티티. TIME SEOUL·TIME PARIS·Cafe TIME을 빛과 프레임으로 묶었다."
+      },
+      "context": {
+        "en": "Korean fashion brand TIME, founded in 1993, planned its first flagship in Cheongdam-dong, Seoul. CFC created identities for TIME SEOUL, the global collection TIME PARIS and Cafe TIME, guided by the essence “Time & Timeless” and slogan “Poetic Scenes”, so each space has its own character while linking architecture and retail.",
+        "ko": "1993년 시작한 국내 패션 브랜드 타임이 청담동에 첫 플래그십을 열었다. CFC는 브랜드 에센스 ‘Time & Timeless’와 슬로건 ‘Poetic Scenes’를 바탕으로 TIME SEOUL, 글로벌 컬렉션 TIME PARIS, 카페 Cafe TIME의 아이덴티티를 만들었다. 공간마다 성격은 살리되 건축과 리테일 경험은 하나로 이었다."
+      },
+      "decisions": [
+        {
+          "en": "Spatial concept “TIMELESS NATURE” and retail concept “SCENE & SCENERY” translated into a visual language of light and frames.",
+          "ko": "공간 컨셉 ‘TIMELESS NATURE’와 리테일 컨셉 ‘SCENE & SCENERY’를 빛과 프레임의 시각 언어로 옮겼다."
+        },
+        {
+          "en": "Cafe TIME’s logotype layers a handwritten “Cafe” over the TIME logo, with a pastel gradient inspired by light.",
+          "ko": "Cafe TIME 로고타입은 TIME 로고 위에 필기체 ‘Cafe’를 겹치고, 빛에서 따온 파스텔 그라데이션을 썼다."
+        },
+        {
+          "en": "A TC symbol made of rectangular and oval frames, and a pattern woven from the letter T, run across tableware.",
+          "ko": "사각·타원 프레임으로 만든 TC 심볼과 T를 엮은 패턴을 식기 등 작은 접점까지 썼다."
+        },
+        {
+          "en": "The café’s soft palette sits against TIME SEOUL’s vivid blue so both identities share one building.",
+          "ko": "카페의 부드러운 색과 TIME SEOUL의 선명한 블루가 대비를 이루며 한 건물 안에 함께 선다."
+        }
+      ],
+      "images": [
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/e7f9158c-664a-4fbc-adcf-7b9c4f59081e_rw_3840.jpg",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/043d26ab-0ffe-444b-9eea-c5765b419cc2_rw_1920.jpg",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/6ff6ef02-e9fa-48c3-a702-195cf101858b_rw_3840.jpg",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/a222db7b-eb40-4dc5-8b7f-7287aac12957_rw_3840.jpg",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/7347a3b1-e76f-4fd5-85a5-f857c58a6a18_rw_1920.jpg",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/90e17962-5b4a-4638-88e3-33ca5aefadf8_rw_1920.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
       "firstSeen": "2026-12-01"
     },
     {
@@ -1702,62 +1694,51 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "fnt-63",
+      "id": "fnt-public-design-festival-2026",
       "studio": "fnt",
-      "brand": "63 Building · Hanwha Life",
-      "title": "63 Building",
-      "titleKo": "63빌딩",
-      "url": "https://design.co.kr/article/165225/",
-      "source": "press",
+      "brand": "KCDF",
+      "title": "Public Design Festival 2026",
+      "titleKo": "공공디자인 페스티벌 2026",
+      "url": "https://studiofnt.com/Public-Design-Festival-2026",
       "date": {
-        "published": null,
-        "basis": "Not found on studio fnt’s project list during this check",
-        "press": [
-          {
-            "outlet": "Design Compass",
-            "date": "2026-06-08",
-            "url": "https://designcompass.org/2026/06/08/63-building-rebranding/"
-          },
-          {
-            "outlet": "Design+",
-            "date": "2026-08-12",
-            "url": "https://design.co.kr/article/165225/"
-          }
-        ]
+        "published": "2026",
+        "basis": "Year in the project title on studio fnt’s list",
+        "press": []
       },
       "sum": {
-        "en": "The golden window grid becomes a module, and the 6 and 3 reveal a four-leaf clover.",
-        "ko": "금빛 창문 격자가 모듈이 되고, 숫자 6과 3에서 네잎클로버가 나왔다."
+        "en": "A festival identity studio fnt has carried for years gains volume — shapes that change as you move around them.",
+        "ko": "스튜디오 fnt가 몇 년째 이어온 축제 아이덴티티에 두께가 생겼다. 보는 위치에 따라 달라지는 형태다."
       },
       "context": {
-        "en": "Seoul’s 63 Building reopened as a cultural complex with art, dining and lifestyle. Hanwha Life’s infrastructure team set the strategy; studio fnt designed an identity that reads the building’s own architecture rather than adding new ornament.",
-        "ko": "63빌딩이 예술·미식·라이프스타일 복합문화공간으로 다시 문을 열었다. 한화생명 인프라기획팀이 전략을 세웠고, studio fnt는 새로운 장식 대신 건물이 가진 건축적 자산을 해석해 아이덴티티를 만들었다."
+        "en": "The Public Design Festival has been a major programme of the Korea Craft & Design Foundation (KCDF) since 2022. The 2026 theme, “Public Design Connecting Everyday and Community”, looks at the cycle of finding a place online, visiting it in person and sharing it afterwards.",
+        "ko": "공공디자인 페스티벌은 2022년부터 한국공예디자인문화진흥원(KCDF)의 주요 프로그램이다. 2026년 주제 ‘일상과 지역을 잇는 공공디자인’은 온라인에서 장소를 발견하고, 직접 방문하고, 경험을 나누는 순환을 다룬다."
       },
       "decisions": [
         {
-          "en": "The number 63 itself leads the logo, since the name is already a strong city asset.",
-          "ko": "이름 자체가 강한 도시 자산이라, 숫자 63을 로고 전면에 세웠다."
+          "en": "Keeps the recurring system of blue bars and red rings on a yellow background.",
+          "ko": "노란 바탕 위 파란 막대와 빨간 고리라는 반복 요소를 이어 썼다."
         },
         {
-          "en": "A square grid module drawn from the gold window grid, with wider proportions and softened corners to feel relaxed rather than towering.",
-          "ko": "금빛 창문 격자에서 사각 그리드 모듈을 끌어냈다. 과시적인 수직성 대신 여유가 느껴지도록 가로 비례와 모서리 곡률을 조정했다."
+          "en": "This year the flat shapes gain thickness to reflect visiting a place in person.",
+          "ko": "올해는 장소를 직접 찾아가는 경험을 담아 평면 도형에 두께를 줬다."
         },
         {
-          "en": "The symmetry of 6 and 3 yields a four-leaf-clover symbol.",
-          "ko": "6과 3이 이루는 대칭에서 네잎클로버 형태의 심볼을 찾았다."
-        },
-        {
-          "en": "An “Urban Flow” palette from the Han River, gardens and fireworks.",
-          "ko": "한강, 정원, 불꽃에서 온 ‘어반 플로우’ 팔레트."
+          "en": "With volume, each form looks different depending on where the viewer stands.",
+          "ko": "두께가 생기면서 보는 사람의 위치에 따라 형태가 달라 보인다."
         }
       ],
       "images": [
-        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/07152311/20260807062308-web_DSC00167.jpg"
+        "https://freight.cargo.site/w/2000/q/94/i/3a87363745271234fcde1045bdbaf4ecbb7d1e11a15452994cd17deaf14f883a/2.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/1b79eb2e08868122562090883a24f60bf73b448a2eecdf27a5d9e05f4ff05c06/3_A.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/4c93b382875053a8593399197c07af573689006a2e682dce5836c82024aa455a/4.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/0d2d348bdb39ac3845d0ebe7a77c3a2357ae4875442cbce2333ba5c428b8fd02/5_A.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/0fc2696e9373c2b5aadc29bd29087e679e22ce6d4ca89ce00e47275bf71e7bc5/6.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/f7d77b1dd1de555268a4b7382751a7162f9bf51b14417efccad2280a7f1f8095/7.jpg"
       ],
       "embed": true,
-      "lang": "ko",
-      "headline": "새 옷 입은 63빌딩, 브랜드 아이덴티티 디자인",
-      "headlineLang": "ko",
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
       "firstSeen": "2026-12-01"
     },
     {
@@ -2258,6 +2239,62 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "pentagram-alpha-bank",
+      "studio": "pentagram",
+      "brand": "Alpha Bank",
+      "title": "Alpha Bank",
+      "url": "https://www.pentagram.com/work/alpha-bank",
+      "date": {
+        "published": null,
+        "basis": "Pentagram project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "A symbol from an ancient silver coin is redrawn, and everything — type, icons, signage — grows from it.",
+        "ko": "고대 은화에서 온 심볼을 다시 그리고, 서체·아이콘·사인까지 모두 그 심볼에서 뻗어 나오게 했다."
+      },
+      "context": {
+        "en": "Alpha Bank’s 1972 logo was inspired by the silver stater of Aegina (479–456 BCE) in the bank’s collection. Pentagram redrew the symbol and built a visual language that adapts to different audiences and services while staying human, contemporary and trustworthy. The first expression is the branch in Kolonaki, Athens.",
+        "ko": "알파은행의 1972년 로고는 은행이 소장한 아이기나 은화(기원전 479–456년)에서 왔다. 펜타그램은 이 심볼을 다시 그리고, 다양한 고객과 서비스에 맞춰 변주되면서도 사람 냄새 나고 신뢰감 있는 시각 언어를 만들었다. 첫 적용은 아테네 콜로나키 지점이다."
+      },
+      "decisions": [
+        {
+          "en": "The redrawn symbol keeps the simple central-axis detail of the silver stater.",
+          "ko": "다시 그린 심볼은 은화의 중심축 디테일을 그대로 살렸다."
+        },
+        {
+          "en": "A five-weight custom typeface in Greek and Latin is derived from the symbol.",
+          "ko": "심볼에서 파생한 5가지 굵기의 전용 서체를 그리스어와 라틴 문자로 만들었다."
+        },
+        {
+          "en": "Wordmark, icon suite, signage, floor numbers and patterns all stem from the symbol.",
+          "ko": "워드마크, 아이콘, 사인, 층수 표기, 패턴까지 모두 심볼에서 나온다."
+        },
+        {
+          "en": "The new retail experience launches first in the Kolonaki branch.",
+          "ko": "새 매장 경험은 콜로나키 지점에서 처음 선보였다."
+        }
+      ],
+      "images": [
+        "https://pentagram-production.imgix.net/57d866f8-d76d-4943-9c77-6e9932d6cccc/DL_AlphaBank_01B.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=4%2C0%2C2992%2C1870&w=900&s=d7250449af158d98f8b8fbc2f692a28a",
+        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_06.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1920&w=1500&crop=1&dpr=2&fit=crop&h=1500&s=d72f990b28b740247ce5a029d4f3dc32",
+        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_08.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1688&w=1500&crop=1&dpr=2&fit=crop&h=844&s=82808e4c00abf3a6694e307253a8d79e",
+        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_11.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=36b847a07f21d1531ca84676e8f7f4c1",
+        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_12.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=6a71fc46fbce651df054877ab6530869",
+        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1447%2C1091&w=740&dpr=2&s=8a9c54ac055350d702ed2b5721a6f822"
+      ],
+      "embed": false,
+      "lang": "en",
+      "headline": "A new brand identity for one of Greece’s oldest financial institutions.",
+      "headlineLang": "en",
+      "video": {
+        "type": "vimeo",
+        "id": "1245170593",
+        "ratio": 1.9189
+      },
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "koto-oxford-street",
       "studio": "koto",
       "brand": "Oxford Street",
@@ -2363,61 +2400,6 @@
         "type": "mp4",
         "src": "https://cdn.sanity.io/files/6q3eaif3/production/de8dce8c3a4bdff95e39788d175b958980920999.mp4"
       },
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "wo-hyundai-card",
-      "studio": "wolffolins",
-      "brand": "Hyundai Card",
-      "title": "Hyundai Card",
-      "url": "https://www.wolffolins.com/work/hyundai-card",
-      "date": {
-        "published": null,
-        "basis": "Wolff Olins project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "“Architect of Change”: Wolff Olins turns Hyundai Card’s two decades of design into one ethos — and one card system.",
-        "ko": "‘Architect of Change’: 20년간의 현대카드 디자인을 하나의 철학과 하나의 카드 체계로 묶었다."
-      },
-      "context": {
-        "en": "Hyundai Card asked for a design ethos for a new era of design in Seoul. It had commissioned its own typeface in 2003, brought global artists to Korea from 2007 and built design and music libraries — excellent on their own, but no single impression came through. Wolff Olins researched in Seoul with customers, young Koreans and a local historian.",
-        "ko": "현대카드는 서울 디자인의 새 시대를 이끌 ‘디자인 철학’을 요청했다. 2003년 전용 서체, 2007년부터의 해외 아티스트 공연, 디자인·뮤직 라이브러리까지 하나하나는 훌륭했지만 하나의 인상으로 모이지 않았다. 울프올린스는 서울에서 고객, 젊은 세대, 지역 역사가와 함께 리서치했다."
-      },
-      "decisions": [
-        {
-          "en": "Research found young Koreans define themselves through taste and choice as traditional milestones move out of reach.",
-          "ko": "집·결혼·출산 같은 전통적 목표가 멀어지며, 젊은 세대는 취향과 선택으로 자신을 정의한다는 점을 발견했다."
-        },
-        {
-          "en": "The idea “Architect of Change”: the company builds new possibilities, and the choice stays with people.",
-          "ko": "‘Architect of Change’ 아이디어: 회사는 새로운 가능성을 짓고, 선택은 사람에게 남긴다."
-        },
-        {
-          "en": "Cards moved from one-off designs to a system: a fixed core (logo position, typeface) plus flexible elements that give each card its own world.",
-          "ko": "카드마다 새로 디자인하던 방식을, 로고 위치·서체 같은 고정 요소와 카드별 세계를 만드는 가변 요소의 체계로 바꿨다."
-        },
-        {
-          "en": "Entry cards M, X and Z use a generative system of bright colour and repetition.",
-          "ko": "입문 카드인 M, X, Z는 밝은 색과 반복을 쓰는 생성형 시스템으로 만들었다."
-        },
-        {
-          "en": "Modular packaging peels back a protective layer to reveal each card’s character; the ethos now appears on the packaging itself.",
-          "ko": "모듈형 패키지는 보호막을 벗기면 카드의 개성이 드러나고, 내부용이던 철학 문구가 패키지 겉면에 그대로 쓰였다."
-        }
-      ],
-      "images": [
-        "https://images.ctfassets.net/4rnblstkg79m/7wsg3V5G2FvgPIFrxW0hY8/5bf8e13a4fa30f443cef233438651063/1_Hyundai_Card.jpg",
-        "https://images.ctfassets.net/4rnblstkg79m/7xZ1vUWsydky1XUsxo6sI4/ed2ebc6e023347f00d185827d192999e/3_Hyundai_Card.jpg",
-        "https://images.ctfassets.net/4rnblstkg79m/1wjQEbh5cl4ZZmdcTFPTo7/ff5caa957836b9370836ccbf20d92138/8_Hyundai_Card.png",
-        "https://images.ctfassets.net/4rnblstkg79m/mOuMMFwWgyE4KJVQhY8Uh/c9412d55a58c4a6e513301b3b41269e1/12_Hyundai_Card.jpg",
-        "https://images.ctfassets.net/4rnblstkg79m/eocnoezSZkPpHBKajIRgb/47f76e31c57e35b65aeda7a70aab2d63/18_Hyundai_Card.jpg",
-        "https://images.ctfassets.net/4rnblstkg79m/39znYndkhgV4QYopAxKu5J/897769b2fb6576a2f20981e469208299/Hyundai_Card_collage_44.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Staying ahead of Seoul",
-      "headlineLang": "en",
       "firstSeen": "2026-12-01"
     },
     {
@@ -2623,6 +2605,156 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "okgo-lcdc-fair-2026",
+      "studio": "okgo",
+      "brand": "LCDC SEOUL",
+      "title": "LCDC Living Design Fair 2026",
+      "titleKo": "LCDC 리빙디자인페어 2026",
+      "url": "https://okgocorp.com/works/pvwonia68eln5ar0bpkd9pnr",
+      "date": {
+        "published": "2026",
+        "basis": "Year in the project title on STUDIO OKGO’s list",
+        "press": []
+      },
+      "sum": {
+        "en": "LCDC SEOUL’s world moves into a fair booth as a walk-through visual archive.",
+        "ko": "LCDC SEOUL의 세계를 박람회 공간으로 옮겨, 걸어 들어가는 시각 아카이브로 만들었다."
+      },
+      "context": {
+        "en": "LCDC SEOUL is a lifestyle platform where independent brands, culture and stories share one place. For its pop-up at Living Design Fair 2026, STUDIO OKGO did not recreate the original space or list its brands one by one; it reinterpreted LCDC’s accumulated stories, objects and experiences as an immersive exhibition.",
+        "ko": "LCDC SEOUL은 독립 브랜드와 문화, 이야기가 한 공간에 공존하는 라이프스타일 플랫폼이다. 리빙디자인페어 2026 팝업에서 스튜디오 오케이고는 기존 공간을 재현하거나 브랜드를 나열하지 않고, LCDC에 쌓인 이야기·오브제·경험을 몰입형 전시로 다시 풀었다."
+      },
+      "decisions": [
+        {
+          "en": "Identity translated into a “visual archive” rather than a showroom.",
+          "ko": "쇼룸이 아니라 ‘시각적 아카이브’로 아이덴티티를 옮겼다."
+        },
+        {
+          "en": "Space, content and interaction form one continuous narrative.",
+          "ko": "공간·콘텐츠·인터랙션이 하나로 이어지는 서사를 만든다."
+        },
+        {
+          "en": "Visitors discover LCDC’s identity by exploring, not by reading brand lists.",
+          "ko": "방문객은 브랜드 목록을 읽는 대신 둘러보며 LCDC의 정체성을 발견한다."
+        }
+      ],
+      "images": [
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/1_f348125b16.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/2_10cf3d178d.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/4_a49e7718a9.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/5_69686e9253.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/6_4cc373b860.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "okgo-ksm",
+      "studio": "okgo",
+      "brand": "Korean Street Market",
+      "title": "Korean Street Market",
+      "url": "https://okgocorp.com/works/m0dm259nmrwh6qsdtqiocts6",
+      "date": {
+        "published": null,
+        "basis": "STUDIO OKGO project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "Seoul street signs, hand lettering and delivery boxes become a fast-casual brand for France: “THIS IS SEOUL”.",
+        "ko": "서울의 간판·손글씨·배달 박스가 프랑스의 패스트 캐주얼 브랜드가 됐다. “THIS IS SEOUL”."
+      },
+      "context": {
+        "en": "KSM is a fast-casual F&B brand bringing the energy and honesty of Korean street culture to Paris and Nice. STUDIO OKGO distilled familiar Korean urban visuals into a contemporary brand language.",
+        "ko": "KSM은 한국 길거리 문화의 생동감을 파리와 니스에서 경험하게 하는 패스트 캐주얼 F&B 브랜드다. 스튜디오 오케이고는 한국 도시의 익숙한 시각 요소를 현대적인 브랜드 언어로 정리했다."
+      },
+      "decisions": [
+        {
+          "en": "Sources: street signs, handwritten lettering, delivery-box textures and neon colours.",
+          "ko": "재료: 거리 간판, 손글씨, 배달 박스 질감, 네온 컬러."
+        },
+        {
+          "en": "A bold, road-inspired symbol and graphic system for the movement and heat of the street.",
+          "ko": "‘길’에서 따온 굵은 심볼과 그래픽 시스템으로 거리의 속도와 열기를 표현했다."
+        },
+        {
+          "en": "Chicken characters Chiki & Cheki add humour and approachability.",
+          "ko": "치킨 캐릭터 치키 & 체키가 유머와 친근함을 더한다."
+        },
+        {
+          "en": "Every touchpoint sits under the slogan “THIS IS SEOUL”.",
+          "ko": "모든 접점을 슬로건 “THIS IS SEOUL” 아래로 묶었다."
+        }
+      ],
+      "images": [
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/KSM_fea424cf3b.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/1_7d6a4a13ce.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/2_941bdc3fe3.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/3_d8f57afae2.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/4_5092426876.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/5_9bb2df18e4.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "okgo-hanwha-wellness",
+      "studio": "okgo",
+      "brand": "Hanwha General Insurance",
+      "title": "Hanwha General Insurance Wellness Kit",
+      "titleKo": "한화손해보험 웰니스 키트",
+      "url": "https://okgocorp.com/works/xhwwgcebbplzi8p699p5tudc",
+      "date": {
+        "published": null,
+        "basis": "STUDIO OKGO project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "A rest kit for parents caring for hospitalised children, down to a pillow sized for the carer’s bed.",
+        "ko": "입원한 아이 곁을 지키는 보호자를 위한 휴식 키트. 보호자 침대 크기에 맞춘 베개까지."
+      },
+      "context": {
+        "en": "With Hanwha General Insurance, STUDIO OKGO designed “Voices for Long Nights”, a wellness kit for caregivers who stay beside hospitalised children around the clock and keep putting off their own rest. It creates small moments of rest and self-care inside the hospital.",
+        "ko": "스튜디오 오케이고가 한화손해보험과 함께, 입원한 아이 곁을 24시간 지키느라 자기 휴식을 미루는 보호자를 위한 웰니스 키트 ‘Voices for Long Nights’를 만들었다. 병원 안에서 짧은 휴식과 자기 돌봄의 순간을 만들어 준다."
+      },
+      "decisions": [
+        {
+          "en": "A pillow tailored to the dimensions of a caregiver’s hospital bed, plus eye mask and earplugs.",
+          "ko": "보호자용 병원 침대 치수에 맞춘 베개, 안대, 귀마개."
+        },
+        {
+          "en": "An aroma roll-on and gua sha comb for moments of sensory relaxation.",
+          "ko": "아로마 롤온과 괄사 빗으로 감각적인 이완을 돕는다."
+        },
+        {
+          "en": "An NFC-enabled voicebook plays encouragement from caregivers who walked a similar path.",
+          "ko": "NFC 보이스북으로 비슷한 길을 걸어온 보호자들의 응원 메시지를 들려준다."
+        },
+        {
+          "en": "Packaging and UX follow the moments of a caregiver’s day — resting, closing the eyes, softening noise, releasing tension.",
+          "ko": "패키지와 사용 경험을 보호자의 하루 순간(기대기, 눈 감기, 소음 줄이기, 긴장 풀기)에 맞춰 설계했다."
+        }
+      ],
+      "images": [
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/01_10f0aaf99a.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/02_fe3f6b7a1d.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/03_2f91f2412a.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/04_1_c89a4c0adb.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/05_1_8dec788fec.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/09_1_27f3dfca9c.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "okgo-ephemera",
       "studio": "okgo",
       "brand": "Café Ephemera",
@@ -2674,115 +2806,6 @@
       "video": {
         "type": "mp4",
         "src": "https://player.vimeo.com/progressive_redirect/playback/1143687776/rendition/1440p/file.mp4?loc=external&signature=9ec376382e2013f7a8e6c95e723a8d26127030b5ec4e4587af583e789544532d"
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "okgo-theventures",
-      "studio": "okgo",
-      "brand": "TheVentures",
-      "title": "TheVentures",
-      "url": "https://okgocorp.com/works/d62kxfalncxcmlax3bwaug9u",
-      "date": {
-        "published": null,
-        "basis": "STUDIO OKGO project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "An early-stage VC trades an outdated, forgettable logo for a younger identity with its own illustration style.",
-        "ko": "오래되고 눈에 띄지 않던 로고를 버리고, 고유한 일러스트 스타일을 가진 젊은 VC 브랜드로."
-      },
-      "context": {
-        "en": "TheVentures, a Korean early-stage investment firm founded in 2014, had outdated branding, a logo that didn’t stand out among other VCs, and a need to reflect expanded investment stages and global ambitions. STUDIO OKGO rebranded it to feel younger and more innovative while keeping its trusted image.",
-        "ko": "2014년 설립된 국내 얼리스테이지 VC 더벤처스는 낡은 브랜딩, 다른 VC 사이에서 묻히는 로고, 넓어진 투자 단계와 글로벌 진출에 맞는 아이덴티티가 필요했다. 스튜디오 오케이고는 신뢰는 지키면서 더 젊고 혁신적으로 보이도록 리브랜딩했다."
-      },
-      "decisions": [
-        {
-          "en": "A new logo designed to stand out among VC logos.",
-          "ko": "VC 로고들 사이에서 구별되는 새 로고를 만들었다."
-        },
-        {
-          "en": "A cohesive illustration style gives the brand a recognisable voice.",
-          "ko": "통일된 일러스트 스타일로 브랜드의 목소리를 만들었다."
-        },
-        {
-          "en": "The investment-process web page was redesigned.",
-          "ko": "투자 프로세스 웹페이지를 새로 설계했다."
-        },
-        {
-          "en": "A welcome kit for founders brings the brand into the relationship from day one.",
-          "ko": "창업자를 위한 웰컴 키트로 투자 첫날부터 브랜드를 경험하게 했다."
-        }
-      ],
-      "images": [
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/The_Ventures_04_e79b7cc8d4.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/The_Ventures_02_a4d0826377.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/The_Ventures_05_e90b786986.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/The_Ventures_03_33cf5a86ed.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/The_Ventures_11_bdc4effc16.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": null,
-      "headlineLang": null,
-      "video": {
-        "type": "mp4",
-        "src": "https://player.vimeo.com/progressive_redirect/playback/1107336930/rendition/1080p/file.mp4?loc=external&signature=c1a5647f0c94751f25d1a19f5aebcc6ed14f205082f088789a3637c20a2b0622"
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "okgo-slamburger",
-      "studio": "okgo",
-      "brand": "SLAM BURGER",
-      "title": "SLAM BURGER",
-      "url": "https://okgocorp.com/works/mbeeatqn7en579kr5ahxx8br",
-      "date": {
-        "published": null,
-        "basis": "STUDIO OKGO project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "A burger brand built as a wrestling universe: Tiger Slam and three masked masters, one per ingredient.",
-        "ko": "레슬링 세계관으로 만든 버거 브랜드: 타이거 슬램과 재료를 상징하는 마스크 마스터 셋."
-      },
-      "context": {
-        "en": "SLAM BURGER is a handcrafted burger brand rooted in street culture. STUDIO OKGO led the full creative direction — naming, positioning, visual identity, character development and spatial branding — and directed and executed the physical space.",
-        "ko": "슬램버거는 스트리트 컬처에 뿌리를 둔 수제 버거 브랜드다. 스튜디오 오케이고가 네이밍과 포지셔닝부터 비주얼 아이덴티티, 캐릭터 개발, 공간 브랜딩까지 전체 크리에이티브 디렉션을 맡았고, 실제 공간도 직접 연출하고 구현했다."
-      },
-      "decisions": [
-        {
-          "en": "Brand universe: Tiger Slam, a cub from Tiger Town, trains to become a slam-ring legend.",
-          "ko": "세계관: 타이거 타운의 아기 호랑이 ‘타이거 슬램’이 슬램 링의 전설을 꿈꾸며 훈련한다."
-        },
-        {
-          "en": "Three masters map to burger ingredients — Mask Pig (power), Mask Bull (discipline), Mask Chicken (agility).",
-          "ko": "세 명의 마스터는 버거 재료와 연결된다. 마스크 피그(힘), 마스크 불(규율), 마스크 치킨(민첩)."
-        },
-        {
-          "en": "Eating a burger is framed as a performance; the store becomes a stage.",
-          "ko": "버거 먹는 행위를 하나의 퍼포먼스로 보고, 매장을 무대로 만들었다."
-        },
-        {
-          "en": "Naming, mascot system and spatial pop-up were designed as one piece.",
-          "ko": "네이밍, 마스코트 시스템, 팝업 공간을 하나로 설계했다."
-        }
-      ],
-      "images": [
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/3_3def27c55d.png",
-        "https://sgp1.digitaloceanspaces.com/okgo-v2-storage/4_07adccc828.png",
-        "https://sgp1.digitaloceanspaces.com/okgo-v2-storage/5_ffdde28d3d.png",
-        "https://sgp1.digitaloceanspaces.com/okgo-v2-storage/6_3e26761c92.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/9_a60986e4af.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/11_991818b263.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": null,
-      "headlineLang": null,
-      "video": {
-        "type": "mp4",
-        "src": "https://player.vimeo.com/progressive_redirect/playback/1101107097/rendition/1080p/file.mp4?loc=external&signature=0f92c2f5c4364e1d9fc553f8a365447a5e66559a85f01602ac3ce2c4242a3a28"
       },
       "firstSeen": "2026-12-01"
     },
@@ -3179,57 +3202,50 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "px-dorco",
+      "id": "px-km",
       "studio": "plusx",
-      "brand": "DORCO",
-      "title": "DORCO",
-      "titleKo": "도루코",
-      "url": "https://www.plus-ex.com/source/iframe/portfolio/dorco.html",
+      "brand": "KOLON MALL",
+      "title": "KOLON MALL Mobile App & Web renewal",
+      "titleKo": "코오롱몰 앱·웹 리뉴얼",
+      "url": "https://www.plus-ex.com/source/iframe/portfolio/km.html",
       "date": {
         "published": null,
-        "basis": "Plus X project page shows no publish date",
+        "basis": "Plus X project page shows no date",
         "press": []
       },
       "sum": {
-        "en": "“Leading-Edge”: DORCO’s identity is built on a single, precisely drawn line — the perfect cut.",
-        "ko": "‘Leading-Edge’: 도루코의 아이덴티티를 정교하게 그은 한 줄, 즉 ‘완벽한 절삭’ 위에 세웠다."
+        "en": "Kolon’s online mall stops looking like a Kolon-only store and becomes an editorial lifestyle platform.",
+        "ko": "코오롱몰이 ‘코오롱 전용 몰’ 이미지를 벗고 편집형 라이프스타일 플랫폼으로 바뀌었다."
       },
       "context": {
-        "en": "Founded in Korea in 1955, DORCO was fourth in the world in system razors by 2024 and launched the world’s first seven-blade razor in 2014. Selling in 130+ countries under its own brand and private labels, it worked with Plus X to re-imprint its technology and 70 years of sincerity on the global market after COVID-19.",
-        "ko": "1955년 설립된 도루코는 2024년 시스템 면도기 세계 점유율 4위, 2014년 세계 최초 7중날 면도기를 낸 기업이다. 130여 개국에 자체 브랜드와 PB로 진출해 있으며, 코로나 이후 글로벌 시장에 기술력과 70년의 진정성을 다시 각인시키려 Plus X와 ‘도루코다움’을 정립했다."
+        "en": "KolonMall began as Kolon FnC’s official online store and grew into a multi-brand platform for fashion, beauty and living, but shoppers still saw it as a Kolon (Kolon Sport) mall. Plus X set a new BX strategy for an independent, editorial commerce platform and rebuilt the app and web UX/UI so content, products and recommendations connect.",
+        "ko": "코오롱몰은 코오롱FnC 공식 온라인몰로 시작해 패션·뷰티·리빙 브랜드가 모인 플랫폼으로 커졌지만, 소비자에게는 여전히 코오롱(코오롱스포츠) 몰로 인식됐다. 플러스엑스는 독립적인 편집형 커머스 플랫폼을 위한 BX 전략을 세우고, 콘텐츠·상품·추천이 이어지도록 앱과 웹의 UX/UI를 새로 짰다."
       },
       "decisions": [
         {
-          "en": "Brand core “Leading-Edge”: technology no one can easily match, plus the spirit to keep challenging.",
-          "ko": "브랜드 코어 ‘Leading-Edge’: 쉽게 범접할 수 없는 기술력과 멈추지 않는 도전 정신."
+          "en": "Brand line “VARIOUS CATEGORIES, A DISCERNING EYE” for a curated rather than in-house mall.",
+          "ko": "자사몰이 아닌 큐레이션 몰을 위한 문장 “VARIOUS CATEGORIES, A DISCERNING EYE”."
         },
         {
-          "en": "An extended-width logo signals global ambition; fine details come from the idea of the perfect cut.",
-          "ko": "넓게 펼친 Extended 스타일 로고로 글로벌 포부를, ‘완벽한 절삭’에서 온 디테일로 섬세함을 담았다."
+          "en": "Started from three problems: weak search, content cut off from products, recommendations without context.",
+          "ko": "세 가지 문제에서 출발했다: 쓸모 적은 검색, 상품과 끊긴 콘텐츠, 맥락 없는 추천."
         },
         {
-          "en": "Key visual from “drawing a stroke” (획을 긋다): one fine line stands for DORCO and the boundary others can’t cross.",
-          "ko": "키비주얼은 ‘획을 긋다’에서 출발했다. 섬세한 한 줄이 도루코 자체이자 타 브랜드가 넘볼 수 없는 경계다."
+          "en": "Funnel data drove priorities, e.g. a 0.3% purchase conversion and heavy reliance on search.",
+          "ko": "구매 전환율 0.3%, 검색 의존도 등 퍼널 데이터로 개선 우선순위를 정했다."
         },
         {
-          "en": "Heritage red used since 1955, renewed and paired with a metallic grey scale.",
-          "ko": "1955년부터 쓴 레드를 현대적으로 다듬고, 금속을 떠올리는 그레이 스케일을 더했다."
-        },
-        {
-          "en": "GT America for multilingual consistency; line icons from the key visual mark product USPs on packs.",
-          "ko": "다국어를 지원하는 GT America로 통일하고, 키비주얼 선에서 나온 라인 아이콘으로 패키지에 제품 특징을 표시했다."
-        },
-        {
-          "en": "A sub-brand modifier system and an optional colourful palette for product lines and seasons.",
-          "ko": "하위 브랜드 모디파이어 시스템과 제품군·시즌용 옵셔널 컬러 팔레트를 따로 두었다."
+          "en": "Four UX principles: Straightforward, Discovery, Context, Engagement — products placed inside the content flow.",
+          "ko": "UX 원칙 4가지(Straightforward·Discovery·Context·Engagement): 콘텐츠 흐름 안에 상품을 배치했다."
         }
       ],
       "images": [
-        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_1_Main.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_2_Industry_1.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_4_Logo.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_2_Industry_2.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_2_Industry_3.jpg"
+        "https://storage.plus-ex.com/pr/img/experience/detail/km/01_mockup_01.png",
+        "https://storage.plus-ex.com/pr/img/experience/detail/km/03_img_01.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/km/08_img_01.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/km/11_img_01.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/km/14_img_03.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/km/01_mockup_02.png"
       ],
       "embed": true,
       "lang": "ko",
@@ -3238,165 +3254,102 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "sam-pulmuone",
+      "id": "sam-samsung-ai-center",
       "studio": "samseoul",
-      "brand": "Pulmuone",
-      "title": "Pulmuone",
-      "titleKo": "풀무원",
-      "url": "https://samseoul.com/branding/pulmuone",
+      "brand": "Samsung AI Center",
+      "title": "Samsung AI Center",
+      "titleKo": "삼성전자 AI센터",
+      "url": "https://samseoul.com/branding/samsung-ai-center",
       "date": {
         "published": "2025",
         "basis": "Date field on SAM SEOUL project page",
         "press": []
       },
       "sum": {
-        "en": "“Right food” redefined from product attributes to the value of choosing — a customer-facing identity system.",
-        "ko": "‘바른먹거리’를 제품의 속성에서 ‘선택의 가치’로. 고객이 알아보는 브랜드 아이덴티티 체계를 새로 만들었다."
+        "en": "An in-house AI centre gets a brand built on the exclamation mark — flipped, it becomes a thinking “I”.",
+        "ko": "사내 AI센터 브랜드의 핵심은 느낌표. 뒤집으면 생각하는 ‘I’가 된다."
       },
       "context": {
-        "en": "Pulmuone’s “바른먹거리” (right food) has long set the standard in Korean food — it first promoted organic food and introduced nutrition labelling. Today the idea spans convenience food, plant-based eating, animal welfare, food tech and sustainability, so SAM SEOUL built a Brand Identity System that lets customers recognise this changed identity.",
-        "ko": "풀무원의 ‘바른먹거리’는 유기농을 처음 알리고 영양성분 표시를 도입하는 등 오랫동안 식품 업계의 기준이었다. 이제 바른먹거리는 간편식, 식물성, 동물복지, 푸드테크, 지속가능성까지 넓어져 ‘선택’의 문제가 됐고, 샘서울은 바뀐 정체성을 고객이 직관적으로 알아볼 수 있는 BIS를 구축했다."
+        "en": "Samsung Electronics’ AI Center finds and spreads AI technology inside the company and shifts how employees work. SAM SEOUL built a brand system for its touchpoints — the AI portal, best-practice sharing, the Samsung AI Forum — so complex AI ideas read clearly even for non-technical staff.",
+        "ko": "삼성전자 AI센터는 사내 AI 기술을 발굴·확산하고 임직원의 일하는 방식을 AI 중심으로 바꾸는 조직이다. 샘서울은 AI 포털, 사례 공유, Samsung AI Forum까지 센터의 접점에 쓰일 브랜드 시스템을 만들어, 기술을 모르는 구성원도 메시지를 쉽게 받아들이게 했다."
       },
       "decisions": [
         {
-          "en": "Moves “right food” from what the product is to how it was made and what future it leads to.",
-          "ko": "바른먹거리의 의미를 ‘무엇을 먹느냐’에서 ‘어떻게 만들어졌고 어떤 미래로 이어지느냐’로 넓혔다."
+          "en": "Core symbol: the exclamation mark — a dot as a small question or first action.",
+          "ko": "핵심 상징은 느낌표: 점 하나가 작은 질문이자 첫 실행을 뜻한다."
         },
         {
-          "en": "Perception of “Pulmuone-ness” was tested from several angles and fed into both verbal and visual systems.",
-          "ko": "‘풀무원다움’에 대한 인식을 여러 각도로 검증해 언어와 시각 체계에 반영했다."
+          "en": "Inverted, the “!” reveals a thinking “I”: the user as someone who questions and decides.",
+          "ko": "느낌표를 뒤집으면 생각하는 ‘I’가 드러난다. 스스로 묻고 판단하는 사용자를 상징한다."
         },
         {
-          "en": "A graphic motif rooted in the Pulmuone symbol keeps internal communication consistent and efficient.",
-          "ko": "풀무원 심볼에서 뿌리를 둔 그래픽 모티프로 내부 커뮤니케이션의 효율과 일관성을 높였다."
+          "en": "Dots connecting and spreading become the graphic language for ideas diverging and accumulating.",
+          "ko": "점들이 연결되고 퍼지는 모습을 아이디어가 발산·축적되는 그래픽 언어로 썼다."
         },
         {
-          "en": "Illustration, photography and applications make a trusted food company feel friendlier and more fun.",
-          "ko": "일러스트·사진·애플리케이션에서 전통 식품기업의 신뢰는 지키되 더 친근하고 즐겁게 보이도록 했다."
+          "en": "Icons, patterns, colour palette and typography systemised into an asset library for portal, newsletters, posters and event key visuals.",
+          "ko": "아이콘·패턴·컬러·타이포그래피를 에셋 라이브러리로 정리해 포털, 뉴스레터, 포스터, 행사 키비주얼에 바로 쓰게 했다."
         }
       ],
       "images": [
-        "https://framerusercontent.com/assets/7cR5dZNrNUvghE2y95HNKUH0I.jpg",
-        "https://framerusercontent.com/images/cO0EpPptdqk1CJaWplEQ7R5gho.jpg"
+        "https://framerusercontent.com/images/UEcu8uWBlBAEnPrEqJTGqQeC4.jpg",
+        "https://framerusercontent.com/images/k1yZbyZ0baHbZLahVujsHMteE.png"
       ],
       "embed": true,
       "lang": "ko",
-      "headline": "바른먹거리, 풀무원",
+      "headline": "모두의 언어로, AI가 일상이 되도록.",
       "headlineLang": "ko",
-      "video": {
-        "type": "vimeo",
-        "id": "1153999843",
-        "ratio": 1.6083
-      },
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "sam-teamcj",
+      "id": "sam-reser",
       "studio": "samseoul",
-      "brand": "TEAM CJ",
-      "title": "TEAM CJ",
-      "url": "https://samseoul.com/branding/team-cj",
+      "brand": "RESER",
+      "title": "RESER",
+      "titleKo": "르세르",
+      "url": "https://samseoul.com/branding/reser",
       "date": {
-        "published": "2025",
+        "published": "2024",
         "basis": "Date field on SAM SEOUL project page",
         "press": []
       },
       "sum": {
-        "en": "CJ’s sports sponsorship brand gets one dynamic identity across swimming, golf, skating and snowboarding.",
-        "ko": "CJ그룹 스포츠 후원 브랜드 TEAM CJ가 수영·골프·스케이팅·스노보드를 하나로 묶는 역동적인 아이덴티티를 얻었다."
+        "en": "Slow ageing, not anti-ageing: a wordmark that visibly “subtracts” skincare steps.",
+        "ko": "안티에이징이 아니라 슬로우 에이징. 스킨케어 단계를 ‘덜어내는’ 과정을 워드마크로 그렸다."
       },
       "context": {
-        "en": "TEAM CJ is CJ Group’s sports sponsorship brand, backing athletes in swimming, golf, speed skating, snowboarding and more on the world stage. SAM SEOUL built a visual identity that carries their passion and challenge as one consistent experience and makes the vision of becoming global No.1 in sport clearer.",
-        "ko": "TEAM CJ는 수영, 골프, 스피드스케이팅, 스노보드 등 여러 종목 선수와 함께 세계 무대에 도전하는 CJ그룹의 스포츠 후원 브랜드다. 샘서울은 선수들의 열정과 도전을 하나의 일관된 경험으로 전하고 ‘스포츠 글로벌 No.1’ 비전을 선명하게 보여 주는 비주얼 아이덴티티를 만들었다."
+        "en": "RESER is a skincare brand built on an “Equalizing System” that helps skin recover its own balance — oil and moisture, exfoliation and renewal, glycation and oxidation. Rather than more steps and ingredients, it proposes fewer, lighter steps, and SAM SEOUL carried that philosophy into the brand concept and visual identity.",
+        "ko": "르세르는 유수분, 각질과 재생, 당화와 산화 같은 피부 기전을 다뤄 피부 스스로 균형을 되찾게 하는 ‘이퀄라이징 시스템’을 바탕으로 한 스킨케어 브랜드다. 단계를 늘리기보다 가볍고 간결하게 덜어내는 방식을 제안하고, 샘서울이 이 철학을 브랜드 콘셉트와 비주얼 아이덴티티로 옮겼다."
       },
       "decisions": [
         {
-          "en": "The system is built around athletes’ movement and ever-expanding possibility.",
-          "ko": "비주얼 시스템을 선수들의 움직임과 계속 확장되는 가능성을 중심으로 짰다."
+          "en": "Positioning: healthy slow ageing to sustain today’s skin, not draining anti-ageing to return to the past.",
+          "ko": "포지셔닝: 과거로 돌아가려는 안티에이징이 아니라 오늘의 피부를 지키는 건강한 슬로우 에이징."
         },
         {
-          "en": "CJ’s own brand assets are extended into a dynamic visual language specific to TEAM CJ.",
-          "ko": "CJ의 고유 브랜드 자산을 TEAM CJ만의 역동적인 시각 언어로 확장했다."
+          "en": "Brand idea: from heavy to light, from complex to simple.",
+          "ko": "브랜드 아이디어: 무거움에서 가벼움으로, 복잡함에서 간결함으로."
         },
         {
-          "en": "One identity links different sports and athletes while staying recognisable in match and content settings.",
-          "ko": "서로 다른 종목과 선수를 하나의 정체성으로 묶어, 경기장과 콘텐츠 어디서든 알아보이게 했다."
+          "en": "The wordmark expresses the act of taking away excess skincare steps.",
+          "ko": "워드마크는 과한 스킨케어 단계를 덜어내는 과정을 표현한다."
         },
         {
-          "en": "Scope covered design strategy, visual identity, applications and content design.",
-          "ko": "디자인 전략, 비주얼 아이덴티티, 애플리케이션, 콘텐츠 디자인까지 맡았다."
+          "en": "The visual system shows the skin’s balance and a sustainable cycle.",
+          "ko": "비주얼 시스템은 피부의 올바른 균형과 지속 가능한 순환을 시각화했다."
         }
       ],
       "images": [
-        "https://framerusercontent.com/assets/bl86Mj082YnXjng2ouwL3wcX1s.jpg",
-        "https://framerusercontent.com/images/Bh5sUUE9J1V24hua2ctrcCOB4KY.jpg",
-        "https://framerusercontent.com/images/NtdCH5Woh9R23BNOXy9mI97m0NQ.jpg",
-        "https://framerusercontent.com/images/G5QfLLNCOvKb5tpF2Tazfea2g.jpg"
+        "https://framerusercontent.com/images/89TWGjLWB1BW9w5RyPsmPj7XuYA.jpg",
+        "https://framerusercontent.com/images/8Yqk8jMROvPR78Ni9Eq76leRuY.jpg",
+        "https://framerusercontent.com/images/Jwollfq7MTWVOgQHMpBexFX34Mc.jpg",
+        "https://framerusercontent.com/images/HVAOx6crLAstckNz6hRkq9ENNCY.jpg",
+        "https://framerusercontent.com/images/30R4ZRN5yAosrj9jlIL6TAJQ.jpg"
       ],
       "embed": true,
       "lang": "ko",
-      "headline": "가능성에 대한 꿈과 도전, TEAM CJ",
+      "headline": "덜어냄 속에서 선명해지는 변화, 르세르",
       "headlineLang": "ko",
-      "video": {
-        "type": "vimeo",
-        "id": "1168816071",
-        "ratio": 1.775
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "okgo-lbox",
-      "studio": "okgo",
-      "brand": "LBOX",
-      "title": "LBOX",
-      "titleKo": "엘박스",
-      "url": "https://okgocorp.com/works/x3ati6u5or9flv0i8para1c1",
-      "date": {
-        "published": null,
-        "basis": "STUDIO OKGO project page shows no publish date",
-        "press": []
-      },
-      "sum": {
-        "en": "A legal-tech platform’s “L” becomes two planes meeting at a point, in a transparent material for open information.",
-        "ko": "리걸테크 엘박스의 ‘L’을 두 면이 만나는 교차점으로, 투명한 소재로 법과 정보의 투명성을 표현했다."
-      },
-      "context": {
-        "en": "LBOX was founded in 2019 to tackle information asymmetry in Korea’s legal market with data, launching a court-decision research service in 2020 and growing into the country’s leading legal-tech platform. STUDIO OKGO rebranded it to signal technical strength while feeling trustworthy.",
-        "ko": "엘박스는 법률 정보의 비대칭을 데이터로 풀겠다며 2019년 설립돼, 2020년 판결문 리서치 서비스를 시작으로 한국 대표 리걸테크 플랫폼이 됐다. 스튜디오 오케이고는 기술력을 상징하면서도 신뢰가 느껴지도록 리브랜딩했다."
-      },
-      "decisions": [
-        {
-          "en": "In-depth interviews with about 20 people, staff and lawyer clients, led to the slogan “Where Law Meets People”.",
-          "ko": "내부 구성원과 고객 변호사 등 20여 명을 깊이 인터뷰해 ‘법과 사람이 만나는 곳(Where Law Meets People)’이라는 슬로건을 정했다."
-        },
-        {
-          "en": "The symbol reinterprets the L as two sides meeting at an intersection that points to a new place — technology meeting people.",
-          "ko": "심볼은 L을 두 면이 교차점에서 만나 새 지점을 가리키는 형태로 재해석해, 기술과 사람의 만남을 표현했다."
-        },
-        {
-          "en": "A transparent material stands for the transparency of law and information.",
-          "ko": "투명한 소재로 법과 정보의 투명성을 상징했다."
-        },
-        {
-          "en": "A motion version of the symbol works as a flexible tool for the brand’s technology anywhere.",
-          "ko": "모션을 입힌 심볼을 어디서든 기술력을 보여 주는 도구로 쓰게 했다."
-        }
-      ],
-      "images": [
-        "https://sgp1.digitaloceanspaces.com/okgo-v2-storage/Lbox_02_ca3a5ed966.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Lbox_03_d1b697e736.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Lbox_05_42b0d1b350.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Lbox_06_44265eab21.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Lbox_07_4c148fef91.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": null,
-      "headlineLang": null,
-      "video": {
-        "type": "mp4",
-        "src": "https://player.vimeo.com/progressive_redirect/playback/1012622602/rendition/1080p/file.mp4?loc=external&signature=34557f80369f39ab2f9a0dca96c8e2f6892e282dfb6a9d2ff36b734d59391c37"
-      },
       "firstSeen": "2026-12-01"
     },
     {
@@ -3447,6 +3400,60 @@
       "lang": "en",
       "headline": null,
       "headlineLang": null,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "base-very-edie",
+      "studio": "basedesign",
+      "brand": "Very Edie",
+      "title": "Very Edie",
+      "url": "https://www.basedesign.com/projects/very-edie",
+      "date": {
+        "published": null,
+        "basis": "Base Design project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "A refillable lipstick worn like jewellery gets a one-idea identity: red.",
+        "ko": "보석처럼 착용하는 리필형 립스틱에, 단 하나의 아이디어 ‘빨강’으로 아이덴티티를 만들었다."
+      },
+      "context": {
+        "en": "Very Edie is a Belgian lipstick brand founded by make-up artist Florence Teerlinck and creative brand director Tamara De Mey: a few essentials instead of endless shades. Its sculptural, refillable case by Stéphanie D’heygere can be worn on the lips or clipped to clothes. BaseBRU had to build a brand around an object that was already “dressed” without competing with it.",
+        "ko": "Very Edie는 메이크업 아티스트 Florence Teerlinck와 크리에이티브 디렉터 Tamara De Mey가 만든 벨기에 립스틱 브랜드다. 끝없는 색상 대신 몇 가지 핵심 제품만 낸다. Stéphanie D’heygere가 디자인한 리필형 케이스는 입술에 바르거나 옷에 꽂는 브로치처럼 쓸 수 있다. 베이스 브뤼셀의 과제는 이미 ‘옷을 입은’ 오브제와 경쟁하지 않는 브랜드를 만드는 것이었다."
+      },
+      "decisions": [
+        {
+          "en": "Red is the whole idea, not an accent: red on red, type on red, objects on red.",
+          "ko": "빨강은 포인트 컬러가 아니라 아이디어 전체다: 빨강 위의 빨강, 빨강 위의 글자, 빨강 위의 오브제."
+        },
+        {
+          "en": "A distinctive wordmark, a monogram and a refined typographic language.",
+          "ko": "개성 있는 워드마크, 모노그램, 정제된 타이포그래피 언어."
+        },
+        {
+          "en": "Packaging that “knows when to make an entrance and when to leave the room”.",
+          "ko": "나설 때와 물러설 때를 아는 패키지 시스템."
+        },
+        {
+          "en": "Art direction on close-ups, texture and materiality; website with Pablo gives the product room to move.",
+          "ko": "클로즈업·질감·소재 중심의 아트 디렉션. Pablo와 만든 웹사이트는 제품이 움직일 공간을 준다."
+        },
+        {
+          "en": "The name nods to 1960s icon Edie Sedgwick.",
+          "ko": "이름은 1960년대 아이콘 에디 세지윅에서 따왔다."
+        }
+      ],
+      "images": [
+        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_Thumbnail.png",
+        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_01_product.png",
+        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_02_product.png",
+        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_02_postcard.png",
+        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_03_scan_2026-11-30-181102_ycaq.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "The art of being very.",
+      "headlineLang": "en",
       "firstSeen": "2026-12-01"
     },
     {
@@ -3516,108 +3523,52 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "base-thehyundai",
+      "id": "base-bvn100",
       "studio": "basedesign",
-      "brand": "The Hyundai",
-      "title": "The Hyundai Hi",
-      "titleKo": "더현대 하이",
-      "url": "https://www.basedesign.com/projects/-the-hyundai-hi",
+      "brand": "BVN",
+      "title": "BVN100",
+      "url": "https://www.basedesign.com/projects/bvn100",
       "date": {
         "published": null,
         "basis": "Base Design project page shows no date",
         "press": []
       },
       "sum": {
-        "en": "The Hyundai’s app “HiHi”: discover, collect, share — with a glossy gem instead of search and compare.",
-        "ko": "더현대의 앱 ‘하이하이’: 검색·비교 대신 발견·수집·공유, 그 중심에 반짝이는 ‘젬’."
+        "en": "An architecture firm’s 100 years told as an open-world archive of 3D objects.",
+        "ko": "건축사무소의 100년을 3D 오브제로 된 오픈월드 아카이브로 풀었다."
       },
       "context": {
-        "en": "Korean e-commerce runs on speed, price and mobile, which risked flattening premium retail. Ten years after naming and shaping The Hyundai, BaseNYC returned to carry its hospitality and curation into the phone, leading naming, brand and digital strategy, identity, art direction and UI/UX.",
-        "ko": "한국 이커머스는 속도·가격·모바일 경쟁이라 프리미엄 백화점이 그대로 들어가면 평범해질 위험이 있었다. 10년 전 더현대의 이름과 브랜드를 만든 BaseNYC가 다시 맡아, 백화점의 환대와 큐레이션을 휴대폰 안으로 옮겼다. 네이밍, 브랜드·디지털 전략, 아이덴티티, 아트 디렉션, UI/UX를 이끌었다."
+        "en": "In 2026 the Australian architecture practice BVN marked 100 years since Arthur Bligh founded it in Toowoomba in 1926. After six years shaping BVN’s brand and website, Base built a centenary campaign and micro-site that brings projects, drawings, conversations and personal artefacts into public view and keeps growing after the centenary.",
+        "ko": "호주 건축사무소 BVN이 1926년 아서 블라이가 투움바에서 설립한 지 100년을 맞았다. 6년간 BVN의 브랜드와 웹사이트를 함께 만들어 온 베이스가 100주년 캠페인과 마이크로사이트를 만들었다. 프로젝트, 도면, 대화, 개인 소장품을 공개하고, 100주년 이후에도 계속 쌓이도록 설계했다."
       },
       "decisions": [
         {
-          "en": "Name “HiHi”: a greeting twice over — hospitality made audible in two syllables.",
-          "ko": "이름 ‘하이하이’: 인사를 두 번 하는 말로, 환대를 두 음절에 담았다."
+          "en": "Treated as an open-world environment: part archive, part game board.",
+          "ko": "아카이브이자 게임판인 오픈월드 환경으로 설계했다."
         },
         {
-          "en": "Not search and compare but discover, collect, share.",
-          "ko": "검색·비교가 아니라 발견·수집·공유를 핵심 경험으로 잡았다."
+          "en": "A growing collection of 3D models sits on an open isometric landscape in one visual language.",
+          "ko": "계속 늘어나는 3D 모델들이 하나의 시각 언어로 아이소메트릭 지형 위에 놓인다."
         },
         {
-          "en": "The “gem”, a tactile glossy icon, is collected while browsing 3,000 brands and shapes the feed.",
-          "ko": "촉감 있는 반짝이는 아이콘 ‘젬’을 3,000개 브랜드를 둘러보며 모으고, 그 젬이 피드를 만든다."
+          "en": "Elastic scale: a skyscraper sits beside a gavel, a bottle or a stack of plans, giving landmarks and small traces equal standing.",
+          "ko": "스케일을 일부러 늘였다 줄였다: 고층빌딩 옆에 의사봉, 병, 도면 더미가 같은 무게로 놓인다."
         },
         {
-          "en": "Brands appear as shop-in-shops and curated rooms; a “Me Space” lets users build a room of their own.",
-          "ko": "브랜드는 숍인숍과 큐레이션 룸으로 보이고, ‘Me Space’에서 나만의 방을 꾸민다."
-        },
-        {
-          "en": "The in-house team ran with the system — gem-collection ads, live streams, a TV stylist show; 700,000 users in the first month.",
-          "ko": "내부 팀이 이 언어로 젬 컬렉션 광고, 라이브, TV 스타일리스트 서바이벌까지 만들었고, 첫 달 사용자 70만 명을 모았다."
+          "en": "Selecting an object opens photographs, drawings, films and conversations; related stories link discoveries.",
+          "ko": "오브제를 고르면 사진·도면·영상·대화가 열리고, 관련 이야기로 이어진다."
         }
       ],
       "images": [
-        "https://basedesign2.imgix.net/images/vimeo-1207410618-thumbnail_2026-07-30-131101_hbir.jpg",
-        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_OOH_01_2026-07-06-194923_qdud.png",
-        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_Campaign_Placeholder_2026-07-06-160242_puep.png",
-        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_MobileIcon.png",
-        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_PinkBag_2026-07-06-185547_ckck.png",
-        "https://basedesign2.imgix.net/images/Pink_Bubble_Phone_0706.png"
+        "https://basedesign2.imgix.net/images/BVN100_Cover-Media_Final.png",
+        "https://basedesign2.imgix.net/images/1812004_000_N1404_website.jpg",
+        "https://basedesign2.imgix.net/images/1812004_000_N1335.jpg",
+        "https://basedesign2.imgix.net/images/vimeo-1243502302-thumbnail.jpg",
+        "https://basedesign2.imgix.net/images/vimeo-1243502299-thumbnail.jpg"
       ],
       "embed": true,
       "lang": "en",
-      "headline": "Browsing as leisure, shopping as joy.",
-      "headlineLang": "en",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "base-mocala",
-      "studio": "basedesign",
-      "brand": "MOCA LA",
-      "title": "MOCA LA",
-      "url": "https://www.basedesign.com/projects/moca-la",
-      "date": {
-        "published": null,
-        "basis": "Base Design project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "MOCA’s 1984 logo shapes move to the bottom of the phone and become the website’s navigation.",
-        "ko": "1984년 MOCA 로고의 원과 사각형을 휴대폰 화면 아래로 내려 웹사이트 내비게이션으로 썼다."
-      },
-      "context": {
-        "en": "MOCA LA, founded by artists in 1979, has kept one constant: the circle, square and triangle logo by Chermayeff & Geismar from 1984. Instead of reinventing the identity for digital, Base Design pushed how far the existing one could go, so the site gets out of the art’s way.",
-        "ko": "1979년 예술가들이 세운 MOCA LA에는 변하지 않은 것이 하나 있다. 1984년 체르마예프 앤 가이스마가 만든 원·사각형·삼각형 로고다. 베이스 디자인은 디지털용으로 아이덴티티를 새로 만드는 대신 기존 로고를 어디까지 밀어붙일 수 있는지 실험해, 사이트가 작품을 가리지 않게 했다."
-      },
-      "decisions": [
-        {
-          "en": "The circle and square from the logo sit at the bottom of the phone screen, near the thumb, as navigation.",
-          "ko": "로고의 원과 사각형을 엄지가 닿는 화면 아래로 옮겨 내비게이션으로 썼다."
-        },
-        {
-          "en": "The shapes open menus, mark content, identify locations and create continuity across pages.",
-          "ko": "두 도형이 메뉴를 열고, 콘텐츠를 표시하고, 장소를 구분하고, 페이지 간 연결을 만든다."
-        },
-        {
-          "en": "Less hierarchy, fewer detours, more art.",
-          "ko": "위계를 줄이고 우회로를 없애 작품이 더 보이게 했다."
-        },
-        {
-          "en": "No new visual language was added — the old one simply had more to say.",
-          "ko": "새 시각 언어를 더하지 않고, 기존 로고가 가진 가능성을 끌어냈다."
-        }
-      ],
-      "images": [
-        "https://basedesign2.imgix.net/images/vimeo-1224943032-thumbnail_2026-09-08-151200_ynvq.jpg",
-        "https://basedesign2.imgix.net/images/vimeo-1224946755-thumbnail.jpg",
-        "https://basedesign2.imgix.net/images/vimeo-1224950096-thumbnail.jpg",
-        "https://basedesign2.imgix.net/images/vimeo-1224953775-thumbnail_2026-09-08-151433_eeko.jpg",
-        "https://basedesign2.imgix.net/images/vimeo-1224962486-thumbnail.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Geometry becomes navigation. Identity becomes interface.",
+      "headline": "Celebrating 100 years of collective creativity",
       "headlineLang": "en",
       "firstSeen": "2026-12-01"
     },
@@ -3675,110 +3626,51 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "pr-gemini",
+      "id": "pr-robinhood-market",
       "studio": "portorocha",
-      "brand": "Gemini",
-      "title": "Gemini",
-      "url": "https://www.portorocha.com/gemini",
+      "brand": "Robinhood",
+      "title": "Robinhood Market",
+      "url": "https://www.portorocha.com/robinhood-market",
       "date": {
         "published": null,
         "basis": "PORTO ROCHA project page shows no date",
         "press": []
       },
       "sum": {
-        "en": "Reclaiming the Spark: Gemini made “the Google magic” for a new generation, not generic AI language.",
-        "ko": "스파크를 되찾다: 흔한 AI 언어가 된 기호를 다시 의미 있게, 제미나이를 ‘구글의 마법’으로."
+        "en": "Robinhood turns merch from giveaway into a brand channel: a store of collectible objects.",
+        "ko": "로빈후드가 굿즈를 판촉물이 아닌 브랜드 채널로 바꿨다. 수집할 만한 물건을 파는 스토어다."
       },
       "context": {
-        "en": "Gemini, formerly Bard, faced a category where once-innovative codes had become generic AI language, just as AI moved from invisible infrastructure to an everyday partner. PORTO ROCHA framed Gemini as the magic connecting the Google ecosystem, distinct yet integrated.",
-        "ko": "바드에서 이름을 바꾼 제미나이는, 한때 혁신적이던 표현이 흔한 AI 언어가 된 시장에 있었다. 마침 AI가 보이지 않는 인프라에서 일상의 파트너로 바뀌던 시점이었다. 포르투 로샤는 제미나이를 구글 생태계를 잇는 ‘마법’으로 정의해, 구별되면서도 구글 안에 자연스럽게 녹아들게 했다."
+        "en": "As Robinhood’s core audience matured, the brand needed new touchpoints to deepen relationships. PORTO ROCHA treated merch as an extended brand canvas and launched Robinhood Market, a merch store with a curated collection of collectible objects that also supports limited-edition collaborations.",
+        "ko": "로빈후드의 핵심 고객이 성숙해지면서 관계를 깊게 할 새 접점이 필요했다. 포르토 로차는 굿즈를 브랜드의 확장된 캔버스로 보고, 엄선한 수집용 오브제를 파는 굿즈 스토어 Robinhood Market을 열었다. 한정판 협업의 기반 역할도 한다."
       },
       "decisions": [
         {
-          "en": "Charge: make Gemini “the Google Magic for a new generation”.",
-          "ko": "과제: 제미나이를 ‘새 세대를 위한 구글의 마법’으로 만들기."
+          "en": "A strategy and design system that puts quality and craft first, letting materials and construction speak.",
+          "ko": "품질과 만듦새를 앞세워 소재와 구조가 스스로 말하게 하는 전략과 디자인 시스템."
         },
         {
-          "en": "The now-ubiquitous Spark is reclaimed as an invitation to explore.",
-          "ko": "이제 AI의 상징처럼 흔해진 스파크를 ‘탐색으로의 초대’로 되살렸다."
+          "en": "Intentional, restrained brand application instead of big logos.",
+          "ko": "큰 로고 대신 절제되고 의도적인 브랜드 적용."
         },
         {
-          "en": "Immersive motion activates the Spark to start exploration and reveal content.",
-          "ko": "몰입형 모션으로 스파크가 탐색을 시작하고 콘텐츠를 드러내게 했다."
+          "en": "Hero objects such as the Golden Bear bomber jacket and the Waka Waka chair signal sophistication.",
+          "ko": "골든 베어 봄버 재킷, 와카와카 의자 같은 대표 아이템으로 세련된 인상을 준다."
         },
         {
-          "en": "Layouts turn chaos into clarity; colour makes Gemini’s presence felt across Google.",
-          "ko": "레이아웃은 복잡함을 명료하게, 컬러는 구글 전반에서 제미나이의 존재감을 만든다."
+          "en": "The store plugs into the wider brand world for 360-degree brand moments.",
+          "ko": "스토어가 더 큰 브랜드 세계와 연결돼 360도 브랜드 경험을 만든다."
         }
       ],
       "images": [
-        "https://images.prismic.io/portorocha/aQKdEbpReVYa30Vg_PORTOROCHA_Gemini_01.jpg",
-        "https://images.prismic.io/portorocha/aQKdMLpReVYa30Vh_PORTOROCHA_Gemini_02.jpg",
-        "https://images.prismic.io/portorocha/aQKdMrpReVYa30Vi_PORTOROCHA_Gemini_03.jpg",
-        "https://images.prismic.io/portorocha/aQKdd7pReVYa30Vl_PORTOROCHA_Gemini_04.jpg"
+        "https://images.prismic.io/portorocha/aamZhFxvIZEnjXck_01_RohinhoodMarket.png",
+        "https://images.prismic.io/portorocha/aaW8LjPJ2QKSVUJw_01_RohinhoodMarket.png",
+        "https://images.prismic.io/portorocha/aaHBr8FoBIGEg7nM_RobinhoodStore_Thumbnail.jpg"
       ],
       "embed": true,
       "lang": "en",
-      "headline": "Ushering in a new era for Google",
+      "headline": "Bringing lifestyle to a finance brand through elevated merch",
       "headlineLang": "en",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "sdl-jlindeberg",
-      "studio": "sdl",
-      "brand": "J.Lindeberg",
-      "title": "J.Lindeberg",
-      "url": "https://www.stockholmdesignlab.se/work/j-lindeberg",
-      "date": {
-        "published": null,
-        "basis": "SDL project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "Fashion vs sport: SDL turns J.Lindeberg’s contradiction into energy, with a new bridge symbol and custom type.",
-        "ko": "패션과 스포츠의 모순을 에너지로: 다리 심볼을 새로 다듬고 전용 서체를 만들었다."
-      },
-      "context": {
-        "en": "Founded in 1996, J.Lindeberg sits between the refined world of fashion and the raw pulse of sport. SDL explored that in-between space — structure meeting spontaneity — to shape a new direction that supports growth across retail, product, packaging and communication.",
-        "ko": "1996년 설립된 J.린드버그는 정제된 패션과 날것의 스포츠 사이에 있다. SDL은 구조와 즉흥이 만나는 그 사이 공간을 파고들어, 매장·제품·패키지·커뮤니케이션 전반의 성장을 받쳐 줄 새 방향을 잡았다."
-      },
-      "decisions": [
-        {
-          "en": "Duality is framed as a source of energy, not division.",
-          "ko": "이중성을 분열이 아니라 에너지의 원천으로 정의했다."
-        },
-        {
-          "en": "The iconic bridge symbol was updated to anchor a holistic visual world.",
-          "ko": "상징인 ‘다리’ 심볼을 다듬어 전체 시각 세계의 중심으로 삼았다."
-        },
-        {
-          "en": "Custom typeface J. Lindeberg ROM developed with Dinamo Typefaces.",
-          "ko": "Dinamo와 전용 서체 J. Lindeberg ROM을 개발했다."
-        },
-        {
-          "en": "The JL Club House (April 2025), designed with Showmakers, follows the new identity concept.",
-          "ko": "2025년 4월 문을 연 JL 클럽하우스는 Showmakers와 함께 새 아이덴티티 콘셉트로 설계했다."
-        },
-        {
-          "en": "FW24 communication moves beyond literal sport/fashion cues to a product-focused, progressive language.",
-          "ko": "FW24 커뮤니케이션은 스포츠·패션의 뻔한 표현을 넘어 제품 중심의 진보적인 언어로 풀었다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/6uvtz1ot/production/6af6c522783b2c75d29e04ba4db8a3474bcc484b-2896x1629.png",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/eb0272e80facdbac12f53aa536752d3d80c2493d-2896x1930.png",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/f2e3c23112522083fc9b8b9eaa36021b551be931-2404x1352.png",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/0491b1197f044ac1aac0b3ef4266b15e4c5b4163-1420x1774.png",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/4c741be135215b041c862114b1acfc834a43075f-1416x874.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "From Swedish staple to global fashion icon",
-      "headlineLang": "en",
-      "video": {
-        "type": "mp4",
-        "src": "https://stream.mux.com/m3sPeLkV6agGyPs024Eb8IvbO2rVcG14eCyeGsHIf00SI/high.mp4"
-      },
       "firstSeen": "2026-12-01"
     },
     {
@@ -3832,6 +3724,65 @@
       "headline": "Blazing new trails in beauty",
       "headlineLang": "en",
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "wo-lloyds",
+      "studio": "wolffolins",
+      "brand": "Lloyds",
+      "title": "Lloyds",
+      "url": "https://www.wolffolins.com/work/lloyds",
+      "date": {
+        "published": null,
+        "basis": "Wolff Olins project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "A 330-year-old bank rebuilt as a brand operating system around one line: “Lloyds moves everyone forward”.",
+        "ko": "330년 된 은행을 ‘Lloyds moves everyone forward’ 한 문장 위의 브랜드 운영체계로 다시 짰다."
+      },
+      "context": {
+        "en": "Lloyds wanted to turn its whole banking group into a digital-first brand that serves what matters to customers and businesses. Wolff Olins built from the existing purpose “Helping Britain Prosper” and the insight that some people feel unable to take their next step, and made the brand an operating system for the wider transformation.",
+        "ko": "로이즈는 은행 그룹 전체를 고객과 기업에게 중요한 것을 중심에 둔 디지털 퍼스트 브랜드로 바꾸고자 했다. 울프 올린스는 기존 목적 ‘Helping Britain Prosper’와 ‘다음 걸음을 내딛지 못하는 사람이 있다’는 통찰에서 출발해, 브랜드를 더 큰 전환을 위한 운영체계로 설계했다."
+      },
+      "decisions": [
+        {
+          "en": "Positioning “Lloyds moves everyone forward”, flexible across B2C and B2B and used as a prompt for new products.",
+          "ko": "포지셔닝 ‘Lloyds moves everyone forward’: B2C·B2B 모두에 쓰이고, 새 상품·서비스를 만들 때의 질문으로도 쓰인다."
+        },
+        {
+          "en": "“The Cancara Philosophy”, a design philosophy named after the original Lloyds black horse.",
+          "ko": "원래 로이즈 흑마의 이름을 딴 디자인 철학 ‘The Cancara Philosophy’."
+        },
+        {
+          "en": "An equine expert checked the horse’s stylised anatomy so the logo can move; motion is drawn from real horse movements.",
+          "ko": "말 전문가의 자문으로 로고 속 말의 해부학을 다듬어 움직일 수 있게 했고, 모션은 실제 말의 움직임에서 가져왔다."
+        },
+        {
+          "en": "A customised GT Ultra inspired by early 20th-century British typefaces, rendered dynamically across weights.",
+          "ko": "20세기 초 영국 서체에서 착안한 커스텀 GT Ultra를 웨이트에 따라 역동적으로 쓴다."
+        },
+        {
+          "en": "The classic Lloyds green is reinvigorated as an owned colour, nodding to Britain’s landscape; new tone of voice and photography.",
+          "ko": "클래식한 로이즈 그린을 영국 풍경을 떠올리는 고유색으로 다시 살렸고, 말투와 사진 스타일도 새로 정했다."
+        }
+      ],
+      "images": [
+        "https://images.ctfassets.net/4rnblstkg79m/42RkrJqshiFtLkMkAavGob/176c2ef3b34e213296ce72809f0814e2/00_Lloyds_Website_Carousel.jpg",
+        "https://images.ctfassets.net/4rnblstkg79m/6uxJFjL4jJQeyJVJ1VOLMd/83f91049df57d26692f607dc6a1e3569/02_Lloyds_Website_Magazine.jpg",
+        "https://images.ctfassets.net/4rnblstkg79m/3Fk1WEoiYmfZK7eHeRjKDq/f145d65b1da8c8550ef3bc0d6eb4e72c/15_Lloyds_Website_Poster.jpg",
+        "https://images.ctfassets.net/4rnblstkg79m/6ZKElqbPTHHspTRhTH4esU/785c456d8fe211d3b0eb59c0ef997ab4/16_Lloyds_Website_Hoodie.jpg",
+        "https://images.ctfassets.net/4rnblstkg79m/aoa6QWGD7exyRaUfy6DmE/7cafe943de90c69d7dd010a54cf2d14e/19_Lloyds_Website_TypePoster.jpg",
+        "https://images.ctfassets.net/4rnblstkg79m/7xifnWkUbE1w9aXJBb06cL/fae4f06008ed24294484cfc61444b7be/21_Lloyds_Website_OOH.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "A next step forward",
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01",
+      "video": {
+        "type": "mp4",
+        "src": "https://videos.ctfassets.net/4rnblstkg79m/6Q80aUUwqvNGVL9ieX0SJe/5cdc2a7b8a253e93db0e25e3084d7f4f/01_Lloyds_Website_FRONT.mp4"
+      }
     },
     {
       "id": "koto-franki",
@@ -3901,5 +3852,27 @@
     "wolffolins",
     "pentagram"
   ],
-  "pending": []
+  "pending": [
+    {
+      "studio": "okgo",
+      "title": "Toss Ads TOUCH:ABLE 2026",
+      "url": "https://okgocorp.com/works/l65q9dnrstv61fb6m4b4qtkf",
+      "status": "listed, page has no content yet",
+      "seen": "2026-12-07"
+    },
+    {
+      "studio": "named",
+      "title": "IPARK B.I Renewal",
+      "url": "https://www.named-labs.com/work/detail/all/IPARK",
+      "status": "coming soon",
+      "seen": "2026-12-07"
+    },
+    {
+      "studio": "named",
+      "title": "HDC C.I Renewal",
+      "url": "https://www.named-labs.com/work/detail/all/HDC",
+      "status": "coming soon",
+      "seen": "2026-12-07"
+    }
+  ]
 }
