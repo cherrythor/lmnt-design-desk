@@ -11,9 +11,10 @@ function ext(type, url) { return new Promise(res => { if (!hasExt()) return res(
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const fmt = d => { if (!d) return ''; const [y,m,dd] = d.split('-'); return dd ? `${+dd} ${MON[m-1]} ${y}` : m ? `${MON[m-1]} ${y}` : y; };
 // Recency key: the newest date the studio page or the press shows (full, month or year), else the day the
-// project first appeared on a studio's work page as seen by this dashboard (firstSeen). Ties keep file order,
+// project first appeared on a studio's work page as seen by this dashboard (firstSeen) — except the projects loaded
+// in the first bulk import (firstSeen = baseline), whose first-seen day says nothing about age. Ties keep file order,
 // which follows each studio's own work-page order.
-const eff = p => { const ds = [p.date.published, ...(p.date.press || []).map(x => x && x.date)].filter(d => /^\d{4}(-\d{2}){0,2}$/.test(d || '')).sort(); return ds.length ? ds[ds.length - 1] : (p.firstSeen || ''); };
+const eff = p => { const ds = [p.date.published, ...(p.date.press || []).map(x => x && x.date)].filter(d => /^\d{4}(-\d{2}){0,2}$/.test(d || '')).sort(); return ds.length ? ds[ds.length - 1] : (p.firstSeen && p.firstSeen > ((P && P.baseline) || '') ? p.firstSeen : ''); };
 const daysBetween = (a, b) => (new Date(b) - new Date(a)) / 864e5;
 
 let P = null, N = null, S = {}, byStudio = {};

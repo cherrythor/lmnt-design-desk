@@ -3,6 +3,7 @@
   "target": {
     "total": 68
   },
+  "baseline": "2026-12-01",
   "studios": [
     {
       "id": "pentagram",
