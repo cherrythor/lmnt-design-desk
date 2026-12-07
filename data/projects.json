@@ -206,7 +206,6 @@
         }
       ],
       "images": [
-        "https://cdn.sanity.io/images/6uvtz1ot/production/e3db9594f9daee2258409ee6963acbe4319fc6b1-2000x1252.jpg",
         "https://cdn.sanity.io/images/6uvtz1ot/production/f46848759a67ec8efd5aa2b2ed1d9debdbf73cde-3840x2160.png",
         "https://cdn.sanity.io/images/6uvtz1ot/production/14961909c6869e37d6c469e1cf84235cd270f7e0-3840x2560.png",
         "https://cdn.sanity.io/images/6uvtz1ot/production/6d2e7818027288301d93f553afc499e3f0099764-3840x2560.png",
@@ -3292,8 +3291,7 @@
         }
       ],
       "images": [
-        "https://framerusercontent.com/images/UEcu8uWBlBAEnPrEqJTGqQeC4.jpg",
-        "https://framerusercontent.com/images/k1yZbyZ0baHbZLahVujsHMteE.png"
+        "https://framerusercontent.com/images/UEcu8uWBlBAEnPrEqJTGqQeC4.jpg"
       ],
       "embed": true,
       "lang": "ko",
@@ -3663,15 +3661,17 @@
         }
       ],
       "images": [
-        "https://images.prismic.io/portorocha/aamZhFxvIZEnjXck_01_RohinhoodMarket.png",
-        "https://images.prismic.io/portorocha/aaW8LjPJ2QKSVUJw_01_RohinhoodMarket.png",
         "https://images.prismic.io/portorocha/aaHBr8FoBIGEg7nM_RobinhoodStore_Thumbnail.jpg"
       ],
       "embed": true,
       "lang": "en",
       "headline": "Bringing lifestyle to a finance brand through elevated merch",
       "headlineLang": "en",
-      "firstSeen": "2026-12-01"
+      "firstSeen": "2026-12-01",
+      "video": {
+        "type": "mp4",
+        "src": "https://video.gumlet.io/691c9f27d854cacb98e883ba/69a0955e775effa7a83443c8/download.mp4"
+      }
     },
     {
       "id": "wo-benefit",
