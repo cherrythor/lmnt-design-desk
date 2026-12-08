@@ -622,12 +622,17 @@
       "url": "https://koto.com/projects/nubank",
       "date": {
         "published": "2026-06-10",
-        "basis": "Full design release date reported by Design Compass; Koto page shows 2026",
+        "basis": "Full design release date from Nubank’s own blog announcement (10 Jun 2026); Koto page shows 2026",
         "press": [
           {
-            "outlet": "Design Compass",
-            "date": "2026-11-24",
-            "url": "https://designcompass.org/2026/11/24/nubank-rebrand-nu-sans/"
+            "outlet": "Nubank Blog",
+            "date": "2026-06-10",
+            "url": "https://blog.nubank.com.br/brand-refresh-como-renovamos-a-identidade-visual-do-nubank/"
+          },
+          {
+            "outlet": "Fast Company",
+            "date": "2026-10-29",
+            "url": "https://www.fastcompany.com/91631436/purple-is-everywhere-in-fintech-nu-bank-redesign"
           }
         ]
       },
@@ -1749,11 +1754,11 @@
       "brand": "unni (formerly Gangnam Unni)",
       "title": "unni",
       "titleKo": "강남언니 → unni",
-      "url": "https://design.co.kr/article/170559/",
-      "source": "press",
+      "url": "https://www.plus-ex.com/source/iframe/portfolio/unni.html",
+      "source": null,
       "date": {
         "published": null,
-        "basis": "Plus X official site is canvas-based; read via Design+",
+        "basis": "No date on the Plus X case study; dated by press",
         "press": [
           {
             "outlet": "Design+",
@@ -1793,12 +1798,18 @@
         }
       ],
       "images": [
-        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/12114515/20260812024514-20260812_024514.jpg"
+        "https://storage.plus-ex.com/pr/img/experience/detail/unni/01-image.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/unni/03-image-4.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/unni/03-image-7.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/unni/04-img-05.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/unni/05-image-2.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/unni/06-img-4.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/unni/03-image.jpg"
       ],
       "embed": true,
       "lang": "ko",
-      "headline": "글로벌 시장으로 향하는 뷰티 내비게이터, 강남언니 리브랜딩",
-      "headlineLang": "ko",
+      "headline": null,
+      "headlineLang": null,
       "firstSeen": "2026-12-01"
     },
     {
