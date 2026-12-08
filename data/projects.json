@@ -1,7 +1,8 @@
 {
   "checked": "2026-12-07",
   "target": {
-    "total": 68
+    "total": 72,
+    "asiaPerStudio": 4
   },
   "baseline": "2026-12-01",
   "studios": [
@@ -1535,6 +1536,114 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "cfc-keep-korea-green",
+      "studio": "cfc",
+      "brand": "Yuhan-Kimberly · Keep Korea Green",
+      "title": "Keep Korea Green",
+      "titleKo": "우리강산 푸르게 푸르게",
+      "url": "https://contentformcontext.com/16a631a6255bab",
+      "date": {
+        "published": "2026",
+        "basis": "Year on CFC project list; campaign’s 42nd year",
+        "press": []
+      },
+      "sum": {
+        "en": "A 42-year-old environmental campaign gets a hand-drawn heart made of forest, river and bird.",
+        "ko": "42년 된 환경 캠페인에, 숲·강·새로 이뤄진 손그림 하트를 다시 그렸다."
+      },
+      "context": {
+        "en": "Keep Korea Green, Yuhan-Kimberly’s campaign since 1984, reached its 42nd year in 2026. CFC worked with the company’s sustainability and design teams to put forests at the centre as a climate response while keeping the campaign’s original spirit.",
+        "ko": "유한킴벌리가 1984년부터 이어온 ‘우리강산 푸르게 푸르게’가 2026년 42주년을 맞았다. CFC는 지속가능경영팀·디자인팀과 함께, 캠페인 정신은 지키면서 기후 위기에 대한 답으로서 숲을 중심에 뒀다."
+      },
+      "decisions": [
+        {
+          "en": "The emblem returns to the heart in the original 1984 logo; the heart is now built from a forest, a river and a small bird.",
+          "ko": "엠블럼은 1984년 원래 로고의 하트로 돌아갔다. 이번 하트는 숲, 강, 작은 새로 이뤄진다."
+        },
+        {
+          "en": "A soft, hand-drawn organic outline instead of geometric construction.",
+          "ko": "기하학적 구성이 아니라 부드러운 손그림 윤곽을 택했다."
+        },
+        {
+          "en": "Campaign type balances strength and warmth.",
+          "ko": "캠페인 서체는 힘과 따뜻함 사이의 균형을 잡았다."
+        },
+        {
+          "en": "Four-season illustrations expand into a wide palette and one system for many campaign activities.",
+          "ko": "사계절 일러스트가 넓은 팔레트로 확장되고, 다양한 캠페인 활동을 하나의 시스템으로 묶는다."
+        }
+      ],
+      "images": [
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/76217680-ae3f-4849-922e-2a3e180a95ae_rw_3840.png?h=1912215100a9333e8ed7515f71387c4d",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c4a70117-4ce6-45f1-870c-0b9654487718_rw_3840.png?h=d4a6bfe210645b7d5dc1475253755fc3",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/80fce166-46ae-4373-bd1a-118fa5d2636b_rw_3840.png?h=461db1ecf49e215bce20f897bd33ce1f",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c072b9f7-9053-47cc-9354-b50297df2a52_rw_1920.gif?h=9d69bad7d23bee5d01831c7901cee153",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/da17216c-9cd7-4635-bc73-c6835570e514_rw_1920.jpg?h=3c4a7addf569a2a3363c98b707338b7c",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/a0f759a9-a3e9-4185-bc42-a9e8c289db63_rw_3840.png?h=b1418dfaa2a57f9d5129e8b6f7c6face"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "video": {
+        "type": "vimeo",
+        "id": "1189940092",
+        "ratio": 1.775
+      },
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "cfc-sif-2025",
+      "studio": "cfc",
+      "brand": "Seoul Illustration Fair",
+      "title": "SIF 2025",
+      "titleKo": "서울일러스트레이션페어 2025",
+      "url": "https://contentformcontext.com/sif-2025",
+      "date": {
+        "published": "2025",
+        "basis": "Project title on CFC’s list (SIF 2025)",
+        "press": []
+      },
+      "sum": {
+        "en": "Seoul Illustration Fair’s “drawing and canvas” identity gains a third dimension for its 2025 editions.",
+        "ko": "서울일러스트레이션페어의 ‘그리는 행위와 캔버스’ 아이덴티티가 2025년 판에서 입체가 됐다."
+      },
+      "context": {
+        "en": "Since renewing its identity in 2021, Seoul Illustration Fair has worked with CFC to extend it every two years. For the key visuals of Seoul Illustration Fair V.19·20 and Busan Illustration Fair 2025, CFC kept the concept “the act of drawing and the canvas” while making a clear break from the V.15·16 visuals.",
+        "ko": "서울일러스트레이션페어는 2021년 BI 리뉴얼 이후 2년마다 CFC와 아이덴티티를 확장해 왔다. CFC는 서울일러스트레이션페어 V.19·20과 부산일러스트레이션페어 2025 키비주얼에서 ‘그리는 행위와 캔버스’라는 개념은 지키면서 V.15·16과는 확실히 다른 경험을 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "The five categories — Drawing, Story, Graphic, Motion, Metaverse — interact on a single dimensional canvas system.",
+          "ko": "드로잉·스토리·그래픽·모션·메타버스 다섯 카테고리가 하나의 입체 캔버스 시스템 안에서 서로 반응한다."
+        },
+        {
+          "en": "Each element works as an independent object yet relates to the others on one visual surface.",
+          "ko": "각 요소는 독립된 오브제이면서 한 화면 안에서 서로 관계를 맺는다."
+        },
+        {
+          "en": "Adds dimensionality to a previously flat graphic language, with a vibrant palette and spatial composition.",
+          "ko": "평면 중심이던 그래픽 언어에 입체감을 더하고, 선명한 색과 공간적인 구성을 썼다."
+        },
+        {
+          "en": "One brand essence evolving every two years rather than a one-off event design.",
+          "ko": "일회성 행사 디자인이 아니라 하나의 브랜드 에센스가 2년마다 진화하는 방식."
+        }
+      ],
+      "images": [
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/5d56ca54-5f95-430e-b063-73152ef4ca6c_rw_3840.jpg?h=f2f1ea40c43f99694339e6b92becb19d",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/24b3ac63-bf46-45da-9e3b-02208154a81f_rw_3840.jpg?h=99c547747e5952a6db471952ed50d9e7",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/16daa72a-d6bd-4702-974b-77fa23030dca_rw_3840.jpg?h=8d5f99975ee9ba12f9321edf845c2c47",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/14a631d6-c200-4848-a4df-ee1e67a81085_rw_3840.jpg?h=88a53bc559c1f631fbabbb9218a8fbaa",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/cfa4d4f2-b462-4e00-8ee9-dd458980dca3_rw_3840.jpg?h=3a00a04b466e703314c2f89b4fa5fa39",
+        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/8d4b22a4-d840-4bf5-824f-29b0e95b87ee_rw_3840.jpg?h=163e85bc94ae24dba6803a93d62dd372"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "tn-biblian",
       "studio": "tomandnick",
       "brand": "BIBLIAN",
@@ -1741,6 +1850,167 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "fnt-63",
+      "studio": "fnt",
+      "brand": "63 Building · Hanwha Life",
+      "title": "63 Building",
+      "titleKo": "63빌딩",
+      "url": "https://design.co.kr/article/165225/",
+      "source": "press",
+      "date": {
+        "published": null,
+        "basis": "No date on studio fnt’s page; dated by press",
+        "press": [
+          {
+            "outlet": "Design Compass",
+            "date": "2026-06-08",
+            "url": "https://designcompass.org/2026/06/08/63-building-rebranding/"
+          },
+          {
+            "outlet": "Design+",
+            "date": "2026-08-12",
+            "url": "https://design.co.kr/article/165225/"
+          }
+        ]
+      },
+      "sum": {
+        "en": "The golden window grid becomes a module, and the 6 and 3 reveal a four-leaf clover.",
+        "ko": "금빛 창문 격자가 모듈이 되고, 숫자 6과 3에서 네잎클로버가 나왔다."
+      },
+      "context": {
+        "en": "Seoul’s 63 Building reopened as a cultural complex with art, dining and lifestyle. Hanwha Life’s infrastructure team set the strategy; studio fnt designed an identity that reads the building’s own architecture rather than adding new ornament.",
+        "ko": "63빌딩이 예술·미식·라이프스타일 복합문화공간으로 다시 문을 열었다. 한화생명 인프라기획팀이 전략을 세웠고, studio fnt는 새로운 장식 대신 건물이 가진 건축적 자산을 해석해 아이덴티티를 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "The number 63 itself leads the logo, since the name is already a strong city asset.",
+          "ko": "이름 자체가 강한 도시 자산이라, 숫자 63을 로고 전면에 세웠다."
+        },
+        {
+          "en": "A square grid module drawn from the gold window grid, with wider proportions and softened corners to feel relaxed rather than towering.",
+          "ko": "금빛 창문 격자에서 사각 그리드 모듈을 끌어냈다. 과시적인 수직성 대신 여유가 느껴지도록 가로 비례와 모서리 곡률을 조정했다."
+        },
+        {
+          "en": "The symmetry of 6 and 3 yields a four-leaf-clover symbol.",
+          "ko": "6과 3이 이루는 대칭에서 네잎클로버 형태의 심볼을 찾았다."
+        },
+        {
+          "en": "An “Urban Flow” palette from the Han River, gardens and fireworks.",
+          "ko": "한강, 정원, 불꽃에서 온 ‘어반 플로우’ 팔레트."
+        }
+      ],
+      "images": [
+        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/07152311/20260807062308-web_DSC00167.jpg"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": "새 옷 입은 63빌딩, 브랜드 아이덴티티 디자인",
+      "headlineLang": "ko",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "fnt-galaxy-watch",
+      "studio": "fnt",
+      "brand": "Samsung Electronics",
+      "title": "Galaxy Watch Face — Heritage Classic",
+      "titleKo": "갤럭시 워치 페이스 헤리티지 클래식",
+      "url": "https://studiofnt.com/Samsung-Galaxy-Watch-Face-Heritage-Classic",
+      "date": {
+        "published": "2025-07",
+        "basis": "Year field on the studio fnt project page (July 2025)",
+        "press": []
+      },
+      "sum": {
+        "en": "A Galaxy Watch 8 face that brings guilloché dials and a sun-and-moon complication onto a screen.",
+        "ko": "갤럭시 워치8 화면 위에 기요셰 다이얼과 해·달 컴플리케이션을 옮겼다."
+      },
+      "context": {
+        "en": "studio fnt designed the Heritage Classic watch face for the Galaxy Watch 8 series, aiming to recreate the depth and tactility of traditional luxury watches in a digital environment. Interaction design was by Samsung Electronics.",
+        "ko": "스튜디오 fnt가 갤럭시 워치8 시리즈의 ‘헤리티지 클래식’ 워치 페이스를 디자인했다. 전통 고급 시계의 깊이와 촉감을 디지털 화면에서 되살리는 것이 목표였다. 인터랙션 디자인은 삼성전자가 맡았다."
+      },
+      "decisions": [
+        {
+          "en": "An all-over guilloché pattern brings the sheen, depth and light-scattering texture of high-end watchmaking to the dial.",
+          "ko": "다이얼 전체에 기요셰 패턴을 넣어 고급 시계의 광택·깊이·빛 번짐을 화면에 옮겼다."
+        },
+        {
+          "en": "A Day & Night complication shows the sun and moon moving across 24 hours.",
+          "ko": "Day & Night 컴플리케이션이 24시간 동안 해와 달의 움직임을 보여준다."
+        },
+        {
+          "en": "Shows the rhythm of the day, not just the time — linking analogue feel and smart display.",
+          "ko": "시간만이 아니라 하루의 리듬을 전하며 아날로그 감성과 스마트 디스플레이를 잇는다."
+        }
+      ],
+      "images": [
+        "https://freight.cargo.site/w/2000/q/94/i/4b1a5cca6354c93beda1ab751fd71b9d4d7eb8952880d328abc3ccb942063b40/web_DSC00026_alter.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/8448ce91309ba045dfecdb531907ef42c4c92b124cf1b7253a29f9995c4c6d2d/galaxy-watch-face-2025_portfolio-03.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/c1213f87dd98e92a01b78cd48e996a7130f9738d654cf59e5268da0bef24dc5d/galaxy-watch-face-2025_portfolio-04.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/6568e1ab763c13aee73b546cb1eab87fbbb3dd22a62a7173e054da6e9396b8b3/galaxy-watch-face-2025_portfolio-07.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/bfb5fa93728bad7bc1644cb7894ce5a34c892c57721576754b332c55f1205bad/web_DSC00136.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "fnt-juno-hair",
+      "studio": "fnt",
+      "brand": "Juno Hair",
+      "title": "Juno Hair",
+      "titleKo": "준오헤어",
+      "url": "https://studiofnt.com/Juno-Hair",
+      "date": {
+        "published": "2025-09",
+        "basis": "Year field on the studio fnt project page (September 2025)",
+        "press": []
+      },
+      "sum": {
+        "en": "Korea’s largest salon chain drops “pretty and luxurious” for a sturdy sans wordmark and a motif drawn from hair’s flow.",
+        "ko": "국내 최대 미용실 브랜드가 ‘예쁘고 고급스러운’ 공식을 버리고, 단단한 산세리프와 머릿결의 흐름을 모티프로 삼았다."
+      },
+      "context": {
+        "en": "Juno Hair, Korea’s largest hair salon brand, is expanding abroad and needed to redefine its awareness and positioning. studio fnt redesigned the visual system from the ground up — logo, typography, colour and graphic motifs — as one identity across many touchpoints.",
+        "ko": "국내 최대 헤어살롱 브랜드 준오헤어가 해외 확장을 앞두고 브랜드 인지도와 포지셔닝을 다시 정의해야 했다. 스튜디오 fnt는 로고·서체·컬러·그래픽 모티프까지 시각 체계를 처음부터 다시 만들어, 다양한 접점에서 일관되게 쓰이는 아이덴티티를 구축했다."
+      },
+      "decisions": [
+        {
+          "en": "The design language starts from the texture of hair and the direction of a stylist’s hands.",
+          "ko": "디자인 언어는 머리카락의 겹진 질감과 스타일리스트 손이 만드는 방향성에서 출발했다."
+        },
+        {
+          "en": "Key motif: a gently flowing curve that also suggests concentrated inner energy, built to vary across media.",
+          "ko": "핵심 모티프는 부드럽게 흐르면서 안쪽으로 모인 에너지를 담은 곡선으로, 매체마다 변주할 수 있게 짰다."
+        },
+        {
+          "en": "The wordmark is a declarative, robust sans serif — away from the beauty industry’s “pretty and luxurious” formula.",
+          "ko": "워드마크는 뷰티 업계의 ‘예쁘고 고급스러운’ 공식 대신 단호하고 단단한 산세리프다."
+        },
+        {
+          "en": "Details such as the mirrored J and r and the curved junction of u and n add flexibility and refinement.",
+          "ko": "J와 r의 대칭 관계, u와 n의 곡선 연결 같은 디테일로 유연함과 세련미를 더했다."
+        },
+        {
+          "en": "Also reflects “endless innovation” through Juno Academy education and partnerships at home and abroad.",
+          "ko": "Juno 아카데미 교육과 국내외 협업으로 이어지는 ‘끝없는 혁신’도 함께 담았다."
+        }
+      ],
+      "images": [
+        "https://freight.cargo.site/w/2000/q/75/i/e86d15ad4e44ecc2c6284ca6507944a6c4c0c80117021fe4a39e09e46f3b0eb0/RGB_0-3_logo.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/50a2c59c83cb260a4b969c84a79650ecb636d5cc35437276602459b9db32a5e8/RGB_1_DSC01215.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/50274e760018475d184722e303f893ec8a88582959fcc5a48486530b631a15e4/RGB_2_DSC01194.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/ca188874bc59b9e3a93fac2d27f4214a648e0fe4803b8234e490105033c38482/RGB_3_DSC05412.jpg",
+        "https://freight.cargo.site/w/2000/q/94/i/f48d931376555595d9dcbbb51518fc0a5bf449cf322e21a5931de401c0e26963/RGB_6_DSC05394_alter.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "hf-alta",
       "studio": "huskyfox",
       "brand": "ALTA · Flagship AI",
@@ -1841,6 +2111,106 @@
         "id": "1111943245",
         "ratio": 1.3667
       },
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "hf-lecashmere",
+      "studio": "huskyfox",
+      "brand": "LE CASHMERE",
+      "title": "LE CASHMERE",
+      "url": "https://huskyfox.com/projects/lecashmere",
+      "date": {
+        "published": null,
+        "basis": "No date on the project page",
+        "press": []
+      },
+      "sum": {
+        "en": "Kolon’s premium cashmere brand gets a quiet sans-serif brandmark and colours taken from Mongolia’s landscape.",
+        "ko": "코오롱의 프리미엄 캐시미어 브랜드에, 절제된 산세리프 브랜드마크와 몽골 자연에서 가져온 색을 입혔다."
+      },
+      "context": {
+        "en": "LE CASHMERE, short for “long-life experience cashmere”, is Kolon FnC’s premium cashmere brand built around a circular system and an essentialist design philosophy. HuskyFox handled creative direction, brand strategy, identity, graphic and application design. The project page explains the work mainly through images and short panels.",
+        "ko": "LE CASHMERE는 ‘long-life experience cashmere’의 줄임말로, 순환 시스템과 본질주의 디자인 철학을 내세운 코오롱FnC의 프리미엄 캐시미어 브랜드다. 허스키폭스가 크리에이티브 디렉션, 브랜드 전략, 아이덴티티·그래픽·적용 디자인을 맡았다. 프로젝트 페이지는 주로 이미지와 짧은 패널로 작업을 설명한다."
+      },
+      "decisions": [
+        {
+          "en": "A minimalist sans-serif brandmark.",
+          "ko": "미니멀한 산세리프 브랜드마크."
+        },
+        {
+          "en": "A graphic system on a grid, with an oval shape standing for circularity and balance.",
+          "ko": "그리드 위의 그래픽 시스템과, 순환과 균형을 뜻하는 타원 형태."
+        },
+        {
+          "en": "Colour tones inspired by Mongolia’s nature, for harmony between environment, producers and consumers.",
+          "ko": "몽골 자연에서 착안한 색조로 환경·생산자·소비자의 조화를 표현했다."
+        },
+        {
+          "en": "A matching icon set for the brand’s digital and retail touchpoints.",
+          "ko": "디지털·매장 접점에 쓰는 아이콘 세트."
+        }
+      ],
+      "images": [
+        "https://huskyfox.com/wp/wp-content/uploads/2025/08/01.jpg",
+        "https://huskyfox.com/wp/wp-content/uploads/2025/08/05.jpg",
+        "https://huskyfox.com/wp/wp-content/uploads/2025/08/11.jpg",
+        "https://huskyfox.com/wp/wp-content/uploads/2025/09/07-.jpg",
+        "https://huskyfox.com/wp/wp-content/uploads/2025/08/13.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "LE CASHMERE Brand Identity",
+      "headlineLang": "en",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "hf-katseye",
+      "studio": "huskyfox",
+      "brand": "KATSEYE",
+      "title": "KATSEYE",
+      "url": "https://huskyfox.com/projects/katseye",
+      "date": {
+        "published": null,
+        "basis": "No date on the project page",
+        "press": []
+      },
+      "sum": {
+        "en": "HYBE × Geffen’s global girl group is named after the cat’s-eye stone — and its symbol changes light as it turns.",
+        "ko": "하이브×게펜의 글로벌 걸그룹. 이름의 캣츠아이 보석처럼, 심볼이 각도에 따라 다른 빛을 낸다."
+      },
+      "context": {
+        "en": "KATSEYE is a six-member global girl group chosen through “The Debut: Dream Academy”, a joint audition by HYBE and Geffen Records, with members from six cities on three continents. The name refers to a cat’s-eye gemstone that shows different colours depending on the viewing angle, like members with distinct aesthetics.",
+        "ko": "KATSEYE는 하이브와 게펜 레코드의 공동 오디션 ‘The Debut: Dream Academy’로 뽑힌 6인조 글로벌 걸그룹으로, 멤버들은 세 대륙 여섯 도시 출신이다. 이름은 보는 방향에 따라 다른 빛을 내는 캣츠아이 보석에서 왔고, 각자 다른 개성을 가진 멤버들을 뜻한다."
+      },
+      "decisions": [
+        {
+          "en": "A 3D animated symbol modelled on cat’s-eye gemstones, emitting different light by viewing angle.",
+          "ko": "캣츠아이 보석을 모티프로 한 3D 애니메이션 심볼. 보는 각도에 따라 다른 빛을 낸다."
+        },
+        {
+          "en": "A serif wordmark set large on a black-to-violet gradient.",
+          "ko": "검정에서 보라로 이어지는 그라데이션 위에 크게 놓은 세리프 워드마크."
+        },
+        {
+          "en": "Gem-like icons and merchandise extend the symbol across goods and digital.",
+          "ko": "보석 같은 아이콘과 굿즈로 심볼을 상품과 디지털까지 확장했다."
+        },
+        {
+          "en": "Note: details come from the page’s image panels; there is no body text.",
+          "ko": "참고: 세부 내용은 페이지의 이미지 패널에서 확인한 것이며 본문 글은 없다."
+        }
+      ],
+      "images": [
+        "https://huskyfox.com/wp/wp-content/uploads/2025/09/1-03EYEKONS.jpg",
+        "https://huskyfox.com/wp/wp-content/uploads/2024/10/1-06.jpg",
+        "https://huskyfox.com/wp/wp-content/uploads/2024/10/1-13.jpg",
+        "https://huskyfox.com/wp/wp-content/uploads/2024/10/1-16.jpg",
+        "https://huskyfox.com/wp/wp-content/uploads/2024/10/1-02.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "KATSEYE Brand Identity",
+      "headlineLang": "en",
       "firstSeen": "2026-12-01"
     },
     {
@@ -3143,116 +3513,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "px-pledis",
-      "studio": "plusx",
-      "brand": "Pledis Entertainment",
-      "title": "Pledis Entertainment",
-      "titleKo": "플레디스",
-      "url": "https://www.plus-ex.com/source/iframe/portfolio/pledis.html",
-      "date": {
-        "published": null,
-        "basis": "Plus X project page shows no publish date",
-        "press": []
-      },
-      "sum": {
-        "en": "SEVENTEEN’s label gets its own identity: “Performance becomes the Pulse”, GT Alpina italic and Pledis Red.",
-        "ko": "세븐틴 소속사 플레디스가 회사 자체의 얼굴을 갖췄다. ‘Performance becomes the Pulse’, GT Alpina 이탤릭, 플레디스 레드."
-      },
-      "context": {
-        "en": "Pledis is the K-pop company behind SEVENTEEN, who sold over 16 million albums in 2023. Fans knew the artists well, but the company itself had no clear image, so Plus X defined an identity staff could share and designed consistent touchpoints across logo, colour, type and key visuals.",
-        "ko": "플레디스는 2023년 앨범 1,600만 장 이상을 판 세븐틴의 소속사다. 아티스트 인지도는 높았지만 회사 자체의 이미지와 정체성은 흐릿해서, Plus X가 구성원이 공감할 정체성을 정의하고 로고·컬러·서체·키비주얼 전반의 접점을 일관되게 설계했다."
-      },
-      "decisions": [
-        {
-          "en": "Brand core “Performance becomes the Pulse” — making the world’s heart beat through Pledis’s movement and rhythm.",
-          "ko": "브랜드 코어 ‘Performance becomes the Pulse’: 플레디스의 움직임과 리듬으로 온 세상을 두근거리게."
-        },
-        {
-          "en": "Type pairs a serif italic, GT Alpina, with a sans roman, GT America, for rhythm and contrast.",
-          "ko": "서체는 세리프 이탤릭 GT Alpina와 산세리프 로만 GT America를 짝지어 리듬과 대비를 만든다."
-        },
-        {
-          "en": "Primary colour Pledis Red for potential and passion; contrasting secondary colours make the red stand out.",
-          "ko": "프라이머리 컬러 ‘플레디스 레드’는 잠재력과 열정을, 대비되는 세컨더리 컬러가 레드를 더 돋보이게 한다."
-        },
-        {
-          "en": "Key visual type “Logo Expansion” combines parts of the logo with content to vouch for Pledis-produced work.",
-          "ko": "키비주얼 ‘Logo Expansion’ 타입은 로고 일부를 콘텐츠와 결합해 플레디스가 직접 만든 콘텐츠임을 보증한다."
-        },
-        {
-          "en": "“Key Layout” type uses a strict modular layout and line graphics to signal high standards.",
-          "ko": "‘Key Layout’ 타입은 정제된 모듈 레이아웃과 라인 그래픽으로 높은 기준을 보여 준다."
-        }
-      ],
-      "images": [
-        "https://storage.plus-ex.com/pr/img/experience/detail/pledis/video1.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/pledis/video3.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/pledis/4_logo.png",
-        "https://storage.plus-ex.com/pr/img/experience/detail/pledis/06_1.png"
-      ],
-      "embed": true,
-      "lang": "ko",
-      "headline": null,
-      "headlineLang": null,
-      "video": {
-        "type": "mp4",
-        "src": "https://player.vimeo.com/progressive_redirect/playback/1109581558/rendition/1080p/file.mp4?loc=external&signature=2a0d629c761fd71abb71d0cf33515eee19b07b96a7561cb3cfb0c524d1fac696"
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "px-km",
-      "studio": "plusx",
-      "brand": "KOLON MALL",
-      "title": "KOLON MALL Mobile App & Web renewal",
-      "titleKo": "코오롱몰 앱·웹 리뉴얼",
-      "url": "https://www.plus-ex.com/source/iframe/portfolio/km.html",
-      "date": {
-        "published": null,
-        "basis": "Plus X project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "Kolon’s online mall stops looking like a Kolon-only store and becomes an editorial lifestyle platform.",
-        "ko": "코오롱몰이 ‘코오롱 전용 몰’ 이미지를 벗고 편집형 라이프스타일 플랫폼으로 바뀌었다."
-      },
-      "context": {
-        "en": "KolonMall began as Kolon FnC’s official online store and grew into a multi-brand platform for fashion, beauty and living, but shoppers still saw it as a Kolon (Kolon Sport) mall. Plus X set a new BX strategy for an independent, editorial commerce platform and rebuilt the app and web UX/UI so content, products and recommendations connect.",
-        "ko": "코오롱몰은 코오롱FnC 공식 온라인몰로 시작해 패션·뷰티·리빙 브랜드가 모인 플랫폼으로 커졌지만, 소비자에게는 여전히 코오롱(코오롱스포츠) 몰로 인식됐다. 플러스엑스는 독립적인 편집형 커머스 플랫폼을 위한 BX 전략을 세우고, 콘텐츠·상품·추천이 이어지도록 앱과 웹의 UX/UI를 새로 짰다."
-      },
-      "decisions": [
-        {
-          "en": "Brand line “VARIOUS CATEGORIES, A DISCERNING EYE” for a curated rather than in-house mall.",
-          "ko": "자사몰이 아닌 큐레이션 몰을 위한 문장 “VARIOUS CATEGORIES, A DISCERNING EYE”."
-        },
-        {
-          "en": "Started from three problems: weak search, content cut off from products, recommendations without context.",
-          "ko": "세 가지 문제에서 출발했다: 쓸모 적은 검색, 상품과 끊긴 콘텐츠, 맥락 없는 추천."
-        },
-        {
-          "en": "Funnel data drove priorities, e.g. a 0.3% purchase conversion and heavy reliance on search.",
-          "ko": "구매 전환율 0.3%, 검색 의존도 등 퍼널 데이터로 개선 우선순위를 정했다."
-        },
-        {
-          "en": "Four UX principles: Straightforward, Discovery, Context, Engagement — products placed inside the content flow.",
-          "ko": "UX 원칙 4가지(Straightforward·Discovery·Context·Engagement): 콘텐츠 흐름 안에 상품을 배치했다."
-        }
-      ],
-      "images": [
-        "https://storage.plus-ex.com/pr/img/experience/detail/km/01_mockup_01.png",
-        "https://storage.plus-ex.com/pr/img/experience/detail/km/03_img_01.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/km/08_img_01.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/km/11_img_01.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/km/14_img_03.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/km/01_mockup_02.png"
-      ],
-      "embed": true,
-      "lang": "ko",
-      "headline": null,
-      "headlineLang": null,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "sam-samsung-ai-center",
       "studio": "samseoul",
       "brand": "Samsung AI Center",
@@ -3296,57 +3556,6 @@
       "embed": true,
       "lang": "ko",
       "headline": "모두의 언어로, AI가 일상이 되도록.",
-      "headlineLang": "ko",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "sam-reser",
-      "studio": "samseoul",
-      "brand": "RESER",
-      "title": "RESER",
-      "titleKo": "르세르",
-      "url": "https://samseoul.com/branding/reser",
-      "date": {
-        "published": "2024",
-        "basis": "Date field on SAM SEOUL project page",
-        "press": []
-      },
-      "sum": {
-        "en": "Slow ageing, not anti-ageing: a wordmark that visibly “subtracts” skincare steps.",
-        "ko": "안티에이징이 아니라 슬로우 에이징. 스킨케어 단계를 ‘덜어내는’ 과정을 워드마크로 그렸다."
-      },
-      "context": {
-        "en": "RESER is a skincare brand built on an “Equalizing System” that helps skin recover its own balance — oil and moisture, exfoliation and renewal, glycation and oxidation. Rather than more steps and ingredients, it proposes fewer, lighter steps, and SAM SEOUL carried that philosophy into the brand concept and visual identity.",
-        "ko": "르세르는 유수분, 각질과 재생, 당화와 산화 같은 피부 기전을 다뤄 피부 스스로 균형을 되찾게 하는 ‘이퀄라이징 시스템’을 바탕으로 한 스킨케어 브랜드다. 단계를 늘리기보다 가볍고 간결하게 덜어내는 방식을 제안하고, 샘서울이 이 철학을 브랜드 콘셉트와 비주얼 아이덴티티로 옮겼다."
-      },
-      "decisions": [
-        {
-          "en": "Positioning: healthy slow ageing to sustain today’s skin, not draining anti-ageing to return to the past.",
-          "ko": "포지셔닝: 과거로 돌아가려는 안티에이징이 아니라 오늘의 피부를 지키는 건강한 슬로우 에이징."
-        },
-        {
-          "en": "Brand idea: from heavy to light, from complex to simple.",
-          "ko": "브랜드 아이디어: 무거움에서 가벼움으로, 복잡함에서 간결함으로."
-        },
-        {
-          "en": "The wordmark expresses the act of taking away excess skincare steps.",
-          "ko": "워드마크는 과한 스킨케어 단계를 덜어내는 과정을 표현한다."
-        },
-        {
-          "en": "The visual system shows the skin’s balance and a sustainable cycle.",
-          "ko": "비주얼 시스템은 피부의 올바른 균형과 지속 가능한 순환을 시각화했다."
-        }
-      ],
-      "images": [
-        "https://framerusercontent.com/images/89TWGjLWB1BW9w5RyPsmPj7XuYA.jpg",
-        "https://framerusercontent.com/images/8Yqk8jMROvPR78Ni9Eq76leRuY.jpg",
-        "https://framerusercontent.com/images/Jwollfq7MTWVOgQHMpBexFX34Mc.jpg",
-        "https://framerusercontent.com/images/HVAOx6crLAstckNz6hRkq9ENNCY.jpg",
-        "https://framerusercontent.com/images/30R4ZRN5yAosrj9jlIL6TAJQ.jpg"
-      ],
-      "embed": true,
-      "lang": "ko",
-      "headline": "덜어냄 속에서 선명해지는 변화, 르세르",
       "headlineLang": "ko",
       "firstSeen": "2026-12-01"
     },
