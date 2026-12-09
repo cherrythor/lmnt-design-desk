@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07",
+  "checked": "2026-12-10",
   "target": {
     "total": 72,
     "asiaPerStudio": 4
@@ -40,17 +40,18 @@
       "work": "https://www.stockholmdesignlab.se/work",
       "short": "SDL",
       "color": "#D8F2E0",
-      "order": "unchecked"
+      "order": "curated",
+      "note": "Work page has a \"Randomise\" control and no dates, so position says nothing about age (2026-12-10)."
     },
     {
       "id": "further",
       "name": "Further",
       "region": "global",
       "work": "https://www.further.group/work",
-      "note": "formerly DesignStudio",
+      "note": "formerly DesignStudio Projects mixed with themed collections, no dates (2026-12-10).",
       "short": "Further",
       "color": "#E6DCFF",
-      "order": "unchecked"
+      "order": "curated"
     },
     {
       "id": "saffron",
@@ -68,7 +69,8 @@
       "work": "https://www.portorocha.com/all",
       "short": "Porto Rocha",
       "color": "#FFD1DC",
-      "order": "unchecked"
+      "order": "newest-first",
+      "note": "Newest project appears at the top; older years lower down (2026-12-10)."
     },
     {
       "id": "mother",
@@ -150,7 +152,8 @@
       "work": "https://www.tomandnick.com/portfolio",
       "short": "Tom&Nick",
       "color": "#F7E5C4",
-      "order": "unchecked"
+      "order": "curated",
+      "note": "New work has been inserted below older work at the top; many \"coming soon\" entries (2026-12-10)."
     },
     {
       "id": "okgo",
@@ -450,6 +453,52 @@
       "embed": true,
       "lang": "ko",
       "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "pentagram-kyong-park-prize",
+      "studio": "pentagram",
+      "brand": "Storefront for Art and Architecture",
+      "title": "Kyong Park Prize",
+      "url": "https://www.pentagram.com/work/kyong-park-prize",
+      "date": {
+        "published": "2026-12-07",
+        "basis": "Date shown with the project on Pentagram's news listing",
+        "press": []
+      },
+      "sum": {
+        "en": "An award identity rebuilt from Storefront's earliest posters and announcements.",
+        "ko": "스토어프론트의 초기 포스터와 안내문에서 다시 끌어낸 건축상 아이덴티티."
+      },
+      "context": {
+        "en": "Kyong Park founded Storefront for Art and Architecture in downtown Manhattan in 1982 as an independent platform for art and architecture. The prize named after him honours people who rethink architecture's relationship to society. Pentagram's Natasha Jen started from the institution's first announcements, publications and ephemera.",
+        "ko": "박경(Kyong Park)은 1982년 맨해튼 다운타운에 예술과 건축을 위한 독립 플랫폼 스토어프론트를 세웠다. 그의 이름을 딴 이 상은 건축과 사회의 관계를 다시 생각하는 사람에게 주어진다. 펜타그램의 나타샤 젠은 이 기관의 초기 안내문·출판물·인쇄물에서 출발했다."
+      },
+      "decisions": [
+        {
+          "en": "The wordmark and typography come directly from archival references.",
+          "ko": "워드마크와 타이포그래피를 아카이브 자료에서 직접 가져왔다."
+        },
+        {
+          "en": "Unconventional layouts and jumps in scale echo the early printed pieces.",
+          "ko": "파격적인 레이아웃과 급격한 크기 변화로 초기 인쇄물을 되살렸다."
+        },
+        {
+          "en": "Soft hues are set against dense type and monochrome imagery, with tactile treatments that recall print.",
+          "ko": "부드러운 색을 빽빽한 글자와 흑백 이미지에 대비시키고, 인쇄물의 촉감을 더했다."
+        },
+        {
+          "en": "An adaptable logo and evolving compositions carry the identity across digital and print.",
+          "ko": "변형 가능한 로고와 계속 바뀌는 구성으로 디지털과 인쇄에 두루 쓴다."
+        }
+      ],
+      "images": [
+        "https://pentagram-production.imgix.net/68d86786-3491-4728-9add-60c715f57ab4/Storefront_KyongParkPrize_CaseStudy_00_Thumbnail.gif?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=75%2C0%2C1360%2C850&w=900&s=8ad5b6664e3f6451eacd1744a5ece032"
+      ],
+      "embed": false,
+      "lang": "en",
+      "headline": "Visual identity for an award celebrating the legacy of Storefront for Art and Architecture.",
+      "headlineLang": "en",
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "pentagram-esika",
@@ -1697,6 +1746,53 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "sam-samsung-ux-aura",
+      "studio": "samseoul",
+      "brand": "Samsung",
+      "title": "Samsung UX Aura",
+      "titleKo": "삼성 UX Aura",
+      "url": "https://samseoul.com/branding/samsung-ux-aura",
+      "date": {
+        "published": "2025",
+        "basis": "Date field on SAM SEOUL project page",
+        "press": []
+      },
+      "sum": {
+        "en": "User emotion and AI made visible as “Aura”: living forms, colour and motion.",
+        "ko": "사용자의 감정과 AI의 교감을 ‘아우라’라는 살아 있는 형태·색·움직임으로 풀었다."
+      },
+      "context": {
+        "en": "A project for Samsung UX. SAM SEOUL defined the invisible flow of emotion as “Aura” and turned the exchange between user feeling and AI into a visual language meant to extend across the Samsung ecosystem.",
+        "ko": "삼성 UX를 위한 프로젝트다. 샘서울은 보이지 않는 감정의 흐름을 ‘아우라’로 정의하고, 사용자의 감정과 AI의 상호작용을 삼성 생태계 전반으로 확장할 수 있는 시각 언어로 옮겼다."
+      },
+      "decisions": [
+        {
+          "en": "The system covers naming, vision, core values, visual principles and motion, not just graphics.",
+          "ko": "그래픽만이 아니라 네이밍, 비전, 핵심 가치, 시각 표현 원칙, 모션까지 하나의 시스템으로 다뤘다."
+        },
+        {
+          "en": "Organic forms, colour and motion change with the user's emotion and context.",
+          "ko": "유기적인 형태·색·모션이 사용자의 감정과 상황에 따라 변한다."
+        },
+        {
+          "en": "The motion language responds to the rhythm of human breath.",
+          "ko": "모션은 사람의 호흡 리듬에 반응한다."
+        }
+      ],
+      "images": [
+        "https://framerusercontent.com/images/ipQLm9l0apDX0AtTsOUU4QYJOo.png?width=3840&height=2160",
+        "https://framerusercontent.com/images/XWWXGW3OKm0a3JMV3QTvmugOs.png?width=3840&height=2160",
+        "https://framerusercontent.com/images/u2KEjNot6u9xxlkeRRIy3GOIcE.webp?width=2560&height=1440",
+        "https://framerusercontent.com/images/cv1Qb6FldrmIUwiUs7h7GULjXak.webp?width=2561&height=1441",
+        "https://framerusercontent.com/images/e0jZUF0OXYT9i2EDf3LlopidIUQ.webp?width=2561&height=1441"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": "The Living Visual Branding System for Samsung Aura",
+      "headlineLang": "en",
+      "firstSeen": "2026-12-10"
+    },
+    {
       "id": "sam-usimsa",
       "studio": "samseoul",
       "brand": "USIMSA",
@@ -2624,62 +2720,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "pentagram-alpha-bank",
-      "studio": "pentagram",
-      "brand": "Alpha Bank",
-      "title": "Alpha Bank",
-      "url": "https://www.pentagram.com/work/alpha-bank",
-      "date": {
-        "published": null,
-        "basis": "Pentagram project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "A symbol from an ancient silver coin is redrawn, and everything — type, icons, signage — grows from it.",
-        "ko": "고대 은화에서 온 심볼을 다시 그리고, 서체·아이콘·사인까지 모두 그 심볼에서 뻗어 나오게 했다."
-      },
-      "context": {
-        "en": "Alpha Bank’s 1972 logo was inspired by the silver stater of Aegina (479–456 BCE) in the bank’s collection. Pentagram redrew the symbol and built a visual language that adapts to different audiences and services while staying human, contemporary and trustworthy. The first expression is the branch in Kolonaki, Athens.",
-        "ko": "알파은행의 1972년 로고는 은행이 소장한 아이기나 은화(기원전 479–456년)에서 왔다. 펜타그램은 이 심볼을 다시 그리고, 다양한 고객과 서비스에 맞춰 변주되면서도 사람 냄새 나고 신뢰감 있는 시각 언어를 만들었다. 첫 적용은 아테네 콜로나키 지점이다."
-      },
-      "decisions": [
-        {
-          "en": "The redrawn symbol keeps the simple central-axis detail of the silver stater.",
-          "ko": "다시 그린 심볼은 은화의 중심축 디테일을 그대로 살렸다."
-        },
-        {
-          "en": "A five-weight custom typeface in Greek and Latin is derived from the symbol.",
-          "ko": "심볼에서 파생한 5가지 굵기의 전용 서체를 그리스어와 라틴 문자로 만들었다."
-        },
-        {
-          "en": "Wordmark, icon suite, signage, floor numbers and patterns all stem from the symbol.",
-          "ko": "워드마크, 아이콘, 사인, 층수 표기, 패턴까지 모두 심볼에서 나온다."
-        },
-        {
-          "en": "The new retail experience launches first in the Kolonaki branch.",
-          "ko": "새 매장 경험은 콜로나키 지점에서 처음 선보였다."
-        }
-      ],
-      "images": [
-        "https://pentagram-production.imgix.net/57d866f8-d76d-4943-9c77-6e9932d6cccc/DL_AlphaBank_01B.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=4%2C0%2C2992%2C1870&w=900&s=d7250449af158d98f8b8fbc2f692a28a",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_06.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1920&w=1500&crop=1&dpr=2&fit=crop&h=1500&s=d72f990b28b740247ce5a029d4f3dc32",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_08.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1688&w=1500&crop=1&dpr=2&fit=crop&h=844&s=82808e4c00abf3a6694e307253a8d79e",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_11.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=36b847a07f21d1531ca84676e8f7f4c1",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_12.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=6a71fc46fbce651df054877ab6530869",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1447%2C1091&w=740&dpr=2&s=8a9c54ac055350d702ed2b5721a6f822"
-      ],
-      "embed": false,
-      "lang": "en",
-      "headline": "A new brand identity for one of Greece’s oldest financial institutions.",
-      "headlineLang": "en",
-      "video": {
-        "type": "vimeo",
-        "id": "1245170593",
-        "ratio": 1.9189
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "koto-oxford-street",
       "studio": "koto",
       "brand": "Oxford Street",
@@ -3529,53 +3569,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "sam-samsung-ai-center",
-      "studio": "samseoul",
-      "brand": "Samsung AI Center",
-      "title": "Samsung AI Center",
-      "titleKo": "삼성전자 AI센터",
-      "url": "https://samseoul.com/branding/samsung-ai-center",
-      "date": {
-        "published": "2025",
-        "basis": "Date field on SAM SEOUL project page",
-        "press": []
-      },
-      "sum": {
-        "en": "An in-house AI centre gets a brand built on the exclamation mark — flipped, it becomes a thinking “I”.",
-        "ko": "사내 AI센터 브랜드의 핵심은 느낌표. 뒤집으면 생각하는 ‘I’가 된다."
-      },
-      "context": {
-        "en": "Samsung Electronics’ AI Center finds and spreads AI technology inside the company and shifts how employees work. SAM SEOUL built a brand system for its touchpoints — the AI portal, best-practice sharing, the Samsung AI Forum — so complex AI ideas read clearly even for non-technical staff.",
-        "ko": "삼성전자 AI센터는 사내 AI 기술을 발굴·확산하고 임직원의 일하는 방식을 AI 중심으로 바꾸는 조직이다. 샘서울은 AI 포털, 사례 공유, Samsung AI Forum까지 센터의 접점에 쓰일 브랜드 시스템을 만들어, 기술을 모르는 구성원도 메시지를 쉽게 받아들이게 했다."
-      },
-      "decisions": [
-        {
-          "en": "Core symbol: the exclamation mark — a dot as a small question or first action.",
-          "ko": "핵심 상징은 느낌표: 점 하나가 작은 질문이자 첫 실행을 뜻한다."
-        },
-        {
-          "en": "Inverted, the “!” reveals a thinking “I”: the user as someone who questions and decides.",
-          "ko": "느낌표를 뒤집으면 생각하는 ‘I’가 드러난다. 스스로 묻고 판단하는 사용자를 상징한다."
-        },
-        {
-          "en": "Dots connecting and spreading become the graphic language for ideas diverging and accumulating.",
-          "ko": "점들이 연결되고 퍼지는 모습을 아이디어가 발산·축적되는 그래픽 언어로 썼다."
-        },
-        {
-          "en": "Icons, patterns, colour palette and typography systemised into an asset library for portal, newsletters, posters and event key visuals.",
-          "ko": "아이콘·패턴·컬러·타이포그래피를 에셋 라이브러리로 정리해 포털, 뉴스레터, 포스터, 행사 키비주얼에 바로 쓰게 했다."
-        }
-      ],
-      "images": [
-        "https://framerusercontent.com/images/UEcu8uWBlBAEnPrEqJTGqQeC4.jpg"
-      ],
-      "embed": true,
-      "lang": "ko",
-      "headline": "모두의 언어로, AI가 일상이 되도록.",
-      "headlineLang": "ko",
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "tn-therawave",
       "studio": "tomandnick",
       "brand": "THERAWAVE",
@@ -4098,6 +4091,27 @@
       "url": "https://www.named-labs.com/work/detail/all/HDC",
       "status": "coming soon",
       "seen": "2026-12-07"
+    },
+    {
+      "studio": "koto",
+      "title": "giffgaff",
+      "url": "https://koto.com/work",
+      "status": "press only, studio page not yet published",
+      "seen": "2026-12-10"
+    },
+    {
+      "studio": "tomandnick",
+      "title": "ISEGYE IDOL",
+      "url": "https://www.tomandnick.com/portfolio",
+      "status": "coming soon",
+      "seen": "2026-12-10"
+    },
+    {
+      "studio": "tomandnick",
+      "title": "NUSTANCE",
+      "url": "https://www.tomandnick.com/portfolio",
+      "status": "coming soon",
+      "seen": "2026-12-10"
     }
   ]
 }
