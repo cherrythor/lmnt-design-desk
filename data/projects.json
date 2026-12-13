@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-14",
   "target": {
     "total": 72,
     "asiaPerStudio": 4
@@ -31,7 +31,8 @@
       "work": "https://www.wolffolins.com/work",
       "short": "Wolff Olins",
       "color": "#D6E6FF",
-      "order": "unchecked"
+      "order": "curated",
+      "note": "No dates; entries not in launch order (Patreon 2023 above NYBG) (2026-12-14)."
     },
     {
       "id": "sdl",
@@ -60,7 +61,8 @@
       "work": "https://saffron-consultants.com/work",
       "short": "Saffron",
       "color": "#FFE2A3",
-      "order": "unchecked"
+      "order": "curated",
+      "note": "No dates; journal dates show older work above newer (2026-12-14)."
     },
     {
       "id": "portorocha",
@@ -79,7 +81,8 @@
       "work": "https://www.motherdesign.com/work",
       "short": "Mother",
       "color": "#CCF0EE",
-      "order": "unchecked"
+      "order": "curated",
+      "note": "Homepage list not chronological: Fhirst (2025) above M&S and Purple Garden (2026) (2026-12-14)."
     },
     {
       "id": "redantler",
@@ -88,7 +91,8 @@
       "work": "https://www.redantler.com/work",
       "short": "Red Antler",
       "color": "#FFC8BF",
-      "order": "unchecked"
+      "order": "curated",
+      "note": "\"Featured\" view, no dates, older clients mixed in (2026-12-14)."
     },
     {
       "id": "plusx",
@@ -116,7 +120,8 @@
       "work": "https://huskyfox.com/projects",
       "short": "HuskyFox",
       "color": "#D9DDFF",
-      "order": "unchecked"
+      "order": "newest-first",
+      "note": "No dates, but sequence matches known chronology (KATSEYE above LE SSERAFIM above BTS) (2026-12-14)."
     },
     {
       "id": "samseoul",
@@ -125,7 +130,8 @@
       "work": "https://samseoul.com/branding",
       "short": "SAM SEOUL",
       "color": "#FBDDF1",
-      "order": "unchecked"
+      "order": "curated",
+      "note": "No dates; Samsung UX Aura (2025) sits above 2026 projects (2026-12-14)."
     },
     {
       "id": "fnt",
@@ -143,7 +149,8 @@
       "work": "https://www.named-labs.com/",
       "short": "named",
       "color": "#D2EEFF",
-      "order": "unchecked"
+      "order": "curated",
+      "note": "\"Coming soon\" items appear near the top and far down; no dates (2026-12-14)."
     },
     {
       "id": "tomandnick",
@@ -455,6 +462,61 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "pentagram-la-jolla-playhouse",
+      "studio": "pentagram",
+      "brand": "La Jolla Playhouse",
+      "title": "La Jolla Playhouse",
+      "url": "https://www.pentagram.com/work/la-jolla-playhouse",
+      "source": null,
+      "headline": "A playful, provocative identity system for Tony-Award winning La Jolla Playhouse, San Diego's Broadway launchpad.",
+      "headlineLang": "en",
+      "date": {
+        "published": "2026-12-12",
+        "basis": "Date on Pentagram's dated work list (news/category/work)",
+        "press": []
+      },
+      "firstSeen": "2026-12-14",
+      "sum": {
+        "en": "A punchy theatre identity: one 'house voice' typeface, a palette of San Diego flowers and coastline, and gritty spotlit silhouettes.",
+        "ko": "하나의 ‘하우스 보이스’ 서체, 샌디에이고의 꽃과 해안에서 가져온 색, 거친 질감의 실루엣 사진으로 만든 극장 아이덴티티."
+      },
+      "context": {
+        "en": "La Jolla Playhouse is a Tony Award-winning San Diego theatre whose shows, such as Jersey Boys and The Outsiders, often go on to Broadway. New Artistic Director Jessica Stone asked Pentagram (partner Giorgia Lupi) to sharpen its attitude after varied programming had pulled the brand in many directions. The goal was an identity that stands out in San Diego's crowded cultural scene.",
+        "ko": "라호야 플레이하우스는 토니상을 받은 샌디에이고의 극장으로, 저지 보이스와 아웃사이더스처럼 브로드웨이로 진출한 작품을 여럿 만들었다. 다양한 프로그램 탓에 브랜드가 여러 방향으로 흩어지자, 새 예술감독 제시카 스톤이 펜타그램(파트너 조르자 루피)에게 극장의 태도를 더 선명하게 다듬어 달라고 의뢰했다. 목표는 샌디에이고의 붐비는 문화계에서 눈에 띄는 아이덴티티였다."
+      },
+      "decisions": [
+        {
+          "en": "Blaze Type's Area is the constant 'house voice', used both as a workhorse text face and as a commanding headline face.",
+          "ko": "Blaze Type의 Area를 변하지 않는 ‘하우스 보이스’로 정해, 본문용 서체와 강한 헤드라인 서체로 함께 쓴다."
+        },
+        {
+          "en": "Each production picks a 'show voice' from a menu of recommended pairings, so shows differ while the house stays recognisable.",
+          "ko": "작품마다 추천 조합 목록에서 ‘쇼 보이스’를 골라 쓴다. 공연마다 표정은 달라도 극장의 얼굴은 알아볼 수 있다."
+        },
+        {
+          "en": "Colours come from the setting: Bottlebrush Red, Bougainvillea Maroon and Hibiscus Yellow from local flowers, Cove Orange and Tide Green from the evening coast, grouped into tonal families.",
+          "ko": "색은 주변 풍경에서 가져왔다. 보틀브러시 레드, 부겐빌레아 마룬, 히비스커스 옐로는 지역 꽃에서, 코브 오렌지와 타이드 그린은 저녁 해안에서 왔고, 톤별 그룹으로 묶었다."
+        },
+        {
+          "en": "Photography uses isolated black-and-white silhouettes with a gritty, high-contrast, stamp-like texture for portraits, production shots and icons.",
+          "ko": "인물, 공연 사진, 아이콘 모두 흑백 실루엣을 따로 떼어내고, 노이즈가 보이는 고대비의 스탬프 같은 질감을 입혔다."
+        },
+        {
+          "en": "Layouts borrow stage behaviours (isolation as focus, angular framing as spotlight, repetition as curtains parting) with one focal point and tight crops.",
+          "ko": "레이아웃은 무대의 동작을 빌렸다. 고립은 집중, 사선 프레이밍은 스포트라이트, 반복은 막이 열리는 장면을 뜻하며, 초점은 하나만 두고 바짝 크롭한다."
+        },
+        {
+          "en": "Emphatic, direct headlines carry a 'don't miss this show' signature across posters and playbills.",
+          "ko": "강하고 직설적인 헤드라인이 포스터와 플레이빌 전반에 ‘이 공연을 놓치지 마세요’라는 말투를 싣는다."
+        }
+      ],
+      "images": [
+        "https://pentagram-production.imgix.net/721deac3-26eb-4896-8b66-d319d5efbccf/_THUMBNAIL.png?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=0%2C120%2C1920%2C1200&w=900&s=c1ce05d1d1e8555e0fa6a1753f3db06e"
+      ],
+      "embed": false,
+      "lang": "en"
+    },
+    {
       "id": "pentagram-kyong-park-prize",
       "studio": "pentagram",
       "brand": "Storefront for Art and Architecture",
@@ -614,8 +676,8 @@
       "title": "Philharmonia",
       "url": "https://www.pentagram.com/work/philharmonia",
       "date": {
-        "published": null,
-        "basis": "No date on the project page",
+        "published": "2026-11-19",
+        "basis": "Date shown with the project on Pentagram's news listing",
         "press": []
       },
       "sum": {
@@ -662,6 +724,67 @@
         "ratio": 1.775
       },
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "koto-aws",
+      "studio": "koto",
+      "brand": "Amazon Web Services (AWS)",
+      "title": "AWS",
+      "url": "https://koto.com/projects/aws",
+      "source": null,
+      "headline": "There's a builder in everyone.",
+      "headlineLang": "en",
+      "date": {
+        "published": "2026-11",
+        "basis": "Koto page: tag 'TECH, 2026'; re:Invent section says the identity debuted at AWS re:Invent in November 2026",
+        "press": []
+      },
+      "firstSeen": "2026-12-14",
+      "sum": {
+        "en": "AWS steps out from behind the scenes: its original building blocks become a modular language celebrating 'the builder in everyone'.",
+        "ko": "무대 뒤에 있던 AWS가 앞으로 나섰다. 원래의 빌딩 블록을 모듈형 언어로 바꿔 ‘모두 안의 빌더’를 내세운다."
+      },
+      "context": {
+        "en": "For 20 years AWS has powered businesses mostly out of sight, and its brand looked different everywhere it appeared. Koto shifted the story from infrastructure to the people who build, aiming to turn quiet utility into a visible presence. The page names no typefaces or colour values; the identity launched at AWS re:Invent in November 2026.",
+        "ko": "AWS는 20년 동안 주로 보이지 않는 곳에서 기업을 떠받쳐 왔고, 브랜드는 나타나는 곳마다 모습이 달랐다. 코토는 이야기의 중심을 인프라에서 만드는 사람들로 옮겨, 조용한 유틸리티를 눈에 띄는 존재로 바꾸려 했다. 페이지에 서체나 색상 값은 나오지 않으며, 새 아이덴티티는 2026년 11월 AWS re:Invent에서 공개됐다."
+      },
+      "decisions": [
+        {
+          "en": "Strategy 'Put the builders in the picture': the brand centres human drive rather than infrastructure.",
+          "ko": "‘빌더를 그림 안으로’라는 전략으로 인프라 대신 사람의 추진력을 브랜드의 중심에 뒀다."
+        },
+        {
+          "en": "AWS's existing building blocks, taken from its original identity, are reworked into a modular, expressive visual language.",
+          "ko": "초기 아이덴티티에 있던 AWS의 빌딩 블록을 모듈형의 표현력 있는 시각 언어로 다시 짰다."
+        },
+        {
+          "en": "Typography, colour, motion and illustration share one building-based approach (the page gives no names or values).",
+          "ko": "타이포그래피, 색, 모션, 일러스트레이션이 ‘짓기’라는 하나의 접근을 공유한다. 구체적인 이름이나 값은 페이지에 없다."
+        },
+        {
+          "en": "In digital the brand takes a more functional role, e.g. a 'Start building' sign-up flow.",
+          "ko": "디지털에서는 ‘Start building’ 가입 화면처럼 더 기능적인 역할을 맡는다."
+        },
+        {
+          "en": "A custom internal creative tool lets teams mix core elements and produce on-brand work quickly.",
+          "ko": "사내 팀이 핵심 요소를 조합해 브랜드에 맞는 결과물을 빠르게 만들 수 있도록 전용 크리에이티브 툴을 만들었다."
+        },
+        {
+          "en": "One system stretches from billboards and product pages to keynote stages at re:Invent.",
+          "ko": "하나의 시스템이 옥외광고와 제품 페이지부터 re:Invent 키노트 무대까지 이어진다."
+        }
+      ],
+      "images": [
+        "https://koto.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fsbsn7wuy%2Fproduction%2Fd37226748d0fc5ccd696d1dac469cc631877092a-3840x2160.jpg&w=3840&q=75",
+        "https://koto.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fsbsn7wuy%2Fproduction%2F1e62ebcb0bce7fdcae8afe3b47f1e57047cb5d96-2160x2700.jpg&w=3840&q=75",
+        "https://koto.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fsbsn7wuy%2Fproduction%2F0fb852dbdb7204dc65d604bb7b3805ad384fc209-3840x2160.jpg&w=3840&q=75",
+        "https://koto.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fsbsn7wuy%2Fproduction%2F3297bf18f86539fb088dcb5fdf578a3afa7b77ea-3841x2160.jpg&w=3840&q=75",
+        "https://koto.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fsbsn7wuy%2Fproduction%2Fc4ed1838f9d02df03b27460813a837227cb4e1df-3840x2160.jpg&w=3840&q=75",
+        "https://koto.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fsbsn7wuy%2Fproduction%2Fc56ccb8104f0a299cefd2658c96e2a45240999e6-3840x2160.jpg&w=3840&q=75",
+        "https://koto.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fsbsn7wuy%2Fproduction%2Fd61dd97b3306434eeee448e20053c1dc09cf263a-3840x2160.jpg&w=3840&q=75"
+      ],
+      "embed": true,
+      "lang": "en"
     },
     {
       "id": "koto-nubank",
@@ -1845,6 +1968,68 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "px-eyes",
+      "studio": "plusx",
+      "brand": "eyes (eyesmag)",
+      "title": "eyes",
+      "titleKo": "아이즈",
+      "url": "https://www.plus-ex.com/source/iframe/portfolio/eyes.html",
+      "source": null,
+      "headline": null,
+      "headlineLang": null,
+      "date": {
+        "published": null,
+        "basis": "Plus X case study shows no date",
+        "press": []
+      },
+      "firstSeen": "2026-12-14",
+      "sum": {
+        "en": "eyes becomes a mother brand over eyesmag and its sister brands, with a lens-and-filter concept, a custom typeface and a glassy app.",
+        "ko": "아이즈를 아이즈매거진과 산하 브랜드를 아우르는 마더 브랜드로 다시 세우고, 렌즈·필터 콘셉트와 전용 서체, 글라스 UI 앱을 만들었다."
+      },
+      "context": {
+        "en": "eyes started as the fashion and lifestyle title eyesmag, then grew into a curation shop and a brand-collaboration platform, and is now becoming an online-offline media platform. Plus X redefined eyes as the mother brand over eyesmag, eyesshop and by eyes, with the essence 'agile sensitivity' and the positioning 'Life Navigation', and designed a new eyes app.",
+        "ko": "아이즈는 패션·라이프스타일 매거진 아이즈매거진에서 출발해 큐레이션샵, 브랜드 협업 플랫폼으로 넓어졌고, 지금은 온·오프라인을 잇는 미디어 플랫폼으로 커 가고 있다. 플러스엑스는 아이즈를 아이즈매거진·아이즈샵·바이 아이즈를 아우르는 마더 브랜드로 정립하고, ‘기민한 감도’라는 에센스와 ‘Life Navigation’이라는 포지셔닝 아래 새 아이즈 앱을 디자인했다."
+      },
+      "decisions": [
+        {
+          "en": "The visual concept is the eye as a lens and filter that selects and interprets the world's news, shown with overlapping transparent layers and fluid, refracting textures.",
+          "ko": "세상의 소식을 고르고 해석하는 ‘렌즈이자 필터로서의 눈’을 시각 콘셉트로 삼고, 투명 레이어의 중첩과 흐르듯 굴절하는 질감으로 표현했다."
+        },
+        {
+          "en": "The logo keeps the old mark's characteristic features but strips out decoration for a minimal form; eyesmag, eyesshop and by eyes share its shapes.",
+          "ko": "로고는 기존의 특징은 이어 가되 장식을 최대한 덜어 미니멀하게 다듬었고, eyesmag·eyesshop·by eyes가 같은 조형 특징을 공유한다."
+        },
+        {
+          "en": "A custom Korean-Latin typeface, eyes Sans, in six weights, with balanced strokes and even spacing for long reads and mixed-script density.",
+          "ko": "국·영문 전용 서체 ‘아이즈 산스’를 6개 웨이트로 만들었다. 균형 잡힌 획과 고른 자간으로 긴 글의 가독성과 국·영문 혼용 밀도를 맞췄다."
+        },
+        {
+          "en": "In the app, transparent glass layers on cards, tabs, menus and search refract the images behind them; fast scrolling bends the screen edges like a lens.",
+          "ko": "앱에서는 카드·탭·메뉴·검색창에 투명 글라스 레이어를 써 뒤의 이미지를 굴절시키고, 빠르게 스크롤하면 화면 가장자리에 렌즈 굴절 효과가 생긴다."
+        },
+        {
+          "en": "Tab glass stretches in the direction of travel; on article pages the current text un-blurs step by step while the previous and next stay soft.",
+          "ko": "상단 탭의 글라스는 이동 방향으로 늘어났다 돌아오고, 상세 페이지에서는 이전·다음 글을 흐리게 둔 채 현재 글의 블러가 차례로 풀린다."
+        },
+        {
+          "en": "Applications keep brand elements deliberately restrained and add depth through material texture and finishing, including outdoor posters.",
+          "ko": "애플리케이션에서는 브랜드 요소를 일부러 절제하고, 소재의 질감과 마감으로 깊이를 더했다. 옥외 광고에도 적용됐다."
+        }
+      ],
+      "images": [
+        "https://storage.plus-ex.com/pr/img/experience/detail/eyes/img_1_main.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/eyes/img_3_logo.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/eyes/img_4_logo%20ooh.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/eyes/img_7_app%20flow.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/eyes/img_9_look(1).jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/eyes/img_10_look(2).jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/eyes/img_12_ooh.jpg"
+      ],
+      "embed": true,
+      "lang": "ko"
+    },
+    {
       "id": "px-unni",
       "studio": "plusx",
       "brand": "unni (formerly Gangnam Unni)",
@@ -2660,66 +2845,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "pentagram-poetry",
-      "studio": "pentagram",
-      "brand": "Poetry Foundation",
-      "title": "Poetry Foundation",
-      "url": "https://www.pentagram.com/work/poetry-identity",
-      "date": {
-        "published": null,
-        "basis": "Pentagram project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "No photography: the poets’ own words become the artwork, with the Pegasus redrawn as the logo.",
-        "ko": "사진 대신 시인의 문장이 곧 작품이 된다. 페가수스는 재단 전체의 로고로 다시 그렸다."
-      },
-      "context": {
-        "en": "The Pegasus had long been associated with Poetry magazine. Pentagram turned it into the logo for the whole Poetry Foundation and built a visual language that works from a gallery wall to a hand-held award, and that the in-house team can apply quickly.",
-        "ko": "페가수스는 오랫동안 『Poetry』 잡지의 상징이었다. 펜타그램은 이를 재단 전체의 로고로 바꾸고, 갤러리 벽부터 손에 쥐는 시상 트로피까지 쓸 수 있으면서 내부 디자인팀이 빠르게 적용할 수 있는 시각 언어를 만들었다."
-      },
-      "decisions": [
-        {
-          "en": "The Pegasus was redesigned to work as a true logo: wherever it appears, the Foundation is at work.",
-          "ko": "페가수스를 진짜 로고로 다시 디자인해, 이 마크가 있는 곳은 곧 재단의 활동이라는 신호가 되게 했다."
-        },
-        {
-          "en": "Instead of photography, poets’ words are used as the artwork.",
-          "ko": "사진 대신 시인의 문장을 그대로 비주얼로 쓴다."
-        },
-        {
-          "en": "A “stacking” motif on a central axis keeps layouts tidy for the in-house team.",
-          "ko": "중심축에 글을 쌓는 ‘스태킹’ 모티프로 내부 팀이 정돈된 레이아웃을 빠르게 만들 수 있게 했다."
-        },
-        {
-          "en": "Magazine covers use a two-colour scheme and a line taken from a poem inside — a modern take on the “Open Door” philosophy.",
-          "ko": "잡지 표지는 두 가지 색과 안에 실린 시 한 줄로 구성해, 잡지의 ‘열린 문’ 철학을 현대적으로 풀었다."
-        },
-        {
-          "en": "Pegasus Awards are made to the exact size of Poetry magazine, with a metal base nodding to Chicago architecture.",
-          "ko": "페가수스 상 트로피는 『Poetry』 잡지와 같은 크기로 만들고, 금속 받침으로 시카고 건축을 떠올리게 했다."
-        }
-      ],
-      "images": [
-        "https://pentagram-production.imgix.net/a20eba9c-a7c5-4c7b-94b5-190cbd3771c8/01_PoetryFoundation_Pentagram-TrabuccoCamposcopy.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=192%2C0%2C3456%2C2160&w=900&s=833ed55dd5686025dd736531cb6e9337",
-        "https://pentagram-production.imgix.net/df9de974-8083-4f15-95b0-6bc91c2346f2/02_PoetryFoundation_Pentagram-TrabuccoCampos.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=ccfb57e8a40b2afa1e18b825ca5cd9ab",
-        "https://pentagram-production.imgix.net/df9de974-8083-4f15-95b0-6bc91c2346f2/04_PoetryFoundation_Pentagram-TrabuccoCampos.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1880%2C2350&w=740&dpr=2&s=b6171e0eb86b51c2a60144397bbc385d",
-        "https://pentagram-production.imgix.net/df9de974-8083-4f15-95b0-6bc91c2346f2/06_PoetryFoundation_Pentagram-TrabuccoCampos.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=f1cbb96f5e4fdf65be52cca1aaace7e1",
-        "https://pentagram-production.imgix.net/9b96832c-4d29-48f4-99bd-79acbaad0dd2/07.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=3e35bfa5ac31124716703cfd5c0f5961",
-        "https://pentagram-production.imgix.net/df9de974-8083-4f15-95b0-6bc91c2346f2/09_PoetryFoundation_Pentagram-TrabuccoCampos.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1880%2C2350&w=740&dpr=2&s=c7346bed9e9c6dd61f9c59dfd8f959be"
-      ],
-      "embed": false,
-      "lang": "en",
-      "headline": "With a bold new identity, poets’ words become the building blocks of everything the Poetry Foundation creates.",
-      "headlineLang": "en",
-      "video": {
-        "type": "vimeo",
-        "id": "1247294386",
-        "ratio": 1.775
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "koto-oxford-street",
       "studio": "koto",
       "brand": "Oxford Street",
@@ -3077,6 +3202,66 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "okgo-toss-touchable-2026",
+      "studio": "okgo",
+      "brand": "Toss Ads",
+      "title": "Toss Ads TOUCH:ABLE 2026",
+      "url": "https://okgocorp.com/works/l65q9dnrstv61fb6m4b4qtkf",
+      "source": null,
+      "headline": null,
+      "headlineLang": null,
+      "date": {
+        "published": "2026",
+        "basis": "Year in the project title on STUDIO OKGO's list and page",
+        "press": []
+      },
+      "firstSeen": "2026-12-14",
+      "sum": {
+        "en": "A named, branded pop-up event for Toss's ad business, from naming and identity to space, merch and on-site operation.",
+        "ko": "토스 광고 사업의 팝업 행사. 네이밍과 아이덴티티부터 공간, 굿즈, 현장 운영까지 한 스튜디오가 맡았다."
+      },
+      "context": {
+        "en": "Toss Ads wanted to show advertising as more than reach and numbers: something that understands people and makes meaningful connections. STUDIO OKGO ran the whole project over about five months, from concept and naming to the event itself, including venue coordination and on-site operation. The page lists the work as a spatial pop-up store.",
+        "ko": "토스 광고는 광고를 도달과 숫자 이상의 것, 즉 사람을 이해하고 의미 있게 연결하는 일로 보여 주고 싶었다. 스튜디오 오케이고는 약 다섯 달 동안 콘셉트와 네이밍부터 장소 섭외, 현장 운영까지 행사 전 과정을 맡았다. 페이지는 이 작업을 공간형 팝업 스토어로 분류한다."
+      },
+      "decisions": [
+        {
+          "en": "The name TOUCH:ABLE joins 'Touch' and 'Able', a colon splitting the two words, to carry the idea of advertising that reaches people beyond data.",
+          "ko": "‘Touch’와 ‘Able’을 콜론으로 이은 TOUCH:ABLE이라는 이름에 데이터 너머 사람에게 닿는 광고라는 생각을 담았다."
+        },
+        {
+          "en": "One studio held concept, naming, creative direction and branding, so the identity, website and motion share one source.",
+          "ko": "콘셉트, 네이밍, 크리에이티브 디렉션, 브랜딩을 한 스튜디오가 맡아 아이덴티티·웹사이트·모션이 같은 뿌리를 공유한다."
+        },
+        {
+          "en": "Spatial design and the furniture for the pop-up were designed in-house rather than sourced.",
+          "ko": "팝업의 공간 디자인과 가구까지 직접 설계했다."
+        },
+        {
+          "en": "Products, merchandise and a welcome kit extend the identity into objects visitors take home.",
+          "ko": "제품, 굿즈, 웰컴 키트로 아이덴티티를 방문객이 가져가는 물건까지 확장했다."
+        },
+        {
+          "en": "Motion graphics play a large part: the page itself opens with a film and carries many video loops.",
+          "ko": "모션 그래픽 비중이 크다. 프로젝트 페이지도 영상으로 시작하고 여러 영상 루프가 이어진다."
+        }
+      ],
+      "images": [
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/8_5fbc44b981.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/2_bb5cb76c53.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/5_db31e91e6a.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/13_c66d1fd829.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/18_ec4f1c7a70.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/19_9610f03f8e.png"
+      ],
+      "video": {
+        "type": "mp4",
+        "src": "https://player.vimeo.com/progressive_redirect/playback/1253155856/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=2c1783f4640caee494048635721f6a08b303dbf738273c6fa43fdc811e3c49df"
+      },
+      "embed": true,
+      "lang": "en"
+    },
+    {
       "id": "okgo-ksm",
       "studio": "okgo",
       "brand": "Korean Street Market",
@@ -3177,61 +3362,6 @@
       "lang": "en",
       "headline": null,
       "headlineLang": null,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "okgo-ephemera",
-      "studio": "okgo",
-      "brand": "Café Ephemera",
-      "title": "Ephemera Rebranding",
-      "url": "https://okgocorp.com/works/doqbz3txf83x8lieyqawfqgp",
-      "date": {
-        "published": null,
-        "basis": "STUDIO OKGO project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "A café’s story — Coffee Boy and the Three Rabbit Knights — becomes its whole identity, down to bean tags.",
-        "ko": "카페의 세계관 ‘커피보이와 세 토끼 기사단’을 원두 태그까지 이어지는 아이덴티티로 확장했다."
-      },
-      "context": {
-        "en": "Café Ephemera sits on the ground floor of LCDC SEOUL in Seongsu. STUDIO OKGO rebranded it by expanding its core story into a unified visual identity, rooted in the café’s idea of delivering fleeting emotions through a cup of coffee.",
-        "ko": "카페 에페메라는 성수 LCDC SEOUL 1층에 있다. 스튜디오 오케이고는 ‘한 잔의 커피가 전하는 순간의 감정’이라는 카페의 철학을 바탕으로, 핵심 세계관을 하나의 통합된 비주얼 아이덴티티로 넓혔다."
-      },
-      "decisions": [
-        {
-          "en": "The “Coffee Boy and the Three Rabbit Knights” narrative drives the illustration style.",
-          "ko": "‘커피보이와 세 토끼 기사단’ 이야기가 일러스트 스타일을 이끈다."
-        },
-        {
-          "en": "Graphic modules and a colour system are derived from the same story.",
-          "ko": "그래픽 모듈과 컬러 시스템도 같은 세계관에서 나왔다."
-        },
-        {
-          "en": "Packaging, coffee bean tags, signage and spatial details carry the world-building to every touchpoint.",
-          "ko": "패키지, 원두 태그, 사인, 공간 디테일까지 세계관을 이어 몰입감 있는 경험을 만들었다."
-        },
-        {
-          "en": "Product and 3D-printed objects extend the characters into physical form.",
-          "ko": "제품과 3D 프린트 오브제로 캐릭터를 실물로 확장했다."
-        }
-      ],
-      "images": [
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/packaging_vibrant_ec22bc3786.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/2_563cd39823.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Kigo_Icecream_only_42_copy_ba761c6e55.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Kigo_Icecream_only_29_6147ac5600.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Kigo_Icecream_only_20_copy2_c74f113442.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Kigo_Icecream_only_36_1336864325.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": null,
-      "headlineLang": null,
-      "video": {
-        "type": "mp4",
-        "src": "https://player.vimeo.com/progressive_redirect/playback/1143687776/rendition/1440p/file.mp4?loc=external&signature=9ec376382e2013f7a8e6c95e723a8d26127030b5ec4e4587af583e789544532d"
-      },
       "firstSeen": "2026-12-01"
     },
     {
@@ -3503,64 +3633,6 @@
         "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/img04.jpg",
         "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/img12.jpg",
         "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/img13.jpg"
-      ],
-      "embed": true,
-      "lang": "ko",
-      "headline": null,
-      "headlineLang": null,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "px-worxphere",
-      "studio": "plusx",
-      "brand": "Worxphere",
-      "title": "Worxphere",
-      "titleKo": "웍스피어",
-      "url": "https://www.plus-ex.com/source/iframe/portfolio/worxphere.html",
-      "date": {
-        "published": null,
-        "basis": "Plus X project page shows no publish date",
-        "press": []
-      },
-      "sum": {
-        "en": "JobKorea’s parent becomes Worxphere — Work, Experience, Sphere — with a logo of repeating circles.",
-        "ko": "잡코리아 운영사가 ‘웍스피어’가 됐다. Work·Experience·Sphere를 담은 이름과 반복되는 원형 로고."
-      },
-      "context": {
-        "en": "Worxphere is the new corporate name of JobKorea LLC, positioned as the No.1 HR-tech platform group. The name says the company covers every area of work beyond hiring, innovates the whole experience of work, and builds a new ecosystem of work culture.",
-        "ko": "웍스피어는 No.1 HR 테크 플랫폼 그룹을 지향하는 ‘잡코리아 유한책임회사’의 새 이름이다. 채용을 넘어 일의 모든 영역(Work), 일의 모든 경험을 혁신(Experience), 새로운 일 문화의 생태계(Sphere)를 만든다는 뜻을 담았다."
-      },
-      "decisions": [
-        {
-          "en": "Naming: Work + Experience + Sphere, from hiring platform to a whole ecosystem of work.",
-          "ko": "네이밍: Work + Experience + Sphere. 채용 플랫폼에서 일의 생태계 전체로 범위를 넓혔다."
-        },
-        {
-          "en": "Core values: Discover Potential, Connect Opportunity, Create Experience.",
-          "ko": "핵심 가치: Discover Potential, Connect Opportunity, Create Experience."
-        },
-        {
-          "en": "The logo’s repeating circular structure and curves stand for connected experiences; lowercase letters keep it friendly.",
-          "ko": "로고의 반복되는 원형 구조와 곡선은 연결된 경험을, 소문자 조합은 친근하고 혁신적인 인상을 준다."
-        },
-        {
-          "en": "Dark navy and black base with “glow” accent colours, as if discovering an opportunity.",
-          "ko": "다크 네이비와 블랙을 바탕으로, 기회를 발견한 듯한 글로우 컬러를 포인트로 썼다."
-        },
-        {
-          "en": "Google Flex Sans as the typeface, with matched weights and greyness across Korean and English.",
-          "ko": "서체는 원형 곡선이 느껴지는 Google Flex Sans로, 국문·영문의 굵기와 회색도를 맞췄다."
-        },
-        {
-          "en": "Core graphic “Sphere” collects illustrations of many kinds of work into one connected world.",
-          "ko": "코어 그래픽 ‘Sphere’ 안에 다양한 일의 형태를 그린 일러스트를 모아 하나의 연결된 생태계로 표현했다."
-        }
-      ],
-      "images": [
-        "https://storage.plus-ex.com/pr/img/experience/detail/worxphere/img_1_Main.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/worxphere/img_2_Logotype.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/worxphere/img_4_Logotype_Sphere.jpg",
-        "https://storage.plus-ex.com/pr/img/experience/detail/worxphere/img_3_Logotype_Sketch.jpg"
       ],
       "embed": true,
       "lang": "ko",
@@ -4001,66 +4073,6 @@
         "type": "mp4",
         "src": "https://videos.ctfassets.net/4rnblstkg79m/6Q80aUUwqvNGVL9ieX0SJe/5cdc2a7b8a253e93db0e25e3084d7f4f/01_Lloyds_Website_FRONT.mp4"
       }
-    },
-    {
-      "id": "koto-franki",
-      "studio": "koto",
-      "brand": "Franki",
-      "title": "Franki",
-      "url": "https://koto.com/projects/franki",
-      "date": {
-        "published": null,
-        "basis": "Koto project page shows no date; press date below",
-        "press": [
-          {
-            "outlet": "Transform",
-            "date": "2026-08-10",
-            "url": "https://www.transformmagazine.net/articles/2026/koto-crafts-new-franki-identity-based-on-the-joy-of-restaurant-discovery/"
-          }
-        ]
-      },
-      "sum": {
-        "en": "“Making Time Dance”: a curious character symbol and a jester’s voice turn a restaurant app into a community-led guide.",
-        "ko": "‘Making Time Dance’. 호기심 많은 캐릭터 심볼과 광대(Jester)의 말투로 맛집 앱을 커뮤니티가 이끄는 가이드로 바꿨다."
-      },
-      "context": {
-        "en": "Restaurant recommendations are dominated by star ratings and strangers’ reviews, so choices often disappoint. Franki answers with video recommendations from real people, ranked by relevance rather than popularity. Koto repositioned it from a discovery tool to a community platform, launched alongside the Franki Social Club.",
-        "ko": "맛집 추천은 별점과 낯선 사람의 리뷰에 좌우되고, 그래서 실망하기 쉽다. 프랭키는 인기 대신 관련성을 기준으로 실제 사람들의 영상 추천을 보여 준다. 코토는 프랭키를 탐색 도구에서 커뮤니티 플랫폼으로 재정의했고, 리브랜드는 ‘Franki Social Club’과 함께 출시됐다."
-      },
-      "decisions": [
-        {
-          "en": "Strategy: “Making Time Dance” — Franki exists to help people spend their time well.",
-          "ko": "전략: ‘Making Time Dance’. 프랭키의 역할은 사람들이 시간을 잘 쓰게 돕는 것이다."
-        },
-        {
-          "en": "Identity built around “the insider’s guide”: a character symbol that is alert, curious and always looking for what’s next.",
-          "ko": "‘인사이더의 가이드’라는 아이디어 아래, 늘 깨어 있고 호기심 많으며 다음을 찾는 캐릭터 심볼을 중심에 뒀다."
-        },
-        {
-          "en": "Motion drives the system across typography, UI and content.",
-          "ko": "모션이 타이포그래피·UI·콘텐츠 전반의 시스템을 이끈다."
-        },
-        {
-          "en": "Voice follows the Jester archetype, swapping exclusivity and expertise for warmth, wit and honesty.",
-          "ko": "브랜드 보이스는 광대(Jester) 원형을 따른다. 배타성과 전문가 티 대신 따뜻함·재치·솔직함을 택했다."
-        },
-        {
-          "en": "A video-first app puts real people and places up front; Franki Social Club rewards creators and diners for good recommendations.",
-          "ko": "영상 중심 앱이 실제 사람과 장소를 앞세우고, Franki Social Club은 좋은 추천을 한 크리에이터와 손님에게 보상한다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/sbsn7wuy/production/6767755f1548ea57f85d1cff76be8fa3d16fc5e2-3840x2160.png",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/01f5347634b66fd8862e9800d1678690a0c7f200-1900x2376.png",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/625ef912790732ddb2ab70f17a9df8caaa8cd90f-3840x2160.png",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/c744f4ff35ff9029cbf3b407cbf8003d973be880-3840x2160.png",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/3ef0f23e6938bdba100745e4dae50cd492b1dc9a-3840x2160.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Life's too short to waste on a bad meal",
-      "headlineLang": "en",
-      "firstSeen": "2026-12-02"
     }
   ],
   "priority": [
@@ -4071,13 +4083,6 @@
     "pentagram"
   ],
   "pending": [
-    {
-      "studio": "okgo",
-      "title": "Toss Ads TOUCH:ABLE 2026",
-      "url": "https://okgocorp.com/works/l65q9dnrstv61fb6m4b4qtkf",
-      "status": "listed, page has no content yet",
-      "seen": "2026-12-07"
-    },
     {
       "studio": "named",
       "title": "IPARK B.I Renewal",

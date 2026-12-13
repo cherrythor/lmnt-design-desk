@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-10",
-  "issue": "2026-12-10",
+  "checked": "2026-12-14",
+  "issue": "2026-12-14",
   "categories": [
     {
       "id": "branding",
@@ -34,768 +34,796 @@
     }
   ],
   "brief": {
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "picks": [
-      "ny-philharmonic-jkr",
-      "dior-trinity-long-room",
-      "yuri-suzuki-onomatopia"
+      "guggenheim-abu-dhabi-gehry-opens",
+      "muds-regional-heritage-collection",
+      "ojala-wedge-signpainter"
     ]
   },
   "items": [
     {
-      "id": "ny-philharmonic-jkr",
+      "id": "ojala-wedge-signpainter",
       "category": "branding",
       "lens": [
         "Branding",
-        "Craft"
-      ],
-      "region": "global",
-      "kind": "identity",
-      "date": "2026-12-09",
-      "headline": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
-      "headlineLang": "en",
-      "why": "긴 이름을 약점이 아닌 무대로 바꾼 워드마크",
-      "title": {
-        "en": "JKR rebrands the New York Philharmonic as part of its city",
-        "ko": "JKR, 뉴욕 필하모닉을 ‘거리의 브랜드’로 다시 그리다"
-      },
-      "thumb": "https://media.creativeboom.com/df0ef554-c1e1-425f-a2cb-2fedc48df073/conversions/aa083e3ebacaa2b5b24e156dc97c9a245ea78e78-medium.webp",
-      "sources": [
-        {
-          "outlet": "Creative Boom",
-          "date": "2026-12-09",
-          "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
-          "lang": "en",
-          "embed": true
-        }
-      ],
-      "outletSummary": null,
-      "happened": {
-        "en": "JKR rebranded the New York Philharmonic as Gustavo Dudamel began his first season as music and artistic director. It replaces the rotated, mirrored 'NY PHIL' monogram Ogilvy made in 2022. The aim is to show the orchestra as part of the city and drop the stuffy image of classical institutions.",
-        "ko": "JKR이 구스타보 두다멜의 음악·예술감독 첫 시즌에 맞춰 뉴욕 필하모닉을 리브랜딩했다. 2022년 오길비가 만든, 돌려 세우고 반전시킨 ‘NY PHIL’ 모노그램을 대체한다. 오케스트라를 도시의 일부로 보여 주고 클래식 기관의 딱딱한 인상을 벗는 것이 목표다."
-      },
-      "changed": [
-        {
-          "en": "The full name runs over two lines of heavy condensed capitals. 'New' and 'York' slide apart to let in a coffee cup, a crossing signal or a harp-playing pigeon; on a billboard Dudamel fills the gap.",
-          "ko": "전체 이름을 굵고 좁은 대문자 두 줄로 썼다. ‘New’와 ‘York’ 사이가 벌어지며 커피컵, 보행 신호, 하프 켜는 비둘기가 들어오고, 빌보드에서는 두다멜이 그 틈을 채운다."
-        },
-        {
-          "en": "NYP Display, a custom face made with Commercial Type, comes from the lettering on a 1960s Columbia Records box set of Sibelius under Bernstein, and was cleaned up for screens.",
-          "ko": "커머셜 타입과 만든 전용 서체 NYP Display는 번스타인이 지휘한 시벨리우스 교향곡의 1960년대 컬럼비아 레코드 박스 세트 레터링에서 나왔고, 화면에 맞게 정돈했다."
-        },
-        {
-          "en": "JKR ties the tall, tight letters to skyscrapers: the specimen lists Manhattan landmarks by height. A refined serif, Items, grounds the system.",
-          "ko": "높고 촘촘한 글자를 마천루와 연결해, 견본에는 맨해튼 명소를 높이순으로 나열했다. 세리프 서체 Items가 전체를 받쳐 준다."
-        },
-        {
-          "en": "Black and white base, with hot pink, yellow, electric blue and teal that nod to Dudamel's Venezuelan roots.",
-          "ko": "흑백을 바탕으로 핫핑크·노랑·일렉트릭 블루·틸을 더해 두다멜의 베네수엘라 뿌리를 담았다."
-        },
-        {
-          "en": "Illustrations mix music and city: a Greek diner cup reading 'New York Plays Here', a trumpet that is also a subway map.",
-          "ko": "일러스트는 음악과 도시를 겹친다. ‘New York Plays Here’라고 적힌 그리스식 다이너 컵, 지하철 노선도가 된 트럼펫이 있다."
-        }
-      ],
-      "notice": {
-        "en": "Instead of abbreviating a long name, JKR turned its length into the brand's most active device. Before reaching for a monogram, test whether the awkward part of the name can be the stage.",
-        "ko": "긴 이름을 줄이는 대신 그 길이를 가장 활발한 장치로 만들었다. 모노그램부터 찾기 전에, 이름의 불편한 부분이 무대가 될 수 있는지 시험해 보자."
-      },
-      "images": [
-        "https://media.creativeboom.com/df0ef554-c1e1-425f-a2cb-2fedc48df073/conversions/aa083e3ebacaa2b5b24e156dc97c9a245ea78e78-medium.webp",
-        "https://media.creativeboom.com/dc195c9f-d2da-4b74-92e8-f05e02014dfd/conversions/349479705c9557965310ae73c24d52eb0f900a84-medium.webp",
-        "https://media.creativeboom.com/5ecf3ab1-90f0-4a69-a368-0cd748ed0e32/conversions/1f5dfcf745100a816a8ff8efd34d90995b20b770-medium.webp",
-        "https://media.creativeboom.com/f82c7591-6681-4cb7-aa7f-66e5b737bdf9/conversions/edafb07dc8be05a2493f64d7502d83823846c3f6-medium.webp"
-      ]
-    },
-    {
-      "id": "spotify-wrapped-2026-identity",
-      "category": "branding",
-      "lens": [
-        "Branding",
-        "Craft"
-      ],
-      "region": "global",
-      "kind": "identity",
-      "date": "2026-12-08",
-      "headline": "Why Spotify looked to topographic maps for the Wrapped 2026 identity",
-      "headlineLang": "en",
-      "why": "개인과 전체를 한 언어로 묶은 등고선 시스템",
-      "title": {
-        "en": "Spotify's Wrapped 2026 identity starts from topographic maps",
-        "ko": "등고선에서 출발한 스포티파이 랩드 2026 아이덴티티"
-      },
-      "thumb": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15595866.jpg",
-      "sources": [
-        {
-          "outlet": "The Brand Identity",
-          "date": "2026-12-08",
-          "url": "https://the-brandidentity.com/project/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity",
-          "lang": "en",
-          "embed": false
-        }
-      ],
-      "outletSummary": null,
-      "happened": {
-        "en": "Spotify's Brand Design team made the Wrapped 2026 identity, motion studio Vucko animated the campaign, and Spotify's Product Design team built the in-app motion. They wanted one language for how individuals listen and how the world listens together.",
-        "ko": "스포티파이 브랜드 디자인팀이 랩드 2026 아이덴티티를 만들고, 모션 스튜디오 부코(Vucko)가 캠페인 모션을, 프로덕트 디자인팀이 앱 안의 모션을 맡았다. 개인의 청취와 전 세계의 청취를 하나의 언어로 묶는 것이 과제였다."
-      },
-      "changed": [
-        {
-          "en": "Topographic maps became the model: separate flowing shapes that add up to a larger whole.",
-          "ko": "흐르는 형태가 모여 더 큰 전체를 이루는 지형도를 모델로 삼았다."
-        },
-        {
-          "en": "Forms look caught mid-transformation, an ambiguity that suits sound.",
-          "ko": "형태는 변하는 도중에 멈춘 듯하다. 이 모호함이 소리라는 주제와 맞는다."
-        },
-        {
-          "en": "Grainy, iridescent greens, blues, pinks and lilac sit on black.",
-          "ko": "검정 위에 입자감 있는 무지갯빛 초록·파랑·분홍·라일락을 얹었다."
-        },
-        {
-          "en": "Motion began by asking what you would see with eyes closed while listening, including how reverb might look and whether forms should linger.",
-          "ko": "모션은 ‘눈을 감고 들으면 무엇이 보일까’에서 시작해, 리버브는 어떻게 보일지, 형태가 남아 있어야 할지를 탐구했다."
-        },
-        {
-          "en": "In the app, motion responds differently to each listener's audio.",
-          "ko": "앱에서는 듣는 사람의 오디오에 따라 모션이 다르게 반응한다."
-        }
-      ],
-      "notice": {
-        "en": "The useful part is the process: design and motion teams shared unresolved work, so a find in one could change the other. If motion is central to the identity, brief it on day one rather than after the key visual.",
-        "ko": "배울 점은 과정이다. 디자인팀과 모션팀이 미완성 상태로 작업을 공유해 한쪽의 발견이 다른 쪽을 바꿨다. 모션이 핵심인 아이덴티티라면 키 비주얼 다음이 아니라 첫날부터 함께 시작하자."
-      },
-      "images": [
-        "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15595866.jpg"
-      ]
-    },
-    {
-      "id": "casa-macha-saint-urbain",
-      "category": "branding",
-      "lens": [
-        "Branding",
+        "Trend",
         "Craft"
       ],
       "region": "global",
       "kind": "packaging",
-      "date": "2026-12-07",
-      "headline": "How Saint-Urbain made a logo for a food brand by pouring chilli oil onto a desk",
+      "date": "2026-12-10",
+      "headline": "The illustration and type on Wedge's Ojala packaging was hand drawn by a third generation Mexican signpainter",
       "headlineLang": "en",
-      "why": "제품 자체로 그린 로고, 수정 없이 통과",
+      "why": "손간판 레터링, 냉동식품 진열대를 뚫다",
       "title": {
-        "en": "Saint-Urbain draws Casa Macha's wordmark with chilli oil",
-        "ko": "고추기름을 부어 만든 카사 마차 로고"
+        "en": "Wedge has a Mexican signpainter hand-paint frozen food brand Ojalá",
+        "ko": "웨지, 멕시코 간판장이의 손글씨로 냉동식품 ‘오할라’를 입히다"
       },
-      "thumb": "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp",
+      "thumb": "https://m.itsnicethat.com/original_images/4-Wedge_Ojala_Quesadillas.png?class=w1080",
+      "sources": [
+        {
+          "outlet": "It's Nice That",
+          "date": "2026-12-10",
+          "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+          "lang": "en",
+          "embed": true
+        },
+        {
+          "outlet": "The Brand Identity",
+          "date": "2026-12-03",
+          "url": "https://the-brandidentity.com/project/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojalá",
+          "lang": "en",
+          "embed": false
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "Montreal studio Wedge designed the identity and packaging for Ojalá, a frozen food brand bringing Mexican street-food flavours to the freezer aisle. Instead of the usual food photography, the packs draw on rótulos mexicanos, the hand-painted signs of Mexican food stalls and shops. The Brand Identity covered the project a week before It's Nice That.",
+        "ko": "몬트리올 스튜디오 웨지(Wedge)가 멕시코 길거리 음식의 맛을 냉동 코너로 가져온 브랜드 오할라(Ojalá)의 아이덴티티와 패키지를 맡았다. 흔한 음식 사진 대신 멕시코 노점과 가게의 손간판 ‘로툴로스 멕시카노스’를 바탕으로 삼았다. 더 브랜드 아이덴티티가 먼저 소개했고, 일주일 뒤 잇츠 나이스 댓이 다뤘다."
+      },
+      "changed": [
+        {
+          "en": "Giovanni Bautista, a third-generation Mexican signpainter, hand-painted the product names and the food and ingredient artwork; feedback was translated into Spanish, and he painted, scanned and shared versions while Wedge tested them digitally on the packs.",
+          "ko": "멕시코의 3대째 간판장이 조반니 바우티스타가 제품명과 음식·재료 그림을 손으로 그렸다. 피드백은 스페인어로 옮겨 전달했고, 그가 그리고 스캔해 보낸 버전을 웨지가 패키지 위에서 디지털로 시험했다."
+        },
+        {
+          "en": "His lettering was turned into a system; claims mix two script faces, Sign Painter and House Movements, with shadows, varied sizes and irregular spacing on purpose.",
+          "ko": "그의 레터링을 시스템으로 정리하고, 문구에는 Sign Painter와 House Movements 두 스크립트 서체를 섞어 그림자, 크기 변화, 불규칙한 간격을 일부러 줬다."
+        },
+        {
+          "en": "The block-shaped wordmark is always black; an early traditional accent over the A was flattened, making the mark more distinctive.",
+          "ko": "블록형 워드마크는 늘 검정이다. 초기의 전통적인 A 위 악센트를 납작하게 바꿔 마크가 더 또렷해졌다."
+        },
+        {
+          "en": "Product names run in green and red while background colours change by product for an eclectic shelf.",
+          "ko": "제품명은 초록과 빨강으로 쓰고, 배경색은 제품마다 바꿔 진열대에서 잡다하고 생기 있게 보이도록 했다."
+        },
+        {
+          "en": "Spanish phrases such as '¡Buen provecho!' sit on every pack, with bilingual English and French copy for the Canadian market.",
+          "ko": "모든 팩에 ‘¡Buen provecho!’ 같은 스페인어 문구를 넣고, 캐나다 시장에 맞춰 설명 문구는 영어·프랑스어로 병기했다."
+        }
+      ],
+      "notice": {
+        "en": "The value is a real craftsperson rather than a 'hand-painted' font, with the studio acting as translator between him and production. If you borrow a vernacular craft, credit and involve the maker; that is what keeps it from becoming shorthand.",
+        "ko": "핵심은 ‘손글씨 느낌’ 폰트가 아니라 실제 장인을 쓰고, 스튜디오가 장인과 생산 사이의 통역자 역할을 했다는 점이다. 토착 공예를 빌릴 때는 만든 사람을 참여시키고 드러내야 상투적인 기호로 끝나지 않는다."
+      },
+      "images": [
+        "https://m.itsnicethat.com/original_images/4-Wedge_Ojala_Quesadillas.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/9-Wedge_Ojala_Tamales.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/2-Wedge_Ojala_Diptych2.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/3-Wedge_Ojala_Family.png?class=w1080"
+      ]
+    },
+    {
+      "id": "social-hub-manual-clockface",
+      "category": "branding",
+      "lens": [
+        "Branding",
+        "Craft"
+      ],
+      "region": "global",
+      "kind": "rebrand",
+      "date": "2026-12-10",
+      "headline": "Manual rebrands The Social Hub, and it's about time",
+      "headlineLang": "en",
+      "why": "‘공간’ 대신 ‘시간’을 판 호스피탈리티 브랜드",
+      "title": {
+        "en": "Manual builds The Social Hub around a 12-sided clock",
+        "ko": "매뉴얼, 12각 시계로 더 소셜 허브를 다시 짜다"
+      },
+      "thumb": "https://media.creativeboom.com/03bd63b7-abfe-4873-ab1d-96e365bcd255/conversions/4e6758a033ac16b2a75a7aada33ca73c90ca30a3-medium.webp",
       "sources": [
         {
           "outlet": "Creative Boom",
-          "date": "2026-12-07",
-          "url": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/",
+          "date": "2026-12-10",
+          "url": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
           "lang": "en",
           "embed": true
         }
       ],
       "outletSummary": null,
       "happened": {
-        "en": "Saint-Urbain made the identity and packaging for Casa Macha, a salsa macha brand from chef Alejandro Silva and Melissa Cohn that began at his Los Angeles pop-up. The client wanted something bold and fun that could stand up to bigger condiment brands, and that would not limit the sauce to Mexican food.",
-        "ko": "세인트 어베인이 셰프 알레한드로 실바와 멀리사 콘의 살사 마차 브랜드 ‘카사 마차’의 아이덴티티와 패키지를 만들었다. LA 팝업에서 시작한 소스로, 큰 소스 브랜드와 겨룰 만큼 대담하고 재미있으면서 멕시코 음식에만 갇히지 않는 브랜드를 원했다."
+        "en": "Amsterdam studio Manual has rebranded The Social Hub, the hybrid hotel, coworking and events brand. The whole system is built on time: guests mix a stay, a work session, a concert and rooftop drinks in one visit. The new look is already live in the membership programme and will roll out across all 21 hotels over the coming months.",
+        "ko": "암스테르담 스튜디오 매뉴얼(Manual)이 호텔·코워킹·이벤트를 겸하는 더 소셜 허브(The Social Hub)를 리브랜딩했다. 투숙, 업무, 공연, 루프탑 한잔을 한 방문에 섞는다는 점에서 출발해 시스템 전체를 ‘시간’ 위에 세웠다. 멤버십 프로그램에 먼저 적용됐고, 앞으로 몇 달에 걸쳐 21개 호텔 전체로 확대된다."
       },
       "changed": [
         {
-          "en": "The team poured chilli oil on a desk and built the letters from the shapes it made, keeping the imperfections.",
-          "ko": "책상에 고추기름을 붓고 그 모양으로 글자를 만들었다. 불완전함은 일부러 남겼다."
+          "en": "The logo is a 12-sided scalloped shape standing for both 12 hours and 12 months. It works as a frame, a cut-out and a hole punch.",
+          "ko": "로고는 12시간과 12개월을 동시에 뜻하는 12각 물결 모양이다. 프레임, 잘라낸 창, 펀칭 구멍으로 두루 쓰인다."
         },
         {
-          "en": "Legibility is handled elsewhere: Displaay's Perfektta for product details, Dinamo's ABC Stefan on the neck seal.",
-          "ko": "가독성은 다른 서체가 맡는다. 제품 정보는 Displaay의 Perfektta, 병목 봉인은 Dinamo의 ABC Stefan이다."
+          "en": "In motion, the shape becomes angled wipes that sweep like a second hand.",
+          "ko": "모션에서는 이 도형이 초침처럼 휩쓸고 지나가는 사선 와이프가 된다."
         },
         {
-          "en": "Intense yellow with dark lettering; the sauce's reds and browns show through the glass.",
-          "ko": "강한 노랑에 어두운 글자를 얹고, 소스의 붉은색과 갈색은 유리 너머로 드러낸다."
+          "en": "Hour Font, a custom face made with Blast Foundry, has angled cuts that echo clock spacing and its own numeral set for wayfinding.",
+          "ko": "블라스트 파운드리와 만든 전용 서체 Hour Font는 시계 눈금 간격을 닮은 사선 컷을 넣었고, 사인 시스템용 숫자 세트를 따로 갖췄다."
         },
         {
-          "en": "The mascot is a spoon-wielding chupacabra, a folklore creature the studio saw no brand using.",
-          "ko": "마스코트는 숟가락을 든 추파카브라다. 어떤 브랜드도 쓰지 않은 민담 속 괴물을 골랐다."
+          "en": "Cobalt blue, pillar-box red and orange lead, backed by pink, lime, burgundy, navy and forest green.",
+          "ko": "코발트 블루·우체통 레드·오렌지를 주색으로, 핑크·라임·버건디·네이비·포레스트 그린을 보조색으로 쓴다."
         },
         {
-          "en": "Each flavour gets a colour, and the main label leaves room for a collaborator's name.",
-          "ko": "맛마다 색을 정하고, 메인 라벨에는 협업자 이름을 넣을 자리를 비워 뒀다."
+          "en": "Ana Cuba's photography shows local couples, friends and travellers instead of the empty, polished rooms typical of hotel brands.",
+          "ko": "아나 쿠바가 찍은 사진은 호텔 브랜드에 흔한 텅 빈 인테리어 대신 동네 커플, 친구, 여행자를 담았다."
+        },
+        {
+          "en": "Time details reach the gym, 'do not disturb' signs and tableware, and markets get a template and image library.",
+          "ko": "시간 모티프는 피트니스, ‘방해 금지’ 사인, 식기까지 이어지며, 각 지역 팀에는 템플릿과 이미지 라이브러리가 제공된다."
         }
       ],
       "notice": {
-        "en": "One wild element, everything else disciplined: that is why an oily logo still reads on a small jar. The studio says it was approved in round one, a good case for showing the strange idea early.",
-        "ko": "요소 하나만 거칠게 두고 나머지는 절제했기에 기름진 로고도 작은 병에서 읽힌다. 첫 제안에서 수정 없이 통과됐다니, 낯선 아이디어를 일찍 보여 줄 근거가 된다."
+        "en": "Manual moved the message from 'a beautifully designed space' to 'what happens inside it', and picked one abstract idea, time, that can stretch from logo to motion to a do-not-disturb sign. For a multi-use brand, look for the single idea that every use has in common rather than listing the uses.",
+        "ko": "‘잘 디자인된 공간’에서 ‘그 안에서 벌어지는 일’로 메시지를 옮기고, 로고부터 모션, 방해 금지 사인까지 늘어날 수 있는 추상 개념 하나(시간)를 골랐다. 용도가 여러 개인 브랜드라면 용도를 나열하기보다 모든 용도에 공통된 한 가지를 찾아보자."
       },
       "images": [
-        "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp",
-        "https://media.creativeboom.com/f0e1bd40-1868-4e6d-bf5f-1e17c11e0922/conversions/c8abc36e241795f4a97e70cfddfaffd9de3f3d04-medium.webp",
-        "https://media.creativeboom.com/e81995d3-def2-40f1-b78f-788d9976afa2/conversions/819afdd1a525729c388dc2c87cd49cbebb5923a5-medium.webp",
-        "https://media.creativeboom.com/f42fe16c-7266-4b55-a8eb-8c0f8a807237/conversions/dc191f3254bfae2a773a77f540de0712a337fbee-medium.webp"
+        "https://media.creativeboom.com/03bd63b7-abfe-4873-ab1d-96e365bcd255/conversions/4e6758a033ac16b2a75a7aada33ca73c90ca30a3-medium.webp",
+        "https://media.creativeboom.com/2289c76c-27b2-4089-af86-d9fb730c75df/conversions/e3563a93cb95c95bc7ec164701d1f82246025ea3-medium.webp",
+        "https://media.creativeboom.com/f09aa59f-7fa8-4625-adf8-2956fe2ed6e5/conversions/189f72b1f406c1459060af5aa8b995373d0a0164-medium.webp",
+        "https://media.creativeboom.com/feac2fa2-9954-485d-a13b-5ee8eb4b0ec5/conversions/578176818df4af98b694b996983430dc8e3195f1-medium.webp",
+        "https://media.creativeboom.com/3eee2e8f-6a72-454a-ab0c-93c1cd1838b1/conversions/d5006e5aa9d969c2fa3c4a1cda9a2834ccb3e4c8-medium.webp"
       ]
     },
     {
-      "id": "heinz-trim-africa-creative",
+      "id": "iacai-uiwd-technical-sheet",
       "category": "branding",
       "lens": [
-        "Branding"
+        "Branding",
+        "Craft"
+      ],
+      "region": "global",
+      "kind": "identity",
+      "date": "2026-12-09",
+      "headline": "Why U.I.WD. based an archive's identity on an analogue technical sheet",
+      "headlineLang": "en",
+      "why": "기관의 업무 서식이 그대로 디자인 자산이 되다",
+      "title": {
+        "en": "U.I.WD. turns an architecture archive's data sheet into its identity",
+        "ko": "U.I.WD., 건축 아카이브의 ‘작품 정보표’를 아이덴티티로"
+      },
+      "thumb": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-01.jpg",
+      "sources": [
+        {
+          "outlet": "The Brand Identity",
+          "date": "2026-12-09",
+          "url": "https://the-brandidentity.com/project/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet",
+          "lang": "en",
+          "embed": false
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "São Paulo studio U.I.WD. created the brand for IACAI, an open research archive of Brazilian architecture founded by architect Arthur Casas. The work covers strategy, identity, website, a book, films, motion, social and merchandise. Everything grows from the analogue technical sheet (ficha técnica) used to catalogue architectural works.",
+        "ko": "상파울루 스튜디오 U.I.WD.가 건축가 아르투르 카자스가 세운 브라질 건축 공개 연구 아카이브 IACAI의 브랜드를 만들었다. 전략, 아이덴티티, 웹사이트, 책, 영상, 모션, 소셜, 굿즈까지 아우른다. 모든 요소가 건축 작품을 기록하는 아날로그 ‘기술 정보표(ficha técnica)’에서 출발한다."
+      },
+      "changed": [
+        {
+          "en": "The sheet's fixed order (author, work, detail, date, institute) becomes the layout logic across web, print and motion.",
+          "ko": "정보표의 고정된 순서(작가·작품·세부·날짜·기관명)를 웹, 인쇄물, 모션 전반의 레이아웃 규칙으로 삼았다."
+        },
+        {
+          "en": "The full name is staggered so the first letters of each line spell IACAI, making the acronym easy for students to read.",
+          "ko": "기관 전체 이름을 계단식으로 엇갈려 놓아 각 줄 첫 글자가 IACAI가 되게 했다. 학생들도 약어를 쉽게 읽을 수 있다."
+        },
+        {
+          "en": "KMR Waldenburg is the only typeface, linking to the founder's studio but set heavier and larger to feel bolder and younger.",
+          "ko": "서체는 KMR Waldenburg 하나만 쓴다. 설립자 사무소와 연결되지만, 더 굵고 크게 써서 젊고 대담한 인상을 줬다."
+        },
+        {
+          "en": "A visible modular grid nods to the institute's research on modular construction; in motion the name breaks into modules.",
+          "ko": "드러난 모듈 그리드는 기관의 모듈식 건축 연구를 반영하며, 모션에서는 이름이 모듈 단위로 쪼개진다."
+        },
+        {
+          "en": "Warm greys, sand and green come from concrete and paper; archive photos get texture by being printed and scanned repeatedly.",
+          "ko": "웜 그레이·샌드·그린은 콘크리트와 종이에서 가져왔고, 아카이브 사진은 인쇄와 스캔을 반복해 아날로그 질감을 입혔다."
+        }
+      ],
+      "notice": {
+        "en": "The strongest asset was already in the client's daily paperwork. Before inventing a graphic language, check the forms, labels and sheets the organisation already uses; their order and logic may be the system.",
+        "ko": "가장 강한 자산은 이미 클라이언트의 일상 서류 속에 있었다. 새 그래픽 언어를 만들기 전에 조직이 매일 쓰는 양식, 라벨, 표부터 살펴보자. 그 순서와 논리가 곧 시스템이 될 수 있다."
+      },
+      "images": [
+        "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-01.jpg"
+      ]
+    },
+    {
+      "id": "feq-baillat-beach-ball",
+      "category": "branding",
+      "lens": [
+        "Branding",
+        "Craft"
       ],
       "region": "global",
       "kind": "campaign",
-      "date": "2026-12-09",
-      "headline": "Why are people shaping their beards like the Heinz logo?",
+      "date": "2026-12-10",
+      "headline": "Baillat Studio's beachy, modular identity for a summer music festival",
       "headlineLang": "en",
-      "why": "로고 윤곽만으로 놀게 만든 하인즈의 자신감",
+      "why": "고정 브랜드 위에 해마다 갈아 끼우는 캠페인 층",
       "title": {
-        "en": "Heinz Trim: a beard cut in the shape of the Heinz keystone",
-        "ko": "하인즈 로고 모양으로 깎는 수염, ‘하인즈 트림’"
+        "en": "Baillat Studio layers a beach-ball campaign on Festival d'été de Québec",
+        "ko": "바이야 스튜디오, 퀘벡 여름 축제에 비치볼 캠페인을 얹다"
       },
-      "thumb": "https://media.creativeboom.com/aae25a0b-ce26-4a87-a002-69c89606eee6/conversions/eac84ce1288673c8a8684fd9f23cf8b4bdadafba-medium.webp",
+      "thumb": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-01-v2.jpg",
       "sources": [
         {
-          "outlet": "Creative Boom",
-          "date": "2026-12-09",
-          "url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
-          "lang": "en",
-          "embed": true
-        }
-      ],
-      "outletSummary": null,
-      "happened": {
-        "en": "São Paulo agency Africa Creative launched the Heinz Trim for Kraft Heinz Brazil: a beard style that keeps ketchup off your whiskers. It answers a video by influencer Lucas Guedez about keeping his beard clean while eating a burger.",
-        "ko": "상파울루의 아프리카 크리에이티브가 크래프트 하인즈 브라질을 위해 케첩이 묻지 않는 수염 스타일 ‘하인즈 트림’을 내놨다. 햄버거를 먹을 때 수염을 깨끗이 지키는 법을 다룬 인플루언서 루카스 게데스의 영상에 브랜드가 답한 것이다."
-      },
-      "changed": [
-        {
-          "en": "The mouth and chin are shaved bare; moustache and sideburns join into the keystone outline of the Heinz logo.",
-          "ko": "입 주변과 턱은 밀고, 콧수염과 구레나룻을 이어 하인즈 로고의 키스톤 윤곽을 만든다."
-        },
-        {
-          "en": "The key image is a wall of framed portraits in different eras' styles around a small Heinz plaque.",
-          "ko": "대표 이미지는 여러 시대 스타일의 초상 액자가 작은 하인즈 명판을 둘러싼 벽이다."
-        },
-        {
-          "en": "Barber Ariel, 'Rei do Blindado', filmed a tutorial and gave free cuts at a São Paulo barbershop event.",
-          "ko": "바버 아리엘(‘Rei do Blindado’)이 튜토리얼을 찍고, 상파울루 바버숍 행사에서 무료로 깎아 줬다."
-        },
-        {
-          "en": "People who take the look can claim discounts on Heinz Zero Ketchup.",
-          "ko": "스타일을 따라 하면 하인즈 제로 케첩 할인 쿠폰을 받는다."
-        }
-      ],
-      "notice": {
-        "en": "A distinctive outline is an asset that works with no logo, colour or name. Ask which of our client's shapes people could redraw from memory, and where else it could show up.",
-        "ko": "뚜렷한 윤곽은 로고·색·이름 없이도 일하는 자산이다. 우리 클라이언트의 형태 중 사람들이 기억만으로 그릴 수 있는 것은 무엇인지, 그것이 어디에 나타날 수 있는지 물어보자."
-      },
-      "images": [
-        "https://media.creativeboom.com/aae25a0b-ce26-4a87-a002-69c89606eee6/conversions/eac84ce1288673c8a8684fd9f23cf8b4bdadafba-medium.webp",
-        "https://media.creativeboom.com/49f0020f-d9e8-4db5-9205-04f64c690ab1/conversions/348e4f816962f32c8fa9bc052737234ef58a914e-medium.webp",
-        "https://media.creativeboom.com/6ca7058f-bdf2-48bd-b796-5bbefaf2cf17/conversions/d3f0d3ce9c3ddb79707b06a500607d44c60afc35-medium.webp"
-      ]
-    },
-    {
-      "id": "daniel-reeve-lord-of-the-rings-lettering",
-      "category": "graphic",
-      "lens": [
-        "Branding",
-        "Craft"
-      ],
-      "region": "global",
-      "kind": "lettering",
-      "date": "2026-12-07",
-      "headline": "One pen to rule them all: meet the calligrapher and map-maker behind The Lord of the Rings’ typographic worldbuilding",
-      "headlineLang": "en",
-      "why": "종족마다 글씨를 설계한 세계관 타이포그래피",
-      "title": {
-        "en": "Daniel Reeve, the hand behind the lettering and maps of The Lord of the Rings",
-        "ko": "〈반지의 제왕〉의 글씨와 지도를 그린 대니얼 리브"
-      },
-      "thumb": "https://m.itsnicethat.com/original_images/QuillWritingBilboStyle.jpg?class=w1080",
-      "sources": [
-        {
-          "outlet": "It's Nice That",
-          "date": "2026-12-07",
-          "url": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
-          "lang": "en",
-          "embed": true
-        }
-      ],
-      "outletSummary": null,
-      "happened": {
-        "en": "For the 25th anniversary of The Fellowship of the Ring, It's Nice That profiles Daniel Reeve, who made the films' lettering, handwriting and maps. He was a bank programmer near Wellington in 1999 when he sent Peter Jackson a sample of his Elvish script.",
-        "ko": "〈반지 원정대〉 25주년을 맞아 잇츠 나이스 댓이 영화의 레터링·손글씨·지도를 그린 대니얼 리브를 만났다. 1999년 웰링턴 근처에서 은행 프로그래머로 일하던 그는 피터 잭슨에게 엘프 문자 견본을 보내며 합류했다."
-      },
-      "changed": [
-        {
-          "en": "Each people writes differently: angular dwarf runes as if cut in stone, stone-inscription capitals for Gondor, graceful Elvish, and Orc writing done 'as badly as possible'.",
-          "ko": "종족마다 글씨가 다르다. 돌에 새긴 듯 각진 드워프 룬, 비문 같은 곤도르 글자, 우아한 엘프 문자, ‘최대한 못 쓴’ 오크 글씨다."
-        },
-        {
-          "en": "Handwriting is character: Bilbo's is thin and spidery, Frodo's neater and more slanted. A fountain pen looked too neat, so he learned to cut quills.",
-          "ko": "손글씨가 곧 인물이다. 빌보는 가늘고 구불거리며, 프로도는 더 단정하고 기울었다. 만년필은 너무 말끔해서 깃펜을 직접 깎았다."
-        },
-        {
-          "en": "Maps start from 'Why does this map exist?' and include places the plot never visits.",
-          "ko": "지도는 ‘이 지도는 왜 존재하는가’에서 시작하고, 줄거리에 나오지 않는 장소까지 담는다."
-        },
-        {
-          "en": "Ageing is built in layers: creasing, watercolour, then scratches, stains and splatters.",
-          "ko": "세월은 층층이 쌓는다. 구기고, 수채를 여러 번 입히고, 긁힘과 얼룩을 더한다."
-        }
-      ],
-      "notice": {
-        "en": "This is a multi-voice type system: one world, several hands, each with a stated reason. When a brand needs sub-brands or characters, define who is writing and with what tool before choosing typefaces.",
-        "ko": "하나의 세계 안에 여러 목소리를 둔 서체 시스템이다. 서브 브랜드나 캐릭터가 필요하다면 서체를 고르기 전에 ‘누가, 무슨 도구로 쓰는가’부터 정해 보자."
-      },
-      "images": [
-        "https://m.itsnicethat.com/original_images/QuillWritingBilboStyle.jpg?class=w1080",
-        "https://m.itsnicethat.com/original_images/RedBook3.JPG?class=w1080",
-        "https://m.itsnicethat.com/original_images/LOTR_map_no_bg_0XjQh2W.png?class=w1080",
-        "https://m.itsnicethat.com/original_images/RingIncription1.jpg?class=w1080",
-        "https://m.itsnicethat.com/original_images/SetDressings_English.jpg?class=w1080"
-      ]
-    },
-    {
-      "id": "no-ideas-book-ideas-imprint",
-      "category": "graphic",
-      "lens": [
-        "Craft"
-      ],
-      "region": "global",
-      "kind": "book",
-      "date": "2026-12-07",
-      "headline": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
-      "headlineLang": "en",
-      "why": "클라이언트 수익을 자체 출판에 재투자한 스튜디오",
-      "title": {
-        "en": "No Ideas launches its own imprint, Book Ideas",
-        "ko": "브루클린 스튜디오 노 아이디어스의 출판 임프린트 ‘북 아이디어스’"
-      },
-      "thumb": "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-1.png?class=w1080",
-      "sources": [
-        {
-          "outlet": "It's Nice That",
-          "date": "2026-12-07",
-          "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
-          "lang": "en",
-          "embed": true
-        }
-      ],
-      "outletSummary": null,
-      "happened": {
-        "en": "Devin Washburn and Phil DiBello of Brooklyn studio No Ideas, founded in 2018, started the imprint Book Ideas in 2025 to get the full creative control client work rarely gives. They paid for it with profits from larger projects.",
-        "ko": "2018년 문을 연 브루클린 스튜디오 노 아이디어스의 데빈 워시번과 필 디벨로는 2025년 출판 임프린트 ‘북 아이디어스’를 시작했다. 클라이언트 작업에서 얻기 힘든 온전한 창작 권한을 위해서다. 비용은 큰 프로젝트의 수익으로 충당했다."
-      },
-      "changed": [
-        {
-          "en": "The first title, Erik Carter's Design Harder, documents its own making in a pamphlet series by Ben Denzer.",
-          "ko": "첫 책인 에릭 카터의 『Design Harder』는 벤 덴저의 팸플릿 시리즈로 제작 과정을 기록했다."
-        },
-        {
-          "en": "The Figma Config 2026 zine, Who Gets To Be Creative, has a pink spiral binding and a 'round trip' structure, so any page can be the cover.",
-          "ko": "피그마 컨피그 2026 진 『Who Gets To Be Creative』는 분홍 스프링 제본과 ‘라운드 트립’ 구조로, 어느 페이지든 표지가 된다."
-        },
-        {
-          "en": "They describe their process as half systematic, half intuitive, and argue that designers should be publishers too.",
-          "ko": "작업 방식을 ‘절반은 체계, 절반은 직관’이라 설명하며, 디자이너도 출판인이 되어야 한다고 말한다."
-        }
-      ],
-      "notice": {
-        "en": "A self-initiated imprint is a portfolio with no client filter. For our team, one small, well-made book a year could show our thinking better than another case-study page.",
-        "ko": "자체 임프린트는 클라이언트라는 필터가 없는 포트폴리오다. 우리 팀도 케이스 스터디 한 페이지보다 해마다 잘 만든 작은 책 한 권이 생각을 더 잘 보여 줄 수 있다."
-      },
-      "images": [
-        "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-1.png?class=w1080",
-        "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-0.png?class=w1080",
-        "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-3.png?class=w1080",
-        "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-0.png?class=w1080",
-        "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-2.png?class=w1080"
-      ]
-    },
-    {
-      "id": "dior-trinity-long-room",
-      "category": "space",
-      "lens": [
-        "Branding",
-        "Craft"
-      ],
-      "region": "global",
-      "kind": "show set",
-      "date": "2026-12-09",
-      "headline": "How Dior transformed Trinity College’s library into a runway",
-      "headlineLang": "en",
-      "why": "공간을 덜 건드려 브랜드 이야기를 키운 쇼",
-      "title": {
-        "en": "Dior shows Pre-Fall 2027 in Trinity College Dublin's Long Room",
-        "ko": "더블린 트리니티 칼리지 롱 룸에 오른 디올 2027 프리폴"
-      },
-      "thumb": "https://cdn.mos.cms.futurecdn.net/AvwNRQUD7LEEhcwquBiZ3H.jpg",
-      "sources": [
-        {
-          "outlet": "Wallpaper*",
-          "date": "2026-12-09",
-          "url": "https://wallpaper.com/fashion-beauty/fashion-beauty-events/dior-trinity-college-dublin-runway-set-pre-fall-2027-jonathan-anderson",
+          "outlet": "The Brand Identity",
+          "date": "2026-12-10",
+          "url": "https://the-brandidentity.com/project/baillat-studios-beachy-modular-identity-for-a-summer-music-festival",
           "lang": "en",
           "embed": false
         }
       ],
       "outletSummary": null,
       "happened": {
-        "en": "Jonathan Anderson held Dior's Pre-Fall 2027 show on 4 December in the 65-metre Long Room of Trinity College Dublin's Old Library, in the city where his fashion career began.",
-        "ko": "조너선 앤더슨이 12월 4일 더블린 트리니티 칼리지 올드 라이브러리의 65m 롱 룸에서 디올 2027 프리폴 쇼를 열었다. 그의 패션 경력이 시작된 도시다."
+        "en": "Montreal's Baillat Studio designed the 58th edition of the Festival d'été de Québec, an 11-day music festival founded in 1968. The festival keeps a permanent base brand, 'marque zéro' (logo, type, core colours, site signage), and adds a new creative layer each year. This year's layer is built on the tagline 'Bain de foule' and a beach theme.",
+        "ko": "몬트리올의 바이야 스튜디오(Baillat Studio)가 1968년 시작된 11일짜리 음악 축제 ‘페스티벌 데테 드 케벡(FEQ)’ 58회 아이덴티티를 맡았다. 축제는 로고·서체·기본색·현장 사인으로 된 고정 브랜드 ‘마르크 제로’를 두고, 해마다 그 위에 새 크리에이티브 층을 얹는다. 올해는 ‘Bain de foule(인파 속 목욕)’이라는 태그라인과 해변 테마로 짰다."
       },
       "changed": [
         {
-          "en": "The set is almost nothing: an ecru carpet and one row of ornate wooden armchairs.",
-          "ko": "무대는 거의 비웠다. 에크루색 카펫과 장식 목재 안락의자 한 줄이 전부다."
+          "en": "A beach-ball mascot squishes, stretches and multiplies to fit any format; its stripes (five on top, eight below) hide the edition number.",
+          "ko": "비치볼 마스코트가 찌그러지고 늘어나고 복제되며 어떤 판형에도 맞춘다. 위 5줄·아래 8줄 줄무늬에 회차 숫자 58을 숨겼다."
         },
         {
-          "en": "Each seat held a ripe clementine wrapped in Dior paper.",
-          "ko": "좌석마다 디올 종이로 싼 귤을 하나씩 놓았다."
+          "en": "Warm yellow, orange, pink and red split into warm and cool sub-palettes; gradients suggest sunburn and op-art patterns suggest towels and waves.",
+          "ko": "노랑·주황·분홍·빨강 팔레트를 따뜻한 쪽과 시원한 쪽으로 나눠 쓴다. 그라데이션은 햇볕에 탄 피부를, 옵아트 패턴은 비치타월과 파도를 떠올리게 한다."
         },
         {
-          "en": "All lighting was low-heat LED to protect books and woodwork, and some windows came out so cables could run in.",
-          "ko": "책과 목재를 지키려 조명은 모두 저열 LED로 썼고, 케이블을 들이려 창문 일부를 잠시 떼어 냈다."
+          "en": "PP Neue Corp Compact Ultrabold, widely spaced, recalls theatre marquees and boardwalk signs; ABC Monument Grotesk handles text.",
+          "ko": "자간을 넓힌 PP Neue Corp Compact Ultrabold로 극장 간판과 해변 산책로 사인을 연상시키고, 본문은 ABC Monument Grotesk가 맡는다."
         },
         {
-          "en": "The story runs into product: alumni Bram Stoker and Oscar Wilde inspire Dior's book totes, with Dorian Gray this season.",
-          "ko": "이야기는 제품으로 이어진다. 동문인 브램 스토커와 오스카 와일드가 디올 북 토트에 영감을 줬고, 이번 시즌은 『도리언 그레이의 초상』이다."
+          "en": "Every piece shares a fixed header and a thick closing rule, with a flexible middle for photos, patterns and balls.",
+          "ko": "모든 매체는 고정된 상단 헤더와 두꺼운 하단 띠를 공유하고, 가운데만 사진·패턴·공으로 자유롭게 채운다."
         },
         {
-          "en": "The collection draws on Irish craft and Sybil Connolly, the midcentury designer known as 'Dublin's Dior'.",
-          "ko": "컬렉션은 아일랜드 공예와 ‘더블린의 디올’로 불린 20세기 중반 디자이너 시빌 코널리를 참고했다."
+          "en": "The 58 was treated as a step toward the 60th edition, so the number stays modest rather than heroic.",
+          "ko": "58회를 60회로 가는 디딤돌로 보고, 숫자를 주인공으로 내세우지 않았다."
         }
       ],
       "notice": {
-        "en": "With the right venue, set design becomes editing. One small wrapped object on the chair carries the brand further than a built logo moment would.",
-        "ko": "장소가 맞으면 무대 디자인은 편집이 된다. 의자 위의 작은 포장물 하나가 로고 구조물보다 브랜드를 더 멀리 전한다."
+        "en": "A two-tier structure, permanent base plus yearly campaign layer, lets an annual event feel new without eroding recognition. Worth borrowing for any client with seasonal or yearly launches: decide in writing which parts never change.",
+        "ko": "‘영구 기반 + 연간 캠페인 층’의 이중 구조 덕분에 매년 새로워 보이면서도 인지도가 깎이지 않는다. 시즌·연간 출시가 있는 클라이언트라면, 절대 바뀌지 않는 부분을 문서로 먼저 정해 두는 방식을 빌려 올 만하다."
       },
       "images": [
-        "https://cdn.mos.cms.futurecdn.net/AvwNRQUD7LEEhcwquBiZ3H.jpg",
-        "https://cdn.mos.cms.futurecdn.net/hNHe7vFeYFY2wxNjeoDeCH.jpg",
-        "https://cdn.mos.cms.futurecdn.net/tLT9KiLttB8rU4n9yeSmZd.jpg",
-        "https://cdn.mos.cms.futurecdn.net/S5hAaZaTi5z6vyZTWtzqdH.jpg"
+        "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-01-v2.jpg"
       ]
     },
     {
-      "id": "memphis-art-museum-herzog-de-meuron",
-      "category": "space",
+      "id": "sans-ai-font-public-letters",
+      "category": "graphic",
       "lens": [
-        "Craft"
+        "Trend",
+        "Context"
       ],
       "region": "global",
-      "kind": "architecture",
-      "date": "2026-12-02",
-      "headline": "herzog & de meuron's memphis art museum opens on the mississippi riverfront",
+      "kind": "type",
+      "date": "2026-12-10",
+      "headline": "Sans AI font designed to read as \"complete nonsense\" for machine learning",
       "headlineLang": "en",
-      "why": "도시와 강을 잇는 ‘교차로’로 설계한 미술관",
+      "why": "AI 학습을 막는 서체, 접근성과의 맞교환",
       "title": {
-        "en": "Herzog & de Meuron's Memphis Art Museum opens",
-        "ko": "미시시피 강변에 문 연 헤르초크 앤 드 뫼롱의 멤피스 미술관"
+        "en": "Public Letters' Sans AI hides text from scrapers",
+        "ko": "퍼블릭 레터스의 ‘Sans AI’, AI 스크래퍼에게서 글을 숨기다"
       },
-      "thumb": "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-1800.jpg",
+      "thumb": "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_3-1536x864.jpg",
       "sources": [
         {
-          "outlet": "designboom",
-          "date": "2026-12-02",
-          "url": "https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania/",
-          "lang": "en",
-          "embed": false
-        }
-      ],
-      "outletSummary": null,
-      "happened": {
-        "en": "The Memphis Art Museum, founded in 1916, opened its new building on 6 December, designed by Herzog & de Meuron with archimania and landscape by OLIN. Free public space is six times larger than before.",
-        "ko": "1916년 설립된 멤피스 미술관이 12월 6일 새 건물을 열었다. 헤르초크 앤 드 뫼롱이 아키매니아와 설계하고, 조경은 OLIN이 맡았다. 무료 공공 공간은 이전의 6배다."
-      },
-      "changed": [
-        {
-          "en": "A low, masonry-clad timber pavilion takes its scale and material from Memphis's historic warehouses.",
-          "ko": "조적 외장의 낮은 목구조 파빌리온은 멤피스의 옛 창고에서 규모와 재료를 가져왔다."
-        },
-        {
-          "en": "A reconstructed bluff carries the building down to the river and connects it to the downtown grid.",
-          "ko": "다시 만든 강변 절벽이 건물을 강까지 잇고, 도심 격자와 연결한다."
-        },
-        {
-          "en": "Galleries, lobby, shop and café sit mostly on one level, making the route more accessible.",
-          "ko": "전시실·로비·숍·카페 대부분을 한 층에 두어 접근성을 높였다."
-        },
-        {
-          "en": "The roof is Skyline Park, a 4,645 m² garden with a 402-metre walking path.",
-          "ko": "지붕은 402m 산책로가 있는 4,645㎡의 ‘스카이라인 파크’다."
-        }
-      ],
-      "notice": {
-        "en": "The museum leads with what is free: courtyard, roof and plaza. For cultural clients, the public threshold is as much the brand as the mark on the door.",
-        "ko": "이 미술관은 중정·옥상·광장처럼 무료인 것을 앞세운다. 문화 기관 프로젝트에서는 입구의 로고만큼 ‘누구나 들어오는 문턱’이 브랜드다."
-      },
-      "images": [
-        "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-1800.jpg",
-        "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-06.jpg",
-        "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-08.jpg",
-        "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-01.jpg",
-        "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-09.jpg"
-      ]
-    },
-    {
-      "id": "yuri-suzuki-onomatopia",
-      "category": "art",
-      "lens": [
-        "Branding",
-        "Craft"
-      ],
-      "region": "global",
-      "kind": "exhibition",
-      "date": "2026-12-08",
-      "headline": "Yuri Suzuki has made a miniature sonic fairground inspired by Epcot and utopian cities",
-      "headlineLang": "en",
-      "why": "소리를 ‘만지게’ 하는 친숙한 형태의 힘",
-      "title": {
-        "en": "Yuri Suzuki builds a miniature sonic fairground in London",
-        "ko": "엡콧에서 영감받은 유리 스즈키의 미니어처 사운드 놀이공원"
-      },
-      "thumb": "https://m.itsnicethat.com/original_images/Harmony_in_Motion1.jpg?class=w1080",
-      "sources": [
-        {
-          "outlet": "It's Nice That",
-          "date": "2026-12-08",
-          "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
+          "outlet": "Dezeen",
+          "date": "2026-12-10",
+          "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
           "lang": "en",
           "embed": true
         }
       ],
       "outletSummary": null,
       "happened": {
-        "en": "Sound artist and designer Yuri Suzuki shows Onomatopia, five fairground-ride dioramas each with its own soundtrack, at Osh Gallery inside Pentagram's London office until 7 January 2027.",
-        "ko": "사운드 아티스트이자 디자이너 유리 스즈키가 펜타그램 런던 사무실 안 오시 갤러리에서 〈오노마토피아〉를 연다. 저마다 사운드트랙을 가진 놀이기구 디오라마 5점으로, 2027년 1월 7일까지다."
+        "en": "Type studio Public Letters, working with RMIT, released Sans AI, a font meant to be unreadable to AI scrapers while looking normal to people. The idea came from the Writers Guild strike, when screenwriters feared their scripts would train language models. It follows Decoy Font, another anti-AI typeface Dezeen covered in July.",
+        "ko": "타입 스튜디오 퍼블릭 레터스(Public Letters)가 RMIT와 함께, 사람 눈에는 평범하지만 AI 스크래퍼에게는 읽히지 않는 서체 ‘Sans AI’를 내놨다. 각본이 언어 모델 학습에 쓰일까 걱정했던 미국 작가조합 파업에서 아이디어를 얻었다. 디진이 7월에 소개한 ‘디코이 폰트’에 이은 또 하나의 반(反)AI 서체다."
       },
       "changed": [
         {
-          "en": "The five rides are a rollercoaster, Ferris wheel, dodgems, helter-skelter and carousel, scored with sounds like music boxes, synths and church organs.",
-          "ko": "롤러코스터, 대관람차, 범퍼카, 나선 미끄럼틀, 회전목마 다섯 가지에 오르골·신시사이저·교회 오르간 같은 소리를 붙였다."
+          "en": "Each character is mapped to a random hidden code, so scraped text shows up as blank 'tofu' boxes; only the font copy inside the original file decodes it.",
+          "ko": "글자마다 무작위 숨은 코드를 대응시켜, 긁어 간 텍스트는 빈 네모(‘두부’)로만 보인다. 원본 문서에 든 폰트만 이를 해독한다."
         },
         {
-          "en": "Primary colours, snaking pipes and conical horns carry his signature.",
-          "ko": "원색, 구불거리는 파이프, 원뿔형 나팔이 그의 특징을 이어 간다."
+          "en": "It matches Courier's metrics exactly, so a 200-page screenplay can switch fonts without a single line break moving.",
+          "ko": "쿠리어와 글자 폭이 완전히 같아, 200쪽 시나리오를 바꿔도 줄바꿈 하나 움직이지 않는다."
         },
         {
-          "en": "Forms are deliberately familiar, like playground equipment, so people are not afraid to touch.",
-          "ko": "놀이터 기구처럼 일부러 친숙한 형태로 만들어 사람들이 겁내지 않고 만지게 했다."
+          "en": "A free Chrome plugin from RMIT encrypts material and opts it out of AI systems; the character set adds more languages, especially African ones.",
+          "ko": "RMIT가 만든 무료 크롬 플러그인이 자료를 암호화하고 AI 학습에서 제외한다. 문자 세트는 아프리카 언어를 비롯해 지원 언어를 넓혔다."
         },
         {
-          "en": "Scale follows sound: large horns for groups, small objects for quiet listening. He hopes to build the park full-size one day.",
-          "ko": "크기는 소리를 따른다. 큰 나팔은 여럿이, 작은 물체는 조용히 듣는 용도다. 언젠가 실제 크기로 짓는 것이 목표다."
+          "en": "Screen readers can't read protected text either; the designers call it an unfortunate trade-off.",
+          "ko": "스크린 리더도 보호된 텍스트를 읽지 못한다. 디자이너들 스스로 ‘안타까운 맞교환’이라 부른다."
+        },
+        {
+          "en": "The makers admit it only stops passive scraping at scale and expect AI to outpace it.",
+          "ko": "대량의 수동 스크래핑만 막을 수 있고, 결국 AI가 이를 앞지를 것이라고 제작자들도 인정한다."
         }
       ],
       "notice": {
-        "en": "Familiar shape first, strange behaviour second: that order is what gets people to interact. Useful for pop-ups and brand spaces that include sound.",
-        "ko": "익숙한 형태가 먼저, 낯선 반응은 그다음이다. 이 순서가 사람을 참여하게 한다. 소리를 쓰는 팝업이나 브랜드 공간에 참고할 만하다."
+        "en": "Type is becoming a place where brands and creators negotiate with AI. The accessibility cost is the real design question: any brand tempted to protect its copy this way needs to weigh it against readers who rely on screen readers.",
+        "ko": "서체가 브랜드·창작자가 AI와 협상하는 자리가 되고 있다. 진짜 디자인 질문은 접근성 비용이다. 이런 방식으로 카피를 지키려는 브랜드라면 스크린 리더에 의존하는 독자를 먼저 따져 봐야 한다."
       },
       "images": [
-        "https://m.itsnicethat.com/original_images/Harmony_in_Motion1.jpg?class=w1080",
-        "https://m.itsnicethat.com/original_images/Mechanical_Music_Wheel2.jpg?class=w1080",
-        "https://m.itsnicethat.com/original_images/Whistling_Helter-Skelter1.jpg?class=w1080",
-        "https://m.itsnicethat.com/original_images/Sonic_Carousel2.jpg?class=w1080",
-        "https://m.itsnicethat.com/original_images/Collision_Orchestra1.jpg?class=w1080"
+        "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_3-1536x864.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_0-1-300x169.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_1-300x169.jpg"
       ]
     },
     {
-      "id": "lebond-norman-foster-watch",
-      "category": "product",
-      "lens": [
-        "Craft"
-      ],
-      "region": "global",
-      "kind": "product",
-      "date": "2026-12-08",
-      "headline": "노먼 포스터의 첫 시계 디자인, 그 모습은?",
-      "headlineLang": "ko",
-      "why": "러그를 없앤 건축가의 ‘부품 결합’ 사고",
-      "title": {
-        "en": "Norman Foster's first watch, for Lebond",
-        "ko": "노먼 포스터가 디자인한 첫 시계, 르봉"
-      },
-      "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/04142841/20261204052840-01.jpg",
-      "sources": [
-        {
-          "outlet": "Design+",
-          "date": "2026-12-08",
-          "url": "https://design.co.kr/article/184214/",
-          "lang": "ko",
-          "embed": true
-        }
-      ],
-      "outletSummary": {
-        "outlet": "Design+",
-        "text": "91세 하이테크 건축의 거장, 시계 브랜드 '르봉(Lebond)'과 손잡다"
-      },
-      "happened": {
-        "en": "Barcelona watch brand Lebond, founded by architect Asier Mateo, released the first watch designed by Norman Foster, in natural titanium and black. Royalties go to the Norman Foster Institute's education programmes. The article draws its images and information from the brand.",
-        "ko": "건축가 아시에르 마테오가 세운 바르셀로나 시계 브랜드 르봉이 노먼 포스터의 첫 시계를 내추럴 티타늄과 블랙 두 가지로 공개했다. 로열티는 전액 포스터 재단 산하 연구소의 교육 프로그램에 쓰인다. 기사의 이미지와 정보는 브랜드 제공 자료다."
-      },
-      "changed": [
-        {
-          "en": "The lugs are gone: the strap flows out of the 38.5 mm grade 5 titanium case.",
-          "ko": "러그를 없애 스트랩이 38.5mm 5등급 티타늄 케이스에서 바로 이어진다."
-        },
-        {
-          "en": "One material, three finishes: matt sandblast, polish and brushing.",
-          "ko": "한 소재에 무광 샌드블라스트·폴리싱·브러싱 세 가지 마감을 썼다."
-        },
-        {
-          "en": "The rotor and movement are left visible, showing how it works.",
-          "ko": "로터와 무브먼트를 드러내 작동 원리를 보여 준다."
-        },
-        {
-          "en": "Case and strap swap through a simple mechanism, so owners can recombine them.",
-          "ko": "케이스와 스트랩을 간단히 교체해 사용자가 조합을 바꿀 수 있다."
-        }
-      ],
-      "notice": {
-        "en": "Foster removes one standard part and the whole object reads differently. A good question for product and packaging: which component is only there by habit?",
-        "ko": "관습적인 부품 하나를 빼자 물건 전체의 인상이 달라졌다. 제품과 패키지에 던질 만한 질문이다. 습관 때문에 남아 있는 부품은 무엇인가?"
-      },
-      "images": [
-        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/04142841/20261204052840-01.jpg"
-      ]
-    },
-    {
-      "id": "good-mood-building-seoul-forest",
-      "category": "korea",
+      "id": "zetafonts-25-independent-foundry",
+      "category": "graphic",
       "lens": [
         "Branding"
       ],
-      "region": "kr",
-      "kind": "retail",
-      "date": "2026-12-07",
-      "headline": "기분좋은빌딩, 세 브랜드가 만드는 기분 좋은 경험",
-      "headlineLang": "ko",
-      "why": "성수를 떠나 ‘머무는 팬’을 택한 브랜드의 이유",
+      "region": "global",
+      "kind": "type",
+      "date": "2026-12-11",
+      "headline": "Zetafonts at 25: how the Italian type foundry has stayed independent",
+      "headlineLang": "en",
+      "why": "전용 서체 발주 전에 읽을 브리프 체크리스트",
       "title": {
-        "en": "Oh, Lolly Day!, Wandooo and meet me share a building by Seoul Forest",
-        "ko": "오롤리데이·완두·밑미가 함께 쓰는 서울숲 건물"
+        "en": "Zetafonts at 25 on independence and custom-type briefs",
+        "ko": "제타폰츠 25년, 독립 파운드리와 전용 서체 브리프"
       },
-      "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/07113640/20261207023635-m-832x555.jpg",
+      "thumb": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15597777.jpg",
+      "sources": [
+        {
+          "outlet": "The Brand Identity",
+          "date": "2026-12-11",
+          "url": "https://the-brandidentity.com/interview/zetafonts-at-25-debora-manetti-on-running-an-independent-type-foundry",
+          "lang": "en",
+          "embed": false
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "The Brand Identity interviewed the founders of Zetafonts, the Florence foundry started in 2001 by Debora Manetti, Cosimo Lorenzo Pancini and Francesco Canovaro. It now has more than 150 retail families and takes custom commissions. The founders describe it as a cultural project first and a business second.",
+        "ko": "더 브랜드 아이덴티티가 2001년 피렌체에서 데보라 마네티, 코시모 로렌초 판치니, 프란체스코 카노바로가 세운 제타폰츠(Zetafonts) 창립자들을 인터뷰했다. 현재 150개 이상의 판매용 패밀리를 갖췄고 전용 서체 의뢰도 받는다. 창립자들은 ‘사업보다 먼저 문화 프로젝트’라고 스스로를 설명한다."
+      },
+      "changed": [
+        {
+          "en": "The foundry began by drawing typefaces branding projects needed but couldn't find, later gathered into a catalogue.",
+          "ko": "브랜딩 작업에 필요했지만 시중에 없던 서체를 직접 그리면서 시작했고, 이를 나중에 카탈로그로 묶었다."
+        },
+        {
+          "en": "It sells one-time perpetual licences, not subscriptions; an agency membership gives catalogue access while keeping licences perpetual.",
+          "ko": "구독이 아닌 1회 결제 영구 라이선스를 판다. 에이전시용 멤버십도 카탈로그 접근권을 주되 라이선스는 영구로 유지한다."
+        },
+        {
+          "en": "A good custom brief, Pancini says, defines where the face will be used, which languages and scripts it needs, and the budget and timeline.",
+          "ko": "판치니는 좋은 전용 서체 브리프란 사용처, 필요한 언어·문자, 예산과 일정을 분명히 정한 것이라고 말한다."
+        },
+        {
+          "en": "Designs start in Latin and are then developed with native designers for Arabic, Greek, Cyrillic, Hebrew and Devanagari.",
+          "ko": "라틴 문자로 먼저 설계한 뒤 아랍·그리스·키릴·히브리·데바나가리 문자는 해당 문자권 디자이너와 함께 확장한다."
+        }
+      ],
+      "notice": {
+        "en": "For a Seoul studio commissioning bespoke type, the brief checklist and the native-designer approach to non-Latin scripts apply directly to Hangul pairing. The perpetual-licence stance is also worth noting as clients push back on font subscriptions.",
+        "ko": "전용 서체를 발주하는 서울 스튜디오라면, 브리프 체크리스트와 비라틴 문자를 해당 문자권 디자이너와 만드는 방식이 한글 병행 설계에 그대로 적용된다. 클라이언트가 폰트 구독료에 부담을 느끼는 요즘, 영구 라이선스 정책도 눈여겨볼 만하다."
+      },
+      "images": [
+        "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15597777.jpg"
+      ]
+    },
+    {
+      "id": "guggenheim-abu-dhabi-gehry-opens",
+      "category": "space",
+      "lens": [
+        "Trend",
+        "Craft",
+        "Context"
+      ],
+      "region": "global",
+      "kind": "architecture",
+      "date": "2026-12-10",
+      "headline": "inside the guggenheim abu dhabi, created by late architect frank gehry",
+      "headlineLang": "en",
+      "why": "게리의 마지막 미술관, 건물 자체가 브랜드가 된다",
+      "title": {
+        "en": "Frank Gehry's Guggenheim Abu Dhabi opens",
+        "ko": "프랭크 게리의 유작, 구겐하임 아부다비 개관"
+      },
+      "thumb": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-1800-01.jpg",
+      "sources": [
+        {
+          "outlet": "designboom",
+          "date": "2026-12-10",
+          "url": "https://www.designboom.com/architecture/inside-the-guggenheim-abu-dhabi-created-by-late-architect-frank-gehry/",
+          "lang": "en",
+          "embed": false
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "The fourth Guggenheim opened on Saadiyat Island in Abu Dhabi on 11 December. Frank Gehry started it in 2006 and died about a year before the opening, so it is his last major museum and his first Middle East commission.",
+        "ko": "네 번째 구겐하임이 12월 11일 아부다비 사디야트섬에 문을 열었다. 프랭크 게리가 2006년에 시작했고 개관 약 1년 전에 세상을 떠나, 그의 마지막 대형 미술관이자 첫 중동 프로젝트가 됐다."
+      },
+      "changed": [
+        {
+          "en": "Ten large cones clad in stainless-steel mesh stack on one another; the top cone is Mexican onyx and glows yellow.",
+          "ko": "스테인리스 메시를 입힌 거대한 원뿔 10개가 겹겹이 쌓였고, 맨 위 원뿔은 멕시코산 오닉스로 만들어 노랗게 빛난다."
+        },
+        {
+          "en": "About 84,000 sq m over five levels, with 28 galleries of contemporary and mid-century work.",
+          "ko": "연면적 약 8만 4,000㎡, 5개 층에 현대·미드센추리 작품을 거는 갤러리 28개가 들어섰다."
+        },
+        {
+          "en": "Visitors enter through a cone whose tapering geometry creates a forced-perspective effect; Gehry Partners links the repeated cones to mosque geometry.",
+          "ko": "관람객은 원뿔 하나를 통해 들어가며, 끝으로 갈수록 좁아지는 형태가 원근을 과장한다. 게리 파트너스는 반복되는 원뿔을 모스크의 기하학과 연결한다."
+        },
+        {
+          "en": "An opening show, 'To Build a Museum', displays Gehry's sketches, crumpled-paper studies and cardboard models in four sections.",
+          "ko": "개관전 〈To Build a Museum〉은 게리의 스케치, 구겨진 종이 습작, 판지 모형을 네 개 섹션으로 보여 준다."
+        },
+        {
+          "en": "Site-specific works include Sheila Hicks's 'Manar (Lighthouse)', which rises nearly the full height of the building.",
+          "ko": "건물 높이를 거의 다 채우는 셰일라 힉스의 〈Manar(등대)〉 같은 장소 특정 작품이 함께 놓였다."
+        }
+      ],
+      "notice": {
+        "en": "Guggenheim again lets one signature building carry the franchise in a new city. Showing the process (sketches, models) inside the opening is a way to turn a building into a brand story; the same move works for a flagship launch.",
+        "ko": "구겐하임은 이번에도 상징적인 건물 하나로 새 도시에 브랜드를 심었다. 개관전에서 스케치와 모형 같은 과정을 보여 준 것은 건물을 브랜드 이야기로 바꾸는 방법이며, 플래그십 오픈에도 그대로 쓸 수 있다."
+      },
+      "images": [
+        "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-1800-01.jpg",
+        "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-07.jpg",
+        "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-02-1.jpg",
+        "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-05.jpg",
+        "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-11.jpg"
+      ]
+    },
+    {
+      "id": "jabr-chicken-kristina-dam",
+      "category": "space",
+      "lens": [
+        "Branding",
+        "Craft"
+      ],
+      "region": "global",
+      "kind": "store",
+      "date": "2026-12-13",
+      "headline": "Kristina Dam unveils \"refined and distinctive\" chicken shop in Copenhagen",
+      "headlineLang": "en",
+      "why": "바닥 색 하나로 아이덴티티와 공간을 묶었다",
+      "title": {
+        "en": "Kristina Dam's one-colour chicken shop in Copenhagen",
+        "ko": "크리스티나 담, 한 가지 색으로 만든 코펜하겐 치킨집"
+      },
+      "thumb": "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_5-225x300.jpg",
+      "sources": [
+        {
+          "outlet": "Dezeen",
+          "date": "2026-12-13",
+          "url": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr/",
+          "lang": "en",
+          "embed": true
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "Kristina Dam Studio did both the branding and the interior for Jabr Chicken, a fried-chicken restaurant in Amager, south Copenhagen. Owner Jacob Jabr wanted a coherent identity that signals food quality and appeals to young customers.",
+        "ko": "크리스티나 담 스튜디오가 코펜하겐 남쪽 아마게르의 프라이드치킨 가게 ‘자브 치킨’의 브랜딩과 인테리어를 함께 맡았다. 주인 제이콥 자브는 음식의 품질을 보여 주면서 젊은 손님에게 통하는 일관된 아이덴티티를 원했다."
+      },
+      "changed": [
+        {
+          "en": "A duo-tone system: one orange-red covers every graphic element, from menu type to the rooster logo.",
+          "ko": "투톤 체계를 썼다. 메뉴 타이포부터 수탉 로고까지 모든 그래픽을 오렌지빛 빨강 하나로 칠했다."
+        },
+        {
+          "en": "That colour came from the restaurant's floor, so the identity was built from the space rather than applied to it.",
+          "ko": "이 색은 매장 바닥에서 가져왔다. 아이덴티티를 공간에 덧입힌 것이 아니라 공간에서 끌어낸 셈이다."
+        },
+        {
+          "en": "Oak and stainless steel furniture from the studio's own range; stools instead of chairs to keep turnover quick.",
+          "ko": "스튜디오 자체 컬렉션의 오크·스테인리스 가구를 썼고, 회전율을 위해 의자 대신 스툴을 놓았다."
+        },
+        {
+          "en": "White-painted brick, a white-tiled kitchen and a polished metal counter keep the room calm; Dam calls it almost Japanese.",
+          "ko": "흰 벽돌 벽, 흰 타일 주방, 광택 금속 카운터로 차분하게 정리했고, 담은 이를 ‘거의 일본적’이라고 표현한다."
+        }
+      ],
+      "notice": {
+        "en": "A familiar, cheap category was lifted by restraint, not by adding more. Pulling one colour from the site and running it through graphics and floor is a small-budget way to make a space and a logo feel like one brand.",
+        "ko": "익숙하고 저렴한 업종을 더하는 대신 덜어 내서 끌어올렸다. 현장에서 한 가지 색을 뽑아 그래픽과 바닥에 함께 쓰는 것은 적은 예산으로 공간과 로고를 한 브랜드처럼 보이게 하는 방법이다."
+      },
+      "images": [
+        "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_5-225x300.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_8-225x300.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_4-225x300.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_6-225x300.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_0-225x300.jpg"
+      ]
+    },
+    {
+      "id": "nan-goldin-uk-billboards",
+      "category": "art",
+      "lens": [
+        "Branding",
+        "Craft",
+        "Context"
+      ],
+      "region": "global",
+      "kind": "campaign",
+      "date": "2026-12-10",
+      "headline": "Nan Goldin goes large in the UK, with her photographs about to take over billboards",
+      "headlineLang": "en",
+      "why": "옥외광고판이 미술관이 될 때, 미디어 선택의 힘",
+      "title": {
+        "en": "Nan Goldin's photographs take over UK billboards",
+        "ko": "낸 골딘의 사진, 영국 9개 도시 옥외광고판에 걸리다"
+      },
+      "thumb": "https://cdn.mos.cms.futurecdn.net/Bp9TQ8E6avfBVBrbyRk96i.png",
+      "sources": [
+        {
+          "outlet": "Wallpaper*",
+          "date": "2026-12-10",
+          "url": "https://www.wallpaper.com/art/exhibitions-shows/nan-goldin-uk-billboards",
+          "lang": "en",
+          "embed": false
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "From 14 December, 11 photographs Nan Goldin chose from her Hayward Gallery show 'You Never Did Anything Wrong' go up on billboards in nine UK cities. Curated by John Marchant and presented by BuildHollywood with John Marchant Gallery, it is the first time her work has been shown on the street.",
+        "ko": "12월 14일부터 낸 골딘이 헤이워드 갤러리 전시 〈You Never Did Anything Wrong〉에서 직접 고른 사진 11점이 영국 9개 도시의 옥외광고판에 걸린다. 존 마천트가 기획하고 빌드할리우드와 존 마천트 갤러리가 선보이며, 그의 작품이 거리에 나오는 것은 처음이다."
+      },
+      "changed": [
+        {
+          "en": "Cities: London, Manchester, Birmingham, Bristol, Cardiff, Brighton, Sheffield, Edinburgh and Glasgow.",
+          "ko": "런던·맨체스터·버밍엄·브리스틀·카디프·브라이턴·셰필드·에든버러·글래스고에서 동시에 열린다."
+        },
+        {
+          "en": "Works include 'Joey with hermaphrodite', 'Two Graces', 'Orpheus Eurydice' and an unmade bed.",
+          "ko": "〈Joey with hermaphrodite〉, 〈Two Graces〉, 〈Orpheus Eurydice〉, 정돈되지 않은 침대 사진 등이 포함됐다."
+        },
+        {
+          "en": "In Seven Sisters, London, the close-up 'Horse's Eye' (2024) looks down on commuters.",
+          "ko": "런던 세븐시스터스에서는 말의 눈을 클로즈업한 〈Horse's Eye〉(2024)가 출퇴근자를 내려다본다."
+        },
+        {
+          "en": "Wallpaper* places it in a line with Felix Gonzalez-Torres's 1992 empty-bed billboards and public work by Kruger, Ono and Baldessari.",
+          "ko": "월페이퍼*는 이를 펠릭스 곤잘레스토레스의 1992년 빈 침대 빌보드, 크루거·오노·발데사리의 공공 작업과 같은 계보로 본다."
+        }
+      ],
+      "notice": {
+        "en": "The billboard is used here as a gallery wall, with no product or slogan. For brand work, it is a reminder that an OOH slot can carry pure image, and that a museum show can be extended into the street without a campaign line.",
+        "ko": "광고판을 상품이나 슬로건 없이 미술관 벽처럼 썼다. 옥외 매체에도 순수한 이미지만 올릴 수 있고, 전시를 카피 없이 거리로 확장할 수 있다는 점을 상기시킨다."
+      },
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/Bp9TQ8E6avfBVBrbyRk96i.png",
+        "https://cdn.mos.cms.futurecdn.net/k5aMDeQ9oKXMjGuv58Qtth.jpg",
+        "https://cdn.mos.cms.futurecdn.net/8RTRifzxmR2T4RbpiSCJfi.jpg",
+        "https://cdn.mos.cms.futurecdn.net/AUWADVtratKgL3YjpE52Ni.jpg"
+      ]
+    },
+    {
+      "id": "nothing-ear-note-ai",
+      "category": "product",
+      "lens": [
+        "Branding",
+        "Trend",
+        "Craft"
+      ],
+      "region": "global",
+      "kind": "object",
+      "date": "2026-12-09",
+      "headline": "Brutalism and the Walkman inform design of Nothing's first AI product",
+      "headlineLang": "en",
+      "why": "투명함을 버린 낫싱, 디자인 언어를 어디까지 바꿀까",
+      "title": {
+        "en": "Nothing's first AI product, Ear (note)",
+        "ko": "낫싱의 첫 AI 제품, 이어(노트)"
+      },
+      "thumb": "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_hero-1536x864.jpg",
+      "sources": [
+        {
+          "outlet": "Dezeen",
+          "date": "2026-12-09",
+          "url": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/",
+          "lang": "en",
+          "embed": true
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "Nothing launched Ear (note), its first AI-led product: upgraded Ear earbuds plus a microphone case that records, transcribes and summarises conversations. Sales start on 15 December, with a UK and US waitlist.",
+        "ko": "낫싱이 첫 AI 중심 제품 ‘이어(노트)’를 내놨다. 기존 이어 이어폰을 개선하고, 대화를 녹음·전사·요약하는 마이크 케이스를 더했다. 12월 15일 판매를 시작하며 영국·미국 대기 명단을 받고 있다."
+      },
+      "changed": [
+        {
+          "en": "The case, called Super Mic, is a square-edged machined aluminium block that Nothing links to brutalism.",
+          "ko": "‘슈퍼 마이크’라는 케이스는 모서리를 각지게 깎은 알루미늄 덩어리로, 낫싱은 이를 브루털리즘과 연결한다."
+        },
+        {
+          "en": "Tactile record and talk buttons borrow from the Walkman.",
+          "ko": "손으로 누르는 녹음·대화 버튼은 워크맨에서 가져왔다."
+        },
+        {
+          "en": "The usual all-transparent shell gives way to two clear capsule windows that show the earbuds.",
+          "ko": "늘 쓰던 전면 투명 케이스 대신 이어폰이 보이는 캡슐 모양 투명 창 두 개만 남겼다."
+        },
+        {
+          "en": "An LED shows when recording is live, a voice alert plays before recording calls, and recording only starts manually.",
+          "ko": "녹음 중에는 LED가 켜지고, 통화 녹음 전에는 음성 안내가 나오며, 녹음은 수동으로만 시작된다."
+        },
+        {
+          "en": "Dezeen places it alongside AI recorders from Viaim and Plaud.",
+          "ko": "디진은 이 제품을 비아임·플라우드의 AI 녹음기와 같은 흐름으로 본다."
+        }
+      ],
+      "notice": {
+        "en": "Nothing calls this the most evolved version of its design language, yet it drops much of the transparency it is known for. It shows how a signature can shrink to a hint (two windows) as the product category changes, and how privacy cues like the LED become part of the design.",
+        "ko": "낫싱은 이를 디자인 언어의 가장 진화한 형태라고 하지만, 정작 상징이던 투명함은 대부분 덜어 냈다. 제품군이 바뀌면 시그니처가 창 두 개 정도의 암시로 줄어들 수 있고, LED 같은 사생활 신호도 디자인의 일부가 된다는 점을 보여 준다."
+      },
+      "images": [
+        "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_hero-1536x864.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_col_2-300x169.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_col_9-300x169.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_col_1-300x169.jpg"
+      ]
+    },
+    {
+      "id": "muds-regional-heritage-collection",
+      "category": "korea",
+      "lens": [
+        "Branding",
+        "Trend",
+        "Craft",
+        "Context"
+      ],
+      "region": "kr",
+      "kind": "product",
+      "date": "2026-12-11",
+      "headline": "유물의 두 번째 생, 지역 국립박물관 뮷즈프로젝트",
+      "headlineLang": "ko",
+      "why": "뮷즈 다음 단계, 지역 유물을 공예 브랜드로 키우기",
+      "title": {
+        "en": "MU:DS turns regional museum relics into 100 products",
+        "ko": "뮷즈, 지역 국립박물관 유물로 문화상품 100종"
+      },
+      "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/10174309/20261210084308-20261210_084308.jpg",
       "sources": [
         {
           "outlet": "Design+",
-          "date": "2026-12-07",
-          "url": "https://design.co.kr/article/184315/",
+          "date": "2026-12-11",
+          "url": "https://design.co.kr/article/184735/",
           "lang": "ko",
           "embed": true
         }
       ],
-      "outletSummary": {
-        "outlet": "Design+",
-        "text": "오롤리데이, 완두, 밑미가 서울숲에 모인 이유"
-      },
+      "outletSummary": null,
       "happened": {
-        "en": "Three brands share a three-storey building in a Seoul Forest alley, open since 13 September: lifestyle brand Oh, Lolly Day!, dessert brand Wandooo and self-growth platform meet me. Oh, Lolly Day! CEO Park Shinhoo explains the thinking in an interview.",
-        "ko": "서울숲 골목의 3층 건물에 라이프스타일 브랜드 오롤리데이, 디저트 브랜드 완두, 마음성장 플랫폼 밑미가 모여 지난 9월 13일 문을 열었다. 오롤리데이 박신후 대표가 인터뷰에서 배경을 설명했다."
+        "en": "In September the National Museum Foundation launched a Regional Heritage Collection: 100 products based on signature objects from 13 regional national museums. Design+ notes that MU:DS sales passed 40 billion won last year, but the hype has centred on the National Museum of Korea in Seoul.",
+        "ko": "국립박물관문화재단이 9월, 13개 지역 국립박물관의 대표 소장품으로 만든 문화상품 100종 ‘지역유산 컬렉션’을 내놨다. 디자인플러스는 뮷즈 매출이 지난해 400억 원을 넘었지만 관심이 서울 국립중앙박물관에 쏠려 있었다고 짚는다."
       },
       "changed": [
         {
-          "en": "After three years on Seongsu's Yeonmujang-gil, where crowds looked at price more than brand, Oh, Lolly Day! moved to a quieter street where fans can stay.",
-          "ko": "오롤리데이는 성수 연무장길에서 3년을 보냈지만 손님들은 브랜드보다 가격에 관심을 두는 경우가 많았다. 그래서 팬이 편히 머물 한적한 골목으로 옮겼다."
+          "en": "Each museum nominated objects; teams set direction from each object's history and form.",
+          "ko": "박물관마다 유물을 추천하고, 유물의 역사적 맥락과 형태를 바탕으로 개발 방향을 정했다."
         },
         {
-          "en": "Ground floor: mostly wood; where steel is needed, fabric or colour softens it.",
-          "ko": "1층은 목재 중심이다. 철제를 쓸 때는 패브릭이나 색을 더해 차가움을 줄였다."
+          "en": "CabaLife, led by Choi Ji-yeon, worked with 25 craftspeople on 69 craft products, aiming for reinterpretation rather than replicas and checking use and production feasibility.",
+          "ko": "최지연 대표의 카바라이프가 공예가 25명과 공예품 69종을 만들었다. 복제보다 재해석을 택하고 쓰임과 생산 가능성을 따졌다."
         },
         {
-          "en": "Second floor: Wandooo's timber booth holds an open kitchen and is meant to travel to department-store pop-ups and festivals.",
-          "ko": "2층 완두의 목조 부스는 오픈 키친을 품었고, 백화점 팝업이나 축제에서도 쓸 수 있게 했다."
+          "en": "Examples: a mirror from Gongju's tomb-guardian beast, a soap set from Daegu's tiger belt ornament (Word by Word), a ring from a Chuncheon Buddha.",
+          "ko": "공주의 진묘수를 딴 거울, 대구의 호랑이 모양 띠고리에서 나온 비누 세트(워드바이워드), 춘천 한송사지 불상을 딴 반지 등이 있다."
         },
         {
-          "en": "Third floor: meet me kept the existing interior, with a 90-minute ritual session at individual desks facing the trees.",
-          "ko": "3층 밑미는 기존 인테리어를 살렸고, 숲이 보이는 개인 책상에서 약 90분간 리추얼을 체험한다."
-        },
-        {
-          "en": "The building's name came from needing a title for the invitation.",
-          "ko": "건물 이름은 초대장에 쓸 상징적인 이름이 필요해 붙였다."
+          "en": "Also a hanji fan with cursive calligraphy (Jeonju), a wine chiller from Gaya armour and a vase from a Mireuksa roof ornament.",
+          "ko": "초서를 담은 한지 부채(전주), 가야 갑옷에서 온 와인 칠러, 익산 미륵사 지붕 장식을 딴 화병도 나왔다."
         }
       ],
       "notice": {
-        "en": "The choice of neighbourhood is a brand decision: less traffic, better-matched visitors. Worth raising with clients who assume Seongsu by default.",
-        "ko": "동네 선택도 브랜드 결정이다. 유동 인구는 줄어도 더 맞는 손님을 얻는다. 무조건 성수부터 떠올리는 클라이언트에게 꺼내 볼 사례다."
+        "en": "The brand is proven; this round spreads it to less-known stories and to working craftspeople. For heritage or city clients, it is a model: name the source object, let a designer reinterpret it, and make it usable every day.",
+        "ko": "이미 검증된 브랜드를 덜 알려진 이야기와 현역 공예가에게로 넓혔다. 유산·지역 클라이언트에게 좋은 모델이다. 원본 유물을 밝히고, 디자이너가 재해석하고, 매일 쓸 수 있게 만든다."
       },
       "images": [
-        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/07113640/20261207023635-m-832x555.jpg"
+        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/10174309/20261210084308-20261210_084308.jpg"
       ]
     },
     {
-      "id": "big-materialism-seoul",
+      "id": "lemaire-roland-topor-hannam",
       "category": "korea",
       "lens": [
+        "Branding",
         "Craft",
         "Context"
       ],
       "region": "kr",
       "kind": "exhibition",
-      "date": "2026-12-07",
-      "headline": "재료를 탐구하는 건축, 덴마크 건축사무소 BIG 국내 첫 전시 〈MATERIALISM〉",
+      "date": "2026-12-09",
+      "headline": "르메르와 함께 서울에 상륙한 롤랑 토포르의 꿈",
       "headlineLang": "ko",
-      "why": "재료 10가지로 정리한 BIG, 2월까지 서울",
+      "why": "패션 매장이 전시장이 될 때, 캡슐과 공간의 연결",
       "title": {
-        "en": "BIG's first exhibition in Korea, Materialism",
-        "ko": "BIG의 국내 첫 기획전 〈머티리얼리즘〉"
+        "en": "Lemaire brings Roland Topor's dreams to Hannam",
+        "ko": "르메르 한남, 롤랑 토포르 특별전 〈Je Dors Beaucoup〉"
       },
-      "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/02115149/20261202025147-03.jpg",
+      "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/09105906/20261209015856-20261209_015856-832x1248.jpg",
       "sources": [
         {
           "outlet": "Design+",
-          "date": "2026-12-07",
-          "url": "https://design.co.kr/article/183958/",
+          "date": "2026-12-09",
+          "url": "https://design.co.kr/article/184527/",
           "lang": "ko",
           "embed": true
         }
       ],
       "outletSummary": {
         "outlet": "Design+",
-        "text": "재료를 통해 탐구하는 건축의 미래"
+        "text": "르메르 한남 스토어에서 만나는 특별전 〈Je Dors Beaucoup(나는 많이 잔다)〉"
       },
       "happened": {
-        "en": "BIG's first exhibition in Korea runs at the Seoul Hall of Urbanism & Architecture until 28 February 2027. It grew out of Bjarke Ingels's time as guest editor of Domus, when each issue took one material.",
-        "ko": "BIG의 첫 국내 기획전이 서울도시건축전시관에서 2027년 2월 28일까지 열린다. 비야케 잉겔스가 〈도무스〉 객원 편집장으로 호마다 한 가지 소재를 다룬 경험에서 출발했다."
+        "en": "Lemaire moved its dream-themed show 'Je Dors Beaucoup', which opened at its Paris Elzévir boutique on 23 October, to its Hannam flagship in Seoul. Co-creative directors Sarah-Linh Tran and Jos Auzende curated work by French artist Roland Topor (1938–1997).",
+        "ko": "르메르가 10월 23일 파리 엘제비르 부티크에서 연 꿈 주제의 특별전 〈Je Dors Beaucoup〉을 서울 한남 플래그십으로 옮겨 왔다. 공동 크리에이티브 디렉터 사라린 트란과 조스 오젠드가 프랑스 작가 롤랑 토포르(1938~1997)의 작업을 직접 골랐다."
       },
       "changed": [
         {
-          "en": "'Ten thoughts on ten materials' covers stone, earth, wood, glass, metal, fabric, plants, recycled matter, concrete and plastic through BIG projects.",
-          "ko": "‘10가지 재료에 대한 10가지 생각’은 돌·흙·목재·유리·금속·직물·식물·재활용 재료·콘크리트·플라스틱을 BIG 프로젝트로 소개한다."
+          "en": "Topor's drawings, illustrations and objects are shown with a capsule collection (blouses, skirts, boots, scarves) that reworks his imagery.",
+          "ko": "토포르의 드로잉·일러스트·오브제와 함께 그의 이미지를 재해석한 캡슐 컬렉션(블라우스·스커트·부츠·스카프)을 선보인다."
         },
         {
-          "en": "Material stools: cubes of each material that visitors can touch and sit on.",
-          "ko": "머티리얼 스툴은 재료를 정육면체로 만들어 만지고 앉아 볼 수 있다."
+          "en": "One quilt works as a skirt or a blanket; drawn figures become 3D through patchwork.",
+          "ko": "퀼트 하나는 스커트로도 담요로도 쓸 수 있고, 그림 속 인물은 패치워크로 입체가 됐다."
         },
         {
-          "en": "Drawings and models include BIG HQ, the NASA lunar habitat, The Twist and Google Bay View.",
-          "ko": "BIG 본사, NASA 달 거주지, 더 트위스트, 구글 베이 뷰 등의 도면과 모형을 볼 수 있다."
+          "en": "French artist Karine Marques Ferreira designed the space and sculpture, including a big sofa shaped like the capsule's boots.",
+          "ko": "프랑스 작가 카린 마르케스 페헤이라가 공간과 조형을 맡아, 캡슐 부츠 모양의 큰 소파까지 만들었다."
+        },
+        {
+          "en": "'Post Your Dream': visitors write a dream and address on a postcard, and Lemaire posts it.",
+          "ko": "‘Post Your Dream’ 프로그램에서 관람객이 꿈과 주소를 엽서에 적으면 르메르가 부쳐 준다."
         }
       ],
       "notice": {
-        "en": "A strong model for a portfolio show: sorting by material rather than by client or year gives a huge body of work one clear spine. Good for a team visit.",
-        "ko": "포트폴리오 전시의 좋은 모델이다. 클라이언트나 연도 대신 재료로 나누니 방대한 작업에 뚜렷한 뼈대가 생긴다. 팀이 함께 가 볼 만하다."
+        "en": "The store, the collection and the show tell one story, and the postcard turns a visit into something that arrives at home later. A small, slow touchpoint like this outlasts most launch events.",
+        "ko": "매장, 컬렉션, 전시가 하나의 이야기를 하고, 엽서는 방문을 나중에 집으로 도착하는 경험으로 바꾼다. 이렇게 작고 느린 접점이 대부분의 런칭 이벤트보다 오래 남는다."
       },
       "images": [
-        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/02115149/20261202025147-03.jpg"
+        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/09105906/20261209015856-20261209_015856-832x1248.jpg"
       ]
     }
   ],
   "previous": {
-    "issue": "2026-12-07",
-    "checked": "2026-12-07",
+    "issue": "2026-12-10",
+    "checked": "2026-12-10",
     "brief": {
-      "date": "2026-12-07",
+      "date": "2026-12-10",
       "picks": [
-        "olive-tree-people-venice-store",
-        "iris-van-herpen-perrier-jouet-inscendence",
-        "kda-2026-brand-finalists"
+        "ny-philharmonic-jkr",
+        "dior-trinity-long-room",
+        "yuri-suzuki-onomatopia"
       ]
     },
     "items": [
       {
-        "id": "masani-pizza-saint-urbain",
+        "id": "ny-philharmonic-jkr",
         "category": "branding",
         "lens": [
           "Branding",
@@ -803,576 +831,681 @@
         ],
         "region": "global",
         "kind": "identity",
-        "date": "2026-12-03",
-        "headline": "Saint Urbain's identity for Masani Pizza is unashamedly retro and unapologetically pilfered and is all the more brilliant because of it",
+        "date": "2026-12-09",
+        "headline": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
         "headlineLang": "en",
-        "why": "옛 간판 레터링을 되살려 동네 역사를 잇는 법",
+        "why": "긴 이름을 약점이 아닌 무대로 바꾼 워드마크",
         "title": {
-          "en": "Saint Urbain redraws a 1972 pizzeria sign into Masani Pizza's retro identity",
-          "ko": "1972년 피자집 간판을 다시 그린 마사니 피자의 레트로 아이덴티티"
+          "en": "JKR rebrands the New York Philharmonic as part of its city",
+          "ko": "JKR, 뉴욕 필하모닉을 ‘거리의 브랜드’로 다시 그리다"
         },
-        "thumb": "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-wordmark.jpeg",
+        "thumb": "https://media.creativeboom.com/df0ef554-c1e1-425f-a2cb-2fedc48df073/conversions/aa083e3ebacaa2b5b24e156dc97c9a245ea78e78-medium.webp",
         "sources": [
           {
-            "outlet": "BP&O",
-            "date": "2026-12-03",
-            "url": "https://bpando.org/2026/12/03/masani-pizza-new-york-saint-urbain-retro-design/",
+            "outlet": "Creative Boom",
+            "date": "2026-12-09",
+            "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
             "lang": "en",
             "embed": true
           }
         ],
         "outletSummary": null,
         "happened": {
-          "en": "New York studio Saint Urbain branded Masani Pizza, a family-run pizzeria that opened in 2026 in Forest Hills, Queens, on the site of the 1972 Lillian Pizzeria. Rather than erase the old shop, the studio redrew the lettering of the original Lillian sign to spell the new name. BP&O's piece is a critic's review by Emily Gosling — one positive reading; the studio itself is not quoted.",
-          "ko": "뉴욕 스튜디오 생튀르뱅(Saint Urbain)이 2026년 퀸스 포레스트힐스에 문을 연 가족 피자집 마사니 피자를 브랜딩했다. 1972년부터 있던 릴리안 피제리아 자리다. 옛 가게를 지우는 대신 릴리안 간판의 레터링을 다시 그려 새 이름을 썼다. BP&O 글은 에밀리 고슬링의 비평으로 한쪽의 호평이며, 스튜디오의 직접 발언은 없다."
+          "en": "JKR rebranded the New York Philharmonic as Gustavo Dudamel began his first season as music and artistic director. It replaces the rotated, mirrored 'NY PHIL' monogram Ogilvy made in 2022. The aim is to show the orchestra as part of the city and drop the stuffy image of classical institutions.",
+          "ko": "JKR이 구스타보 두다멜의 음악·예술감독 첫 시즌에 맞춰 뉴욕 필하모닉을 리브랜딩했다. 2022년 오길비가 만든, 돌려 세우고 반전시킨 ‘NY PHIL’ 모노그램을 대체한다. 오케스트라를 도시의 일부로 보여 주고 클래식 기관의 딱딱한 인상을 벗는 것이 목표다."
         },
         "changed": [
           {
-            "en": "Wordmark: a flared, organic serif built on Firelli Bold (Typejockeys), redrawn from the 1972 sign; an 'MP' monogram with a joined flourish for windows.",
-            "ko": "워드마크: 1972년 간판을 바탕으로 Firelli Bold(Typejockeys)를 다듬은 퍼지는 유기적 세리프. 창문용으로는 획이 이어진 ‘MP’ 모노그램."
+            "en": "The full name runs over two lines of heavy condensed capitals. 'New' and 'York' slide apart to let in a coffee cup, a crossing signal or a harp-playing pigeon; on a billboard Dudamel fills the gap.",
+            "ko": "전체 이름을 굵고 좁은 대문자 두 줄로 썼다. ‘New’와 ‘York’ 사이가 벌어지며 커피컵, 보행 신호, 하프 켜는 비둘기가 들어오고, 빌보드에서는 두다멜이 그 틈을 채운다."
           },
           {
-            "en": "Supporting type: PP Neue York (Pangram Pangram) and Animo (Heavyweight).",
-            "ko": "보조 서체: PP Neue York(Pangram Pangram), Animo(Heavyweight)."
+            "en": "NYP Display, a custom face made with Commercial Type, comes from the lettering on a 1960s Columbia Records box set of Sibelius under Bernstein, and was cleaned up for screens.",
+            "ko": "커머셜 타입과 만든 전용 서체 NYP Display는 번스타인이 지휘한 시벨리우스 교향곡의 1960년대 컬럼비아 레코드 박스 세트 레터링에서 나왔고, 화면에 맞게 정돈했다."
           },
           {
-            "en": "Palette held to two colours: burgundy #96181C and cream #FCF0B5.",
-            "ko": "색은 버건디 #96181C와 크림 #FCF0B5 두 가지로 제한했다."
+            "en": "JKR ties the tall, tight letters to skyscrapers: the specimen lists Manhattan landmarks by height. A refined serif, Items, grounds the system.",
+            "ko": "높고 촘촘한 글자를 마천루와 연결해, 견본에는 맨해튼 명소를 높이순으로 나열했다. 세리프 서체 Items가 전체를 받쳐 준다."
           },
           {
-            "en": "Hand-drawn portraits of the owners' three children (whose names form 'Masani') run across the identity, including the building exterior.",
-            "ko": "가게 이름의 유래인 세 자녀의 손그림 초상을 외관까지 아이덴티티 전반에 썼다."
+            "en": "Black and white base, with hot pink, yellow, electric blue and teal that nod to Dudamel's Venezuelan roots.",
+            "ko": "흑백을 바탕으로 핫핑크·노랑·일렉트릭 블루·틸을 더해 두다멜의 베네수엘라 뿌리를 담았다."
           },
           {
-            "en": "Applications borrow 1970s American fast-food codes: circular lockups on pizza boxes, McDonald's-style pie boxes, matchbooks, cups, uniforms and merch.",
-            "ko": "적용물은 1970년대 미국 패스트푸드 코드를 빌렸다. 원형 로크업 피자 상자, 맥도날드식 파이 상자, 성냥갑, 컵, 유니폼, 굿즈."
+            "en": "Illustrations mix music and city: a Greek diner cup reading 'New York Plays Here', a trumpet that is also a subway map.",
+            "ko": "일러스트는 음악과 도시를 겹친다. ‘New York Plays Here’라고 적힌 그리스식 다이너 컵, 지하철 노선도가 된 트럼펫이 있다."
           }
         ],
         "notice": {
-          "en": "When a brand moves into a site with memory, inheriting the old lettering can buy instant local trust. The discipline is in the limits — two colours, one redrawn wordmark — so the nostalgia reads as intentional rather than pastiche.",
-          "ko": "기억이 남은 자리에 들어가는 브랜드라면 옛 레터링을 물려받는 것만으로 동네의 신뢰를 얻을 수 있다. 핵심은 절제다. 두 가지 색, 다시 그린 워드마크 하나로 묶어야 향수가 모방이 아닌 의도로 읽힌다."
+          "en": "Instead of abbreviating a long name, JKR turned its length into the brand's most active device. Before reaching for a monogram, test whether the awkward part of the name can be the stage.",
+          "ko": "긴 이름을 줄이는 대신 그 길이를 가장 활발한 장치로 만들었다. 모노그램부터 찾기 전에, 이름의 불편한 부분이 무대가 될 수 있는지 시험해 보자."
         },
         "images": [
-          "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-wordmark.jpeg",
-          "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-exterior.jpeg",
-          "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-boxes2.jpeg",
-          "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-uniforms.jpeg",
-          "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-illustration.jpeg"
+          "https://media.creativeboom.com/df0ef554-c1e1-425f-a2cb-2fedc48df073/conversions/aa083e3ebacaa2b5b24e156dc97c9a245ea78e78-medium.webp",
+          "https://media.creativeboom.com/dc195c9f-d2da-4b74-92e8-f05e02014dfd/conversions/349479705c9557965310ae73c24d52eb0f900a84-medium.webp",
+          "https://media.creativeboom.com/5ecf3ab1-90f0-4a69-a368-0cd748ed0e32/conversions/1f5dfcf745100a816a8ff8efd34d90995b20b770-medium.webp",
+          "https://media.creativeboom.com/f82c7591-6681-4cb7-aa7f-66e5b737bdf9/conversions/edafb07dc8be05a2493f64d7502d83823846c3f6-medium.webp"
         ]
       },
       {
-        "id": "central-avenue-next-weekend-type",
+        "id": "spotify-wrapped-2026-identity",
+        "category": "branding",
+        "lens": [
+          "Branding",
+          "Craft"
+        ],
+        "region": "global",
+        "kind": "identity",
+        "date": "2026-12-08",
+        "headline": "Why Spotify looked to topographic maps for the Wrapped 2026 identity",
+        "headlineLang": "en",
+        "why": "개인과 전체를 한 언어로 묶은 등고선 시스템",
+        "title": {
+          "en": "Spotify's Wrapped 2026 identity starts from topographic maps",
+          "ko": "등고선에서 출발한 스포티파이 랩드 2026 아이덴티티"
+        },
+        "thumb": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15595866.jpg",
+        "sources": [
+          {
+            "outlet": "The Brand Identity",
+            "date": "2026-12-08",
+            "url": "https://the-brandidentity.com/project/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity",
+            "lang": "en",
+            "embed": false
+          }
+        ],
+        "outletSummary": null,
+        "happened": {
+          "en": "Spotify's Brand Design team made the Wrapped 2026 identity, motion studio Vucko animated the campaign, and Spotify's Product Design team built the in-app motion. They wanted one language for how individuals listen and how the world listens together.",
+          "ko": "스포티파이 브랜드 디자인팀이 랩드 2026 아이덴티티를 만들고, 모션 스튜디오 부코(Vucko)가 캠페인 모션을, 프로덕트 디자인팀이 앱 안의 모션을 맡았다. 개인의 청취와 전 세계의 청취를 하나의 언어로 묶는 것이 과제였다."
+        },
+        "changed": [
+          {
+            "en": "Topographic maps became the model: separate flowing shapes that add up to a larger whole.",
+            "ko": "흐르는 형태가 모여 더 큰 전체를 이루는 지형도를 모델로 삼았다."
+          },
+          {
+            "en": "Forms look caught mid-transformation, an ambiguity that suits sound.",
+            "ko": "형태는 변하는 도중에 멈춘 듯하다. 이 모호함이 소리라는 주제와 맞는다."
+          },
+          {
+            "en": "Grainy, iridescent greens, blues, pinks and lilac sit on black.",
+            "ko": "검정 위에 입자감 있는 무지갯빛 초록·파랑·분홍·라일락을 얹었다."
+          },
+          {
+            "en": "Motion began by asking what you would see with eyes closed while listening, including how reverb might look and whether forms should linger.",
+            "ko": "모션은 ‘눈을 감고 들으면 무엇이 보일까’에서 시작해, 리버브는 어떻게 보일지, 형태가 남아 있어야 할지를 탐구했다."
+          },
+          {
+            "en": "In the app, motion responds differently to each listener's audio.",
+            "ko": "앱에서는 듣는 사람의 오디오에 따라 모션이 다르게 반응한다."
+          }
+        ],
+        "notice": {
+          "en": "The useful part is the process: design and motion teams shared unresolved work, so a find in one could change the other. If motion is central to the identity, brief it on day one rather than after the key visual.",
+          "ko": "배울 점은 과정이다. 디자인팀과 모션팀이 미완성 상태로 작업을 공유해 한쪽의 발견이 다른 쪽을 바꿨다. 모션이 핵심인 아이덴티티라면 키 비주얼 다음이 아니라 첫날부터 함께 시작하자."
+        },
+        "images": [
+          "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15595866.jpg"
+        ]
+      },
+      {
+        "id": "casa-macha-saint-urbain",
+        "category": "branding",
+        "lens": [
+          "Branding",
+          "Craft"
+        ],
+        "region": "global",
+        "kind": "packaging",
+        "date": "2026-12-07",
+        "headline": "How Saint-Urbain made a logo for a food brand by pouring chilli oil onto a desk",
+        "headlineLang": "en",
+        "why": "제품 자체로 그린 로고, 수정 없이 통과",
+        "title": {
+          "en": "Saint-Urbain draws Casa Macha's wordmark with chilli oil",
+          "ko": "고추기름을 부어 만든 카사 마차 로고"
+        },
+        "thumb": "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp",
+        "sources": [
+          {
+            "outlet": "Creative Boom",
+            "date": "2026-12-07",
+            "url": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/",
+            "lang": "en",
+            "embed": true
+          }
+        ],
+        "outletSummary": null,
+        "happened": {
+          "en": "Saint-Urbain made the identity and packaging for Casa Macha, a salsa macha brand from chef Alejandro Silva and Melissa Cohn that began at his Los Angeles pop-up. The client wanted something bold and fun that could stand up to bigger condiment brands, and that would not limit the sauce to Mexican food.",
+          "ko": "세인트 어베인이 셰프 알레한드로 실바와 멀리사 콘의 살사 마차 브랜드 ‘카사 마차’의 아이덴티티와 패키지를 만들었다. LA 팝업에서 시작한 소스로, 큰 소스 브랜드와 겨룰 만큼 대담하고 재미있으면서 멕시코 음식에만 갇히지 않는 브랜드를 원했다."
+        },
+        "changed": [
+          {
+            "en": "The team poured chilli oil on a desk and built the letters from the shapes it made, keeping the imperfections.",
+            "ko": "책상에 고추기름을 붓고 그 모양으로 글자를 만들었다. 불완전함은 일부러 남겼다."
+          },
+          {
+            "en": "Legibility is handled elsewhere: Displaay's Perfektta for product details, Dinamo's ABC Stefan on the neck seal.",
+            "ko": "가독성은 다른 서체가 맡는다. 제품 정보는 Displaay의 Perfektta, 병목 봉인은 Dinamo의 ABC Stefan이다."
+          },
+          {
+            "en": "Intense yellow with dark lettering; the sauce's reds and browns show through the glass.",
+            "ko": "강한 노랑에 어두운 글자를 얹고, 소스의 붉은색과 갈색은 유리 너머로 드러낸다."
+          },
+          {
+            "en": "The mascot is a spoon-wielding chupacabra, a folklore creature the studio saw no brand using.",
+            "ko": "마스코트는 숟가락을 든 추파카브라다. 어떤 브랜드도 쓰지 않은 민담 속 괴물을 골랐다."
+          },
+          {
+            "en": "Each flavour gets a colour, and the main label leaves room for a collaborator's name.",
+            "ko": "맛마다 색을 정하고, 메인 라벨에는 협업자 이름을 넣을 자리를 비워 뒀다."
+          }
+        ],
+        "notice": {
+          "en": "One wild element, everything else disciplined: that is why an oily logo still reads on a small jar. The studio says it was approved in round one, a good case for showing the strange idea early.",
+          "ko": "요소 하나만 거칠게 두고 나머지는 절제했기에 기름진 로고도 작은 병에서 읽힌다. 첫 제안에서 수정 없이 통과됐다니, 낯선 아이디어를 일찍 보여 줄 근거가 된다."
+        },
+        "images": [
+          "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp",
+          "https://media.creativeboom.com/f0e1bd40-1868-4e6d-bf5f-1e17c11e0922/conversions/c8abc36e241795f4a97e70cfddfaffd9de3f3d04-medium.webp",
+          "https://media.creativeboom.com/e81995d3-def2-40f1-b78f-788d9976afa2/conversions/819afdd1a525729c388dc2c87cd49cbebb5923a5-medium.webp",
+          "https://media.creativeboom.com/f42fe16c-7266-4b55-a8eb-8c0f8a807237/conversions/dc191f3254bfae2a773a77f540de0712a337fbee-medium.webp"
+        ]
+      },
+      {
+        "id": "heinz-trim-africa-creative",
+        "category": "branding",
+        "lens": [
+          "Branding"
+        ],
+        "region": "global",
+        "kind": "campaign",
+        "date": "2026-12-09",
+        "headline": "Why are people shaping their beards like the Heinz logo?",
+        "headlineLang": "en",
+        "why": "로고 윤곽만으로 놀게 만든 하인즈의 자신감",
+        "title": {
+          "en": "Heinz Trim: a beard cut in the shape of the Heinz keystone",
+          "ko": "하인즈 로고 모양으로 깎는 수염, ‘하인즈 트림’"
+        },
+        "thumb": "https://media.creativeboom.com/aae25a0b-ce26-4a87-a002-69c89606eee6/conversions/eac84ce1288673c8a8684fd9f23cf8b4bdadafba-medium.webp",
+        "sources": [
+          {
+            "outlet": "Creative Boom",
+            "date": "2026-12-09",
+            "url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
+            "lang": "en",
+            "embed": true
+          }
+        ],
+        "outletSummary": null,
+        "happened": {
+          "en": "São Paulo agency Africa Creative launched the Heinz Trim for Kraft Heinz Brazil: a beard style that keeps ketchup off your whiskers. It answers a video by influencer Lucas Guedez about keeping his beard clean while eating a burger.",
+          "ko": "상파울루의 아프리카 크리에이티브가 크래프트 하인즈 브라질을 위해 케첩이 묻지 않는 수염 스타일 ‘하인즈 트림’을 내놨다. 햄버거를 먹을 때 수염을 깨끗이 지키는 법을 다룬 인플루언서 루카스 게데스의 영상에 브랜드가 답한 것이다."
+        },
+        "changed": [
+          {
+            "en": "The mouth and chin are shaved bare; moustache and sideburns join into the keystone outline of the Heinz logo.",
+            "ko": "입 주변과 턱은 밀고, 콧수염과 구레나룻을 이어 하인즈 로고의 키스톤 윤곽을 만든다."
+          },
+          {
+            "en": "The key image is a wall of framed portraits in different eras' styles around a small Heinz plaque.",
+            "ko": "대표 이미지는 여러 시대 스타일의 초상 액자가 작은 하인즈 명판을 둘러싼 벽이다."
+          },
+          {
+            "en": "Barber Ariel, 'Rei do Blindado', filmed a tutorial and gave free cuts at a São Paulo barbershop event.",
+            "ko": "바버 아리엘(‘Rei do Blindado’)이 튜토리얼을 찍고, 상파울루 바버숍 행사에서 무료로 깎아 줬다."
+          },
+          {
+            "en": "People who take the look can claim discounts on Heinz Zero Ketchup.",
+            "ko": "스타일을 따라 하면 하인즈 제로 케첩 할인 쿠폰을 받는다."
+          }
+        ],
+        "notice": {
+          "en": "A distinctive outline is an asset that works with no logo, colour or name. Ask which of our client's shapes people could redraw from memory, and where else it could show up.",
+          "ko": "뚜렷한 윤곽은 로고·색·이름 없이도 일하는 자산이다. 우리 클라이언트의 형태 중 사람들이 기억만으로 그릴 수 있는 것은 무엇인지, 그것이 어디에 나타날 수 있는지 물어보자."
+        },
+        "images": [
+          "https://media.creativeboom.com/aae25a0b-ce26-4a87-a002-69c89606eee6/conversions/eac84ce1288673c8a8684fd9f23cf8b4bdadafba-medium.webp",
+          "https://media.creativeboom.com/49f0020f-d9e8-4db5-9205-04f64c690ab1/conversions/348e4f816962f32c8fa9bc052737234ef58a914e-medium.webp",
+          "https://media.creativeboom.com/6ca7058f-bdf2-48bd-b796-5bbefaf2cf17/conversions/d3f0d3ce9c3ddb79707b06a500607d44c60afc35-medium.webp"
+        ]
+      },
+      {
+        "id": "daniel-reeve-lord-of-the-rings-lettering",
         "category": "graphic",
         "lens": [
           "Branding",
           "Craft"
         ],
         "region": "global",
-        "kind": "typeface",
-        "date": "2026-12-03",
-        "headline": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
+        "kind": "lettering",
+        "date": "2026-12-07",
+        "headline": "One pen to rule them all: meet the calligrapher and map-maker behind The Lord of the Rings’ typographic worldbuilding",
         "headlineLang": "en",
-        "why": "17년 된 전시 서체를 3종 패밀리로 되살린 리마스터",
+        "why": "종족마다 글씨를 설계한 세계관 타이포그래피",
         "title": {
-          "en": "Weekend Type remasters a 2009 exhibition typeface into a three-style family",
-          "ko": "2009년 전시 서체를 3종 패밀리로 다시 그린 위켄드 타입"
+          "en": "Daniel Reeve, the hand behind the lettering and maps of The Lord of the Rings",
+          "ko": "〈반지의 제왕〉의 글씨와 지도를 그린 대니얼 리브"
         },
-        "thumb": "https://m.itsnicethat.com/original_images/26_0027_WKTY_CentralAvenue_Static-15_muNABET.jpg?class=w1440",
+        "thumb": "https://m.itsnicethat.com/original_images/QuillWritingBilboStyle.jpg?class=w1080",
         "sources": [
           {
             "outlet": "It's Nice That",
-            "date": "2026-12-03",
-            "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+            "date": "2026-12-07",
+            "url": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
             "lang": "en",
             "embed": true
           }
         ],
         "outletSummary": null,
         "happened": {
-          "en": "Rather than drawing another new typeface, Hamish Makgill of Weekend Type redrew Central Avenue from scratch. The face was first made by Colophon for the 2009 Made In Birmingham exhibition, based on a dozen or so letters taken from photos of an 1886 Birmingham manufacturing show. The reissue, Central Avenue Next, is a three-style family.",
-          "ko": "위켄드 타입의 해미시 마크길이 새 서체를 만드는 대신 센트럴 애비뉴를 처음부터 다시 그렸다. 이 서체는 2009년 ‘메이드 인 버밍엄’ 전시를 위해 콜로폰이 만든 것으로, 1886년 버밍엄 제조업 박람회 사진에서 모은 12~14자를 바탕으로 했다. 새 버전 ‘센트럴 애비뉴 넥스트’는 3종 패밀리로 나왔다."
+          "en": "For the 25th anniversary of The Fellowship of the Ring, It's Nice That profiles Daniel Reeve, who made the films' lettering, handwriting and maps. He was a bank programmer near Wellington in 1999 when he sent Peter Jackson a sample of his Elvish script.",
+          "ko": "〈반지 원정대〉 25주년을 맞아 잇츠 나이스 댓이 영화의 레터링·손글씨·지도를 그린 대니얼 리브를 만났다. 1999년 웰링턴 근처에서 은행 프로그래머로 일하던 그는 피터 잭슨에게 엘프 문자 견본을 보내며 합류했다."
         },
         "changed": [
           {
-            "en": "Adds a lowercase for the first time; the original was a capitals-only 'workhorse grotesque' modelled on hand-painted signwriting, known for underlined superiors.",
-            "ko": "처음으로 소문자를 더했다. 원본은 손글씨 간판에서 온 대문자 전용 ‘일꾼형 그로테스크’로, 밑줄 친 위첨자로 유명했다."
+            "en": "Each people writes differently: angular dwarf runes as if cut in stone, stone-inscription capitals for Gondor, graceful Elvish, and Orc writing done 'as badly as possible'.",
+            "ko": "종족마다 글씨가 다르다. 돌에 새긴 듯 각진 드워프 룬, 비문 같은 곤도르 글자, 우아한 엘프 문자, ‘최대한 못 쓴’ 오크 글씨다."
           },
           {
-            "en": "The very open apertures of C, S and G caused spacing problems next to the new lowercase, so they were tightened, which led to further changes across the set.",
-            "ko": "C·S·G의 지나치게 열린 획 사이 공간이 새 소문자 옆에서 자간 문제를 일으켜 좁혔고, 이 수정이 글자 전체로 이어졌다."
+            "en": "Handwriting is character: Bilbo's is thin and spidery, Frodo's neater and more slanted. A fountain pen looked too neat, so he learned to cut quills.",
+            "ko": "손글씨가 곧 인물이다. 빌보는 가늘고 구불거리며, 프로도는 더 단정하고 기울었다. 만년필은 너무 말끔해서 깃펜을 직접 깎았다."
           },
           {
-            "en": "Diacritics, symbols and punctuation were redrawn because they were weaker than the main Latin glyphs.",
-            "ko": "주요 라틴 글자보다 약했던 발음 구별 기호·기호·문장부호를 다시 그렸다."
+            "en": "Maps start from 'Why does this map exist?' and include places the plot never visits.",
+            "ko": "지도는 ‘이 지도는 왜 존재하는가’에서 시작하고, 줄거리에 나오지 않는 장소까지 담는다."
           },
           {
-            "en": "A stencil style, originally made so exhibition designers Standard 8 could water-cut words into the show's circular steel bench, plus a new shadow style.",
-            "ko": "전시 디자인사 스탠더드 8이 원형 철제 벤치에 글자를 워터컷으로 새기려고 만든 스텐실체, 그리고 새 섀도체를 더했다."
+            "en": "Ageing is built in layers: creasing, watercolour, then scratches, stains and splatters.",
+            "ko": "세월은 층층이 쌓는다. 구기고, 수채를 여러 번 입히고, 긁힘과 얼룩을 더한다."
           }
         ],
         "notice": {
-          "en": "A typeface built for one brand moment can become a lasting asset if someone finishes the job. Before commissioning something new, audit the display faces in your own archive: a lowercase, a stencil and fixed spacing can turn a one-off into a usable family.",
-          "ko": "한 번의 브랜드 이벤트를 위해 만든 서체도 끝까지 완성하면 오래 쓰는 자산이 된다. 새 서체를 의뢰하기 전에 아카이브 속 디스플레이 서체를 점검해 보자. 소문자·스텐실·자간 정리만으로 일회성 서체가 쓸 만한 패밀리가 된다."
+          "en": "This is a multi-voice type system: one world, several hands, each with a stated reason. When a brand needs sub-brands or characters, define who is writing and with what tool before choosing typefaces.",
+          "ko": "하나의 세계 안에 여러 목소리를 둔 서체 시스템이다. 서브 브랜드나 캐릭터가 필요하다면 서체를 고르기 전에 ‘누가, 무슨 도구로 쓰는가’부터 정해 보자."
         },
         "images": [
-          "https://m.itsnicethat.com/original_images/26_0027_WKTY_CentralAvenue_Static-15_muNABET.jpg?class=w1440",
-          "https://m.itsnicethat.com/original_images/Specimen_01_01_kxizgJS.png?class=w1080"
+          "https://m.itsnicethat.com/original_images/QuillWritingBilboStyle.jpg?class=w1080",
+          "https://m.itsnicethat.com/original_images/RedBook3.JPG?class=w1080",
+          "https://m.itsnicethat.com/original_images/LOTR_map_no_bg_0XjQh2W.png?class=w1080",
+          "https://m.itsnicethat.com/original_images/RingIncription1.jpg?class=w1080",
+          "https://m.itsnicethat.com/original_images/SetDressings_English.jpg?class=w1080"
         ]
       },
       {
-        "id": "olive-tree-people-venice-store",
-        "category": "space",
+        "id": "no-ideas-book-ideas-imprint",
+        "category": "graphic",
         "lens": [
-          "Branding",
-          "Trend",
           "Craft"
         ],
         "region": "global",
-        "kind": "interior",
-        "date": "2026-12-04",
-        "headline": "This new LA beauty store transports shoppers to a Spanish olive grove",
+        "kind": "book",
+        "date": "2026-12-07",
+        "headline": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
         "headlineLang": "en",
-        "why": "브랜드의 ‘테루아’를 흙과 나무로 옮긴 첫 매장",
+        "why": "클라이언트 수익을 자체 출판에 재투자한 스튜디오",
         "title": {
-          "en": "Tacklebox turns Olive Tree People's first store into an olive grove",
-          "ko": "올리브나무 숲이 된 올리브 트리 피플의 첫 매장"
+          "en": "No Ideas launches its own imprint, Book Ideas",
+          "ko": "브루클린 스튜디오 노 아이디어스의 출판 임프린트 ‘북 아이디어스’"
         },
-        "thumb": "https://cdn.mos.cms.futurecdn.net/9BJMZsVkeX8dTLC22QyF5U.jpg",
+        "thumb": "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-1.png?class=w1080",
         "sources": [
           {
-            "outlet": "Wallpaper*",
-            "date": "2026-12-04",
-            "url": "https://www.wallpaper.com/design-interiors/tacklebox-architecture-olive-tree-people-venice-los-angeles-store-design",
+            "outlet": "It's Nice That",
+            "date": "2026-12-07",
+            "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
             "lang": "en",
-            "embed": false
+            "embed": true
           }
         ],
         "outletSummary": null,
         "happened": {
-          "en": "New York firm Tacklebox Architecture (Jeremy Barbour) converted an industrial warehouse on Abbot Kinney Boulevard in Venice, LA, into the first physical store for holistic beauty brand Olive Tree People. The brief was to introduce the brand's 'terroir' thinking — products tied to the soil, climate and age of its Spanish olive trees — rather than to maximise sales.",
-          "ko": "뉴욕의 태클박스 아키텍처(제러미 바버)가 LA 베니스 애벗 키니 거리의 창고를 홀리스틱 뷰티 브랜드 올리브 트리 피플의 첫 오프라인 매장으로 바꿨다. 판매 극대화보다, 제품을 스페인 올리브나무의 흙·기후·수령과 잇는 브랜드의 ‘테루아’ 사고를 소개하는 것이 목표였다."
+          "en": "Devin Washburn and Phil DiBello of Brooklyn studio No Ideas, founded in 2018, started the imprint Book Ideas in 2025 to get the full creative control client work rarely gives. They paid for it with profits from larger projects.",
+          "ko": "2018년 문을 연 브루클린 스튜디오 노 아이디어스의 데빈 워시번과 필 디벨로는 2025년 출판 임프린트 ‘북 아이디어스’를 시작했다. 클라이언트 작업에서 얻기 힘든 온전한 창작 권한을 위해서다. 비용은 큰 프로젝트의 수익으로 충당했다."
         },
         "changed": [
           {
-            "en": "22 intersecting timber shelves rise overhead like branches, forming a canopy that also holds product.",
-            "ko": "교차하는 목재 선반 22개가 가지처럼 머리 위로 뻗어, 제품을 진열하는 캐노피가 된다."
+            "en": "The first title, Erik Carter's Design Harder, documents its own making in a pamphlet series by Ben Denzer.",
+            "ko": "첫 책인 에릭 카터의 『Design Harder』는 벤 덴저의 팸플릿 시리즈로 제작 과정을 기록했다."
           },
           {
-            "en": "About 20 tonnes of rammed earth line the perimeter walls with a subtle striated pattern; the same material clads plinths and counters.",
-            "ko": "약 20톤의 다짐흙이 은은한 줄무늬로 외벽을 두르고, 같은 재료로 진열대와 카운터도 마감했다."
+            "en": "The Figma Config 2026 zine, Who Gets To Be Creative, has a pink spiral binding and a 'round trip' structure, so any page can be the cover.",
+            "ko": "피그마 컨피그 2026 진 『Who Gets To Be Creative』는 분홍 스프링 제본과 ‘라운드 트립’ 구조로, 어느 페이지든 표지가 된다."
           },
           {
-            "en": "A cave-like, timber-clad 'frequency room' plays a sound piece based on the brand's olive trees, changing with visitors' presence.",
-            "ko": "동굴 같은 목재 ‘주파수 룸’에서는 브랜드 올리브나무의 주파수로 만든 사운드가 방문자에 반응해 바뀐다."
-          },
-          {
-            "en": "Skylights and lantern-like fixtures shift the light from daytime sun to a soft evening glow.",
-            "ko": "천창과 랜턴형 조명이 낮의 햇빛에서 저녁의 은은한 빛으로 분위기를 바꾼다."
-          },
-          {
-            "en": "Palette kept to wood and earth tones; the warehouse's Corten steel doors are retained.",
-            "ko": "색은 나무와 흙 톤으로만 제한하고, 창고의 코르텐강 문은 그대로 살렸다."
+            "en": "They describe their process as half systematic, half intuitive, and argue that designers should be publishers too.",
+            "ko": "작업 방식을 ‘절반은 체계, 절반은 직관’이라 설명하며, 디자이너도 출판인이 되어야 한다고 말한다."
           }
         ],
         "notice": {
-          "en": "The brand story is told through material, not graphics: earth, timber and sound do the job a wall of copy would. For a brand's first physical space, ask what its origin story is literally made of, and build with that.",
-          "ko": "브랜드 이야기를 그래픽이 아니라 재료로 전한다. 흙·나무·소리가 카피 한 벽면의 역할을 한다. 브랜드의 첫 공간이라면, 그 기원 이야기가 ‘물리적으로 무엇으로 이뤄졌는지’ 묻고 그 재료로 지어 보자."
+          "en": "A self-initiated imprint is a portfolio with no client filter. For our team, one small, well-made book a year could show our thinking better than another case-study page.",
+          "ko": "자체 임프린트는 클라이언트라는 필터가 없는 포트폴리오다. 우리 팀도 케이스 스터디 한 페이지보다 해마다 잘 만든 작은 책 한 권이 생각을 더 잘 보여 줄 수 있다."
         },
         "images": [
-          "https://cdn.mos.cms.futurecdn.net/9BJMZsVkeX8dTLC22QyF5U.jpg",
-          "https://cdn.mos.cms.futurecdn.net/pZg2bCHdaZG8KEG4GwFFLU.jpg",
-          "https://cdn.mos.cms.futurecdn.net/JnCEqVaPqcpfdg88xCtmKU.jpg",
-          "https://cdn.mos.cms.futurecdn.net/ttWfwGtiT5ca6ZguuGAmKU.jpg"
+          "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-1.png?class=w1080",
+          "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-0.png?class=w1080",
+          "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-3.png?class=w1080",
+          "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-0.png?class=w1080",
+          "https://m.itsnicethat.com/original_images/no_ideas-Figma_Config-2.png?class=w1080"
         ]
       },
       {
-        "id": "mixte-30-paf-atelier",
+        "id": "dior-trinity-long-room",
         "category": "space",
         "lens": [
           "Branding",
           "Craft"
         ],
         "region": "global",
-        "kind": "exhibition",
-        "date": "2026-12-03",
-        "headline": "paf atelier turns mixte's 30th anniversary into walk-through magazine",
+        "kind": "show set",
+        "date": "2026-12-09",
+        "headline": "How Dior transformed Trinity College’s library into a runway",
         "headlineLang": "en",
-        "why": "잡지의 ‘페이지’를 벽으로 세운 전시 디자인",
+        "why": "공간을 덜 건드려 브랜드 이야기를 키운 쇼",
         "title": {
-          "en": "Paf atelier builds MiXTE's 30th anniversary as a walk-through magazine",
-          "ko": "걸어 들어가는 잡지, 믹스트 30주년 전시"
+          "en": "Dior shows Pre-Fall 2027 in Trinity College Dublin's Long Room",
+          "ko": "더블린 트리니티 칼리지 롱 룸에 오른 디올 2027 프리폴"
         },
-        "thumb": "https://www.designboom.com/wp-content/uploads/2026/12/paf-atelier-mixte-magazine-30th-anniversary-exhibition-designboom1800-01.jpg",
-        "sources": [
-          {
-            "outlet": "designboom",
-            "date": "2026-12-03",
-            "url": "https://www.designboom.com/design/paf-atelier-mixte-magazine-30th-anniversary-exhibition/",
-            "lang": "en",
-            "embed": false
-          }
-        ],
-        "outletSummary": null,
-        "happened": {
-          "en": "French fashion magazine MiXTE marked its 30th anniversary with an exhibition at the Musée des Arts Décoratifs in Paris (6–8 November). Scenography studio Paf atelier translated the printed magazine into three dimensions, treating each display wall as a page.",
-          "ko": "프랑스 패션지 믹스트(MiXTE)가 파리 장식미술관에서 창간 30주년 전시(11월 6~8일)를 열었다. 공간 연출 스튜디오 파프 아틀리에가 인쇄 잡지를 3차원으로 옮겨, 전시 벽 하나하나를 한 페이지로 다뤘다."
-        },
-        "changed": [
-          {
-            "en": "Each wall is a magazine 'page'; wall lengths vary with the content they carry, like spreads of different sizes.",
-            "ko": "벽 하나가 잡지 한 ‘페이지’. 담는 내용에 따라 벽 길이가 달라, 크기가 다른 스프레드처럼 읽힌다."
-          },
-          {
-            "en": "Walls are set at 45 degrees to the hall's grid, pulling visitors diagonally through the space.",
-            "ko": "벽을 홀의 기존 그리드에서 45도 틀어 배치해 관람객을 사선으로 이끈다."
-          },
-          {
-            "en": "Two-tone walls — white on one face, black on the other, with the split carried along the edges.",
-            "ko": "벽은 한 면은 흰색, 반대 면은 검정. 그 경계가 모서리까지 이어진다."
-          },
-          {
-            "en": "Lintels tie the walls together and create thresholds between themed sections.",
-            "ko": "상인방이 벽들을 묶어 구조에 일관성을 주고, 주제별 구역 사이의 문턱이 된다."
-          },
-          {
-            "en": "No fixed reading order: zones are thematic but can be entered in any sequence, like flicking through an issue.",
-            "ko": "정해진 읽기 순서가 없다. 주제별 구역을 잡지를 넘기듯 아무 순서로 들어갈 수 있다."
-          }
-        ],
-        "notice": {
-          "en": "A clean model for turning a publication or archive brand into space: keep the medium's grammar (page, spread, flick-through) and change only the scale. Useful for any anniversary show where the brand is itself a format.",
-          "ko": "출판물이나 아카이브 브랜드를 공간으로 옮기는 깔끔한 방법이다. 매체의 문법(페이지·스프레드·넘겨보기)은 그대로 두고 크기만 바꾼다. 브랜드 자체가 하나의 ‘포맷’인 기념 전시에 바로 참고할 만하다."
-        },
-        "images": [
-          "https://www.designboom.com/wp-content/uploads/2026/12/paf-atelier-mixte-magazine-30th-anniversary-exhibition-designboom1800-01.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/12/paf-atelier-mixte-magazine-30th-anniversary-exhibition-designboom1800-02.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/11/mixte-magazine_@anthony-goujjane_9.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/11/mixte-magazine_@anthony-goujjane_4.jpg"
-        ]
-      },
-      {
-        "id": "iris-van-herpen-perrier-jouet-inscendence",
-        "category": "art",
-        "lens": [
-          "Branding",
-          "Trend",
-          "Craft"
-        ],
-        "region": "global",
-        "kind": "installation",
-        "date": "2026-12-03",
-        "headline": "Iris van Herpen listened to grapevines to create this hypnotic artwork",
-        "headlineLang": "en",
-        "why": "포도나무 뿌리 소리를 시각화한 샴페인 하우스 커미션",
-        "title": {
-          "en": "Iris van Herpen turns Perrier-Jouët's vineyard sounds into silk and glass",
-          "ko": "페리에 주에 포도밭의 소리를 실크와 유리로 옮긴 아이리스 반 헤르펜"
-        },
-        "thumb": "https://cdn.mos.cms.futurecdn.net/ahMKZ3CHYtdD33pQw92kfS.jpg",
+        "thumb": "https://cdn.mos.cms.futurecdn.net/AvwNRQUD7LEEhcwquBiZ3H.jpg",
         "sources": [
           {
             "outlet": "Wallpaper*",
-            "date": "2026-12-03",
-            "url": "https://www.wallpaper.com/design-interiors/design-events/iris-van-herpen-perrier-jouet-design-miami",
+            "date": "2026-12-09",
+            "url": "https://wallpaper.com/fashion-beauty/fashion-beauty-events/dior-trinity-college-dublin-runway-set-pre-fall-2027-jonathan-anderson",
             "lang": "en",
             "embed": false
           }
         ],
         "outletSummary": null,
         "happened": {
-          "en": "Couturier Iris van Herpen, first winner of Perrier-Jouët's Design for Nature Award, unveiled her commission for the champagne house at Design Miami (to 6 December). With sound artist Salvador Breed she recorded grapevine roots in the house's Épernay vineyards and turned the sound into form through cymatics.",
-          "ko": "페리에 주에(Perrier-Jouët) ‘디자인 포 네이처 어워드’ 첫 수상자인 쿠튀리에 아이리스 반 헤르펜이 디자인 마이애미(12월 6일까지)에서 커미션 작품을 공개했다. 사운드 아티스트 살바도르 브리드와 에페르네 포도밭의 뿌리 소리를 녹음해, 진동을 형태로 보여주는 사이매틱스로 시각화했다."
+          "en": "Jonathan Anderson held Dior's Pre-Fall 2027 show on 4 December in the 65-metre Long Room of Trinity College Dublin's Old Library, in the city where his fashion career began.",
+          "ko": "조너선 앤더슨이 12월 4일 더블린 트리니티 칼리지 올드 라이브러리의 65m 롱 룸에서 디올 2027 프리폴 쇼를 열었다. 그의 패션 경력이 시작된 도시다."
         },
         "changed": [
           {
-            "en": "Source material: field recordings of vine roots — healthy soil is 'a lot of sound going on downstairs'.",
-            "ko": "출발 재료: 포도나무 뿌리의 현장 녹음. ‘흙이 건강하면 아래에서 소리가 많이 난다’고 한다."
+            "en": "The set is almost nothing: an ecru carpet and one row of ornate wooden armchairs.",
+            "ko": "무대는 거의 비웠다. 에크루색 카펫과 장식 목재 안락의자 한 줄이 전부다."
           },
           {
-            "en": "Cymatics translates the rhythmic vibrations into visual patterns, developed in her Amsterdam atelier.",
-            "ko": "사이매틱스로 리듬감 있는 진동을 시각 패턴으로 바꾸고, 암스테르담 아틀리에에서 발전시켰다."
+            "en": "Each seat held a ripe clementine wrapped in Dior paper.",
+            "ko": "좌석마다 디올 종이로 싼 귤을 하나씩 놓았다."
           },
           {
-            "en": "Inscendence: a large textile of hand-pleated Ahimsa silk with glass sheets, about 800 hours of work.",
-            "ko": "대표작 〈Inscendence〉: 손주름 아힘사 실크와 유리판을 결합한 대형 텍스타일, 약 800시간 작업."
+            "en": "All lighting was low-heat LED to protect books and woodwork, and some windows came out so cables could run in.",
+            "ko": "책과 목재를 지키려 조명은 모두 저열 LED로 썼고, 케이블을 들이려 창문 일부를 잠시 떼어 냈다."
           },
           {
-            "en": "Glass nods to the house's Art Nouveau collection — 'stained glass, in my own language'.",
-            "ko": "유리는 하우스의 아르누보 컬렉션을 참조했다. ‘내 언어로 번역한 스테인드글라스’."
+            "en": "The story runs into product: alumni Bram Stoker and Oscar Wilde inspire Dior's book totes, with Dorian Gray this season.",
+            "ko": "이야기는 제품으로 이어진다. 동문인 브램 스토커와 오스카 와일드가 디올 북 토트에 영감을 줬고, 이번 시즌은 『도리언 그레이의 초상』이다."
           },
           {
-            "en": "The commission also includes limited-edition champagne bottles.",
-            "ko": "커미션에는 한정판 샴페인 병도 포함됐다."
+            "en": "The collection draws on Irish craft and Sybil Connolly, the midcentury designer known as 'Dublin's Dior'.",
+            "ko": "컬렉션은 아일랜드 공예와 ‘더블린의 디올’로 불린 20세기 중반 디자이너 시빌 코널리를 참고했다."
           }
         ],
         "notice": {
-          "en": "Brand patronage done with restraint: the house gave full creative freedom, and the brand appears through its raw material (the vineyard) and heritage (Art Nouveau) rather than its logo. Note this is brand-commissioned work presented through an award; Wallpaper*'s piece is built on the designer's own account.",
-          "ko": "절제된 브랜드 후원의 예다. 하우스는 창작의 자유를 전부 넘겼고, 브랜드는 로고가 아니라 원재료(포도밭)와 유산(아르누보)으로 드러난다. 다만 어워드를 통한 브랜드 커미션이고, 월페이퍼 기사도 디자이너 본인의 설명에 기대고 있다는 점은 감안할 것."
+          "en": "With the right venue, set design becomes editing. One small wrapped object on the chair carries the brand further than a built logo moment would.",
+          "ko": "장소가 맞으면 무대 디자인은 편집이 된다. 의자 위의 작은 포장물 하나가 로고 구조물보다 브랜드를 더 멀리 전한다."
         },
         "images": [
-          "https://cdn.mos.cms.futurecdn.net/zgRTFD3SvsCSCTem9VDF9T.png",
-          "https://cdn.mos.cms.futurecdn.net/ahMKZ3CHYtdD33pQw92kfS.jpg",
-          "https://cdn.mos.cms.futurecdn.net/AkNiRUNM7oM55KFBi5fScS.jpg",
-          "https://cdn.mos.cms.futurecdn.net/5GhzyhPGNsaA7pH8KM66uY.jpg"
+          "https://cdn.mos.cms.futurecdn.net/AvwNRQUD7LEEhcwquBiZ3H.jpg",
+          "https://cdn.mos.cms.futurecdn.net/hNHe7vFeYFY2wxNjeoDeCH.jpg",
+          "https://cdn.mos.cms.futurecdn.net/tLT9KiLttB8rU4n9yeSmZd.jpg",
+          "https://cdn.mos.cms.futurecdn.net/S5hAaZaTi5z6vyZTWtzqdH.jpg"
         ]
       },
       {
-        "id": "cj-hendry-pastel-pharmacy",
-        "category": "art",
+        "id": "memphis-art-museum-herzog-de-meuron",
+        "category": "space",
         "lens": [
-          "Branding",
-          "Trend",
           "Craft"
         ],
         "region": "global",
-        "kind": "installation",
+        "kind": "architecture",
         "date": "2026-12-02",
-        "headline": "a swimming pool of oversized pills fills Cj hendry's pharmacy in miami design district",
+        "headline": "herzog & de meuron's memphis art museum opens on the mississippi riverfront",
         "headlineLang": "en",
-        "why": "약국 브랜딩을 빌려 ‘소비 욕구’를 파는 설치작",
+        "why": "도시와 강을 잇는 ‘교차로’로 설계한 미술관",
         "title": {
-          "en": "Cj Hendry's Pastel Pharmacy sells pills by the dollar in Miami",
-          "ko": "알약 수영장을 채운 CJ 헨드리의 ‘파스텔 파머시’"
+          "en": "Herzog & de Meuron's Memphis Art Museum opens",
+          "ko": "미시시피 강변에 문 연 헤르초크 앤 드 뫼롱의 멤피스 미술관"
         },
-        "thumb": "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-1800-1.jpg",
+        "thumb": "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-1800.jpg",
         "sources": [
           {
             "outlet": "designboom",
             "date": "2026-12-02",
-            "url": "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/",
+            "url": "https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania/",
             "lang": "en",
             "embed": false
           }
         ],
         "outletSummary": null,
         "happened": {
-          "en": "Australian artist Cj Hendry and Salon 94 Design opened Pastel Pharmacy, a fictional pharmacy in the Miami Design District (30 November–20 December, free). Its centrepiece is a swimming-pool-sized pit of thousands of oversized pastel 'pills' that visitors climb into, pick and buy, as a comment on consumption and wellness culture.",
-          "ko": "호주 작가 CJ 헨드리와 살롱 94 디자인이 마이애미 디자인 디스트릭트에 가상의 약국 ‘파스텔 파머시’를 열었다(11월 30일~12월 20일, 무료). 수영장만 한 구덩이를 채운 수천 개의 파스텔 ‘알약’에 관람객이 들어가 고르고 살 수 있다. 소비와 웰니스 문화에 대한 논평이다."
+          "en": "The Memphis Art Museum, founded in 1916, opened its new building on 6 December, designed by Herzog & de Meuron with archimania and landscape by OLIN. Free public space is six times larger than before.",
+          "ko": "1916년 설립된 멤피스 미술관이 12월 6일 새 건물을 열었다. 헤르초크 앤 드 뫼롱이 아키매니아와 설계하고, 조경은 OLIN이 맡았다. 무료 공공 공간은 이전의 6배다."
         },
         "changed": [
           {
-            "en": "Full pharmacy branding — amber prescription bottles and 'pharmacy' signage — frames the art as a shop.",
-            "ko": "호박색 처방약 병과 ‘pharmacy’ 사인 등 약국 브랜딩을 그대로 써서 작품을 가게처럼 연출했다."
+            "en": "A low, masonry-clad timber pavilion takes its scale and material from Memphis's historic warehouses.",
+            "ko": "조적 외장의 낮은 목구조 파빌리온은 멤피스의 옛 창고에서 규모와 재료를 가져왔다."
           },
           {
-            "en": "Pricing is part of the work: $1 a pill or $50 for a filled container, assembled into a self-made 'prescription'.",
-            "ko": "가격 자체가 작품의 일부: 알약 1개 1달러, 한 통 가득 50달러. 관람객이 직접 ‘처방전’을 짠다."
+            "en": "A reconstructed bluff carries the building down to the river and connects it to the downtown grid.",
+            "ko": "다시 만든 강변 절벽이 건물을 강까지 잇고, 도심 격자와 연결한다."
           },
           {
-            "en": "Soft pastel palette; the pills are plastic beads, with surplus from earlier editions melted and recast.",
-            "ko": "부드러운 파스텔 팔레트. 알약은 플라스틱 비즈로, 이전 회차의 남은 비즈를 녹여 다시 찍었다."
+            "en": "Galleries, lobby, shop and café sit mostly on one level, making the route more accessible.",
+            "ko": "전시실·로비·숍·카페 대부분을 한 층에 두어 접근성을 높였다."
           },
           {
-            "en": "Custom socks for entering the pit are sold packaged on shelving, so the show doubles as retail.",
-            "ko": "구덩이에 들어갈 때 신는 전용 양말을 포장해 선반에 진열해, 전시가 곧 매장이 된다."
-          },
-          {
-            "en": "It grows from PASTEL, Salon 94 Design's New York show (August 2026) with about a million beads.",
-            "ko": "약 100만 개 비즈를 쓴 살롱 94 디자인 뉴욕 전시 〈PASTEL〉(2026년 8월)에서 확장됐다."
+            "en": "The roof is Skyline Park, a 4,645 m² garden with a 402-metre walking path.",
+            "ko": "지붕은 402m 산책로가 있는 4,645㎡의 ‘스카이라인 파크’다."
           }
         ],
         "notice": {
-          "en": "Wellness and pharmacy aesthetics keep surfacing in brand work; Hendry shows how far the codes (amber bottle, label, prescription) carry on their own. Also a sharp retail-experience reference: collect-and-pay mechanics turn a pit into a store.",
-          "ko": "웰니스·약국 미학이 브랜드 작업에 반복해 등장하는 가운데, 헨드리는 호박색 병·라벨·처방전 같은 코드만으로 얼마나 멀리 갈 수 있는지 보여준다. ‘골라 담고 계산하기’로 구덩이를 가게로 만든 리테일 경험 레퍼런스로도 유용하다."
+          "en": "The museum leads with what is free: courtyard, roof and plaza. For cultural clients, the public threshold is as much the brand as the mark on the door.",
+          "ko": "이 미술관은 중정·옥상·광장처럼 무료인 것을 앞세운다. 문화 기관 프로젝트에서는 입구의 로고만큼 ‘누구나 들어오는 문턱’이 브랜드다."
         },
         "images": [
-          "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-1800-1.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-01.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-02.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-03.jpg"
+          "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-1800.jpg",
+          "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-06.jpg",
+          "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-08.jpg",
+          "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-01.jpg",
+          "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-09.jpg"
         ]
       },
       {
-        "id": "natalia-triantafylli-under-libra-sun",
+        "id": "yuri-suzuki-onomatopia",
+        "category": "art",
+        "lens": [
+          "Branding",
+          "Craft"
+        ],
+        "region": "global",
+        "kind": "exhibition",
+        "date": "2026-12-08",
+        "headline": "Yuri Suzuki has made a miniature sonic fairground inspired by Epcot and utopian cities",
+        "headlineLang": "en",
+        "why": "소리를 ‘만지게’ 하는 친숙한 형태의 힘",
+        "title": {
+          "en": "Yuri Suzuki builds a miniature sonic fairground in London",
+          "ko": "엡콧에서 영감받은 유리 스즈키의 미니어처 사운드 놀이공원"
+        },
+        "thumb": "https://m.itsnicethat.com/original_images/Harmony_in_Motion1.jpg?class=w1080",
+        "sources": [
+          {
+            "outlet": "It's Nice That",
+            "date": "2026-12-08",
+            "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
+            "lang": "en",
+            "embed": true
+          }
+        ],
+        "outletSummary": null,
+        "happened": {
+          "en": "Sound artist and designer Yuri Suzuki shows Onomatopia, five fairground-ride dioramas each with its own soundtrack, at Osh Gallery inside Pentagram's London office until 7 January 2027.",
+          "ko": "사운드 아티스트이자 디자이너 유리 스즈키가 펜타그램 런던 사무실 안 오시 갤러리에서 〈오노마토피아〉를 연다. 저마다 사운드트랙을 가진 놀이기구 디오라마 5점으로, 2027년 1월 7일까지다."
+        },
+        "changed": [
+          {
+            "en": "The five rides are a rollercoaster, Ferris wheel, dodgems, helter-skelter and carousel, scored with sounds like music boxes, synths and church organs.",
+            "ko": "롤러코스터, 대관람차, 범퍼카, 나선 미끄럼틀, 회전목마 다섯 가지에 오르골·신시사이저·교회 오르간 같은 소리를 붙였다."
+          },
+          {
+            "en": "Primary colours, snaking pipes and conical horns carry his signature.",
+            "ko": "원색, 구불거리는 파이프, 원뿔형 나팔이 그의 특징을 이어 간다."
+          },
+          {
+            "en": "Forms are deliberately familiar, like playground equipment, so people are not afraid to touch.",
+            "ko": "놀이터 기구처럼 일부러 친숙한 형태로 만들어 사람들이 겁내지 않고 만지게 했다."
+          },
+          {
+            "en": "Scale follows sound: large horns for groups, small objects for quiet listening. He hopes to build the park full-size one day.",
+            "ko": "크기는 소리를 따른다. 큰 나팔은 여럿이, 작은 물체는 조용히 듣는 용도다. 언젠가 실제 크기로 짓는 것이 목표다."
+          }
+        ],
+        "notice": {
+          "en": "Familiar shape first, strange behaviour second: that order is what gets people to interact. Useful for pop-ups and brand spaces that include sound.",
+          "ko": "익숙한 형태가 먼저, 낯선 반응은 그다음이다. 이 순서가 사람을 참여하게 한다. 소리를 쓰는 팝업이나 브랜드 공간에 참고할 만하다."
+        },
+        "images": [
+          "https://m.itsnicethat.com/original_images/Harmony_in_Motion1.jpg?class=w1080",
+          "https://m.itsnicethat.com/original_images/Mechanical_Music_Wheel2.jpg?class=w1080",
+          "https://m.itsnicethat.com/original_images/Whistling_Helter-Skelter1.jpg?class=w1080",
+          "https://m.itsnicethat.com/original_images/Sonic_Carousel2.jpg?class=w1080",
+          "https://m.itsnicethat.com/original_images/Collision_Orchestra1.jpg?class=w1080"
+        ]
+      },
+      {
+        "id": "lebond-norman-foster-watch",
         "category": "product",
         "lens": [
-          "Trend",
           "Craft"
         ],
         "region": "global",
         "kind": "product",
-        "date": "2026-12-05",
-        "headline": "natalia triantafylli fuses ceramics with 3D printing to create folkloric objects in miami",
-        "headlineLang": "en",
-        "why": "손 빚기와 3D 프린팅을 숨기지 않고 잇는 법",
-        "title": {
-          "en": "Natalia Triantafylli's hand-built, scanned and 3D-printed ceramics",
-          "ko": "손으로 빚고 스캔해 3D 프린팅한 나탈리아 트리안타필리의 도자"
-        },
-        "thumb": "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-1800.jpg",
-        "sources": [
-          {
-            "outlet": "designboom",
-            "date": "2026-12-05",
-            "url": "https://www.designboom.com/design/natalia-triantafylli-ceramic-3d-printing-miami-future-perfect-under-libra-sun/",
-            "lang": "en",
-            "embed": false
-          }
-        ],
-        "outletSummary": null,
-        "happened": {
-          "en": "London-based Greek designer Natalia Triantafylli opened Under the Libra Sun with The Future Perfect during Miami Art Week, at Villa Paula, Miami's 1926 former Cuban consulate (to 1 January 2027). The furniture, vessels, mirrors and lighting look like old artefacts but are made with a hybrid hand-and-digital process.",
-          "ko": "런던 기반 그리스 디자이너 나탈리아 트리안타필리가 마이애미 아트 위크 기간 더 퓨처 퍼펙트와 함께 개인전 〈Under the Libra Sun〉을 1926년 옛 쿠바 영사관 빌라 파울라에서 열었다(2027년 1월 1일까지). 가구·용기·거울·조명은 오래된 유물처럼 보이지만 손과 디지털을 섞은 공정으로 만들었다."
-        },
-        "changed": [
-          {
-            "en": "Process: forms are hand-built in clay, photogrammetrically scanned, then 3D-printed, keeping the handmade irregularities.",
-            "ko": "공정: 점토로 손으로 빚은 형태를 사진측량 스캔한 뒤 3D 프린팅해, 손맛의 불규칙함을 그대로 남긴다."
-          },
-          {
-            "en": "Hand-made and printed parts sit in the same object, joined by visible steel frames and rounded bolts that act as ornament (metalwork by Andrew Pierce Scott).",
-            "ko": "손작업 부분과 프린팅 부분이 한 오브제에 함께 있고, 드러난 강철 프레임과 둥근 볼트가 장식처럼 이를 잇는다(금속 작업: 앤드루 피어스 스콧)."
-          },
-          {
-            "en": "Glossy lilac and deep green glazes set against rough, sandy clay; some flowers read as metallic.",
-            "ko": "광택 있는 라일락·짙은 초록 유약과 거친 모래빛 점토의 대비. 일부 꽃은 금속처럼 보인다."
-          },
-          {
-            "en": "The Rosette Chandelier is modular — extendable or shortened to suit a room — and light thanks to printed parts.",
-            "ko": "〈로제트 샹들리에〉는 모듈형이라 공간에 맞게 늘이거나 줄일 수 있고, 프린팅 부품 덕에 가볍다."
-          },
-          {
-            "en": "Forms borrow folk ornament: column-section stools sprouting flowers, amphora handles growing into branches.",
-            "ko": "민속 장식에서 가져온 형태: 꽃이 피어나는 기둥 단면 스툴, 가지처럼 뻗는 암포라 손잡이."
-          }
-        ],
-        "notice": {
-          "en": "Digital fabrication doesn't have to look digital: scan the hand, print it, and show the joints. A useful lens for brand objects and merch where you want craft warmth at repeatable scale.",
-          "ko": "디지털 제작이 꼭 디지털처럼 보일 필요는 없다. 손작업을 스캔해 출력하고, 이음새는 드러낸다. 반복 생산이 필요하면서도 공예의 온기를 원하는 브랜드 오브제·굿즈에 적용해 볼 만한 관점이다."
-        },
-        "images": [
-          "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-1800.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-01.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-02.jpg",
-          "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-03.jpg"
-        ]
-      },
-      {
-        "id": "kda-2026-brand-finalists",
-        "category": "korea",
-        "lens": [
-          "Branding",
-          "Craft",
-          "Context"
-        ],
-        "region": "kr",
-        "kind": "identity",
-        "date": "2026-12-03",
-        "headline": "[2026 KDA Finalist] 브랜드 부문",
+        "date": "2026-12-08",
+        "headline": "노먼 포스터의 첫 시계 디자인, 그 모습은?",
         "headlineLang": "ko",
-        "why": "올해 KDA 브랜드 결선 3작, 한국 브랜딩의 기준선",
+        "why": "러그를 없앤 건축가의 ‘부품 결합’ 사고",
         "title": {
-          "en": "Korea Design Award 2026: the three brand finalists",
-          "ko": "2026 코리아디자인어워드 브랜드 부문 파이널리스트 3"
+          "en": "Norman Foster's first watch, for Lebond",
+          "ko": "노먼 포스터가 디자인한 첫 시계, 르봉"
         },
-        "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/01173056/20261201083050-2-poster-MAJOR-MINORITY-832x555.jpg",
+        "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/04142841/20261204052840-01.jpg",
         "sources": [
           {
             "outlet": "Design+",
-            "date": "2026-12-03",
-            "url": "https://design.co.kr/article/183798/",
+            "date": "2026-12-08",
+            "url": "https://design.co.kr/article/184214/",
             "lang": "ko",
             "embed": true
           }
         ],
         "outletSummary": {
           "outlet": "Design+",
-          "text": "올해 심사위원들이 입을 모아 강조한 것은 브랜드 디자인의 확장된 역할이었다."
+          "text": "91세 하이테크 건축의 거장, 시계 브랜드 '르봉(Lebond)'과 손잡다"
         },
         "happened": {
-          "en": "Monthly Design (Vol. 582) published the brand-category finalists of the 2026 Korea Design Award. The jury stressed brand design's widening role: as AI and digital tools spread, work rooted in everyday life stood out. Three projects made the cut: Lotte Duty Free's VIP identity, the seaweed brand Mic, and the Centre Pompidou Hanwha opening-show identity.",
-          "ko": "월간 〈디자인〉 582호가 2026 코리아디자인어워드 브랜드 부문 파이널리스트를 공개했다. 심사위원단은 브랜드 디자인의 역할이 넓어졌다고 입을 모았고, AI와 디지털 기술이 확산될수록 일상과 맞닿은 디자인이 돋보였다고 평했다. 롯데면세점 VIP VI, 김 브랜드 ‘믹’, 퐁피두센터 한화 개관전 아이덴티티 3건이 올랐다."
+          "en": "Barcelona watch brand Lebond, founded by architect Asier Mateo, released the first watch designed by Norman Foster, in natural titanium and black. Royalties go to the Norman Foster Institute's education programmes. The article draws its images and information from the brand.",
+          "ko": "건축가 아시에르 마테오가 세운 바르셀로나 시계 브랜드 르봉이 노먼 포스터의 첫 시계를 내추럴 티타늄과 블랙 두 가지로 공개했다. 로열티는 전액 포스터 재단 산하 연구소의 교육 프로그램에 쓰인다. 기사의 이미지와 정보는 브랜드 제공 자료다."
         },
         "changed": [
           {
-            "en": "Lotte Duty Free VIP (Moving Stones with Lotte Duty Free): a linear rhythm taken from the rafters of traditional Korean timber architecture, recast as a contemporary graphic language.",
-            "ko": "롯데면세점 VIP(무빙스톤즈·롯데면세점): 한옥 서까래의 선적 리듬을 현대적 그래픽 언어로 재해석했다."
+            "en": "The lugs are gone: the strap flows out of the 38.5 mm grade 5 titanium case.",
+            "ko": "러그를 없애 스트랩이 38.5mm 5등급 티타늄 케이스에서 바로 이어진다."
           },
           {
-            "en": "Its palette has three named colours, Aero Blanc, Endless Sky and Solitaire Bronze, and runs from print and stores to luggage belts, a travel journal and a multi-adapter.",
-            "ko": "‘에어로 블랑’, ‘엔들리스 스카이’, ‘솔리테어 브론즈’ 3색 체계를 인쇄물, 매장, 러기지 벨트, 여행 저널, 멀티 어댑터까지 적용했다."
+            "en": "One material, three finishes: matt sandblast, polish and brushing.",
+            "ko": "한 소재에 무광 샌드블라스트·폴리싱·브러싱 세 가지 마감을 썼다."
           },
           {
-            "en": "Mic (Tedo for Pumeun): the name is a Jeolla-dialect word for seaweed; stripes of varying weight and slant echo seaweed in soup, banchan and seasoned dishes.",
-            "ko": "믹(태도·품은): 김을 뜻하는 전라도 방언에서 이름을 따고, 두께와 기울기가 다른 스트라이프로 국·반찬·무침 속 김의 쓰임을 표현했다."
+            "en": "The rotor and movement are left visible, showing how it works.",
+            "ko": "로터와 무브먼트를 드러내 작동 원리를 보여 준다."
           },
           {
-            "en": "Mic's logotype draws its 'gg' like seaweed swaying underwater; deep seaweed green is paired with an ivory meant to signal the fishers' care.",
-            "ko": "믹 로고타입의 ‘gg’는 물속에서 흔들리는 김을 닮았고, 짙은 생김 초록에 어민의 정성을 담은 아이보리를 짝지었다."
-          },
-          {
-            "en": "Cubism: Visual Innovators (Major Minority for Centre Pompidou Hanwha): an existing sans-serif rebuilt from geometric pieces to show multiple viewpoints at once, carried into posters, banners and layered motion graphics.",
-            "ko": "〈큐비스트: 시각의 혁신가들〉(메이저마이너리티·퐁피두센터 한화): 기존 산세리프를 기하 도형 조합으로 재구성해 다시점을 표현하고, 포스터·배너·모션그래픽으로 확장했다."
+            "en": "Case and strap swap through a simple mechanism, so owners can recombine them.",
+            "ko": "케이스와 스트랩을 간단히 교체해 사용자가 조합을 바꿀 수 있다."
           }
         ],
         "notice": {
-          "en": "All three finalists build their systems from one local, concrete source: hanok rafters, a dialect word, the Cubist way of seeing. None of them reaches for a generic 'premium' look. This is a useful checklist for the team: can our system's core motif be traced back to something this specific?",
-          "ko": "세 작업 모두 한옥 서까래, 지역 방언, 큐비즘의 시선처럼 구체적인 출처 하나에서 시스템을 끌어냈다. 막연한 ‘프리미엄’ 무드에 기대지 않는다. 우리 시스템의 핵심 모티프도 이만큼 구체적인 출처로 거슬러 올라가는지 점검해 볼 만하다."
+          "en": "Foster removes one standard part and the whole object reads differently. A good question for product and packaging: which component is only there by habit?",
+          "ko": "관습적인 부품 하나를 빼자 물건 전체의 인상이 달라졌다. 제품과 패키지에 던질 만한 질문이다. 습관 때문에 남아 있는 부품은 무엇인가?"
         },
         "images": [
-          "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/01173056/20261201083050-2-poster-MAJOR-MINORITY-832x555.jpg"
+          "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/04142841/20261204052840-01.jpg"
         ]
       },
       {
-        "id": "kda-2026-graphic-finalists",
+        "id": "good-mood-building-seoul-forest",
         "category": "korea",
         "lens": [
-          "Craft",
-          "Context"
+          "Branding"
         ],
         "region": "kr",
-        "kind": "book",
-        "date": "2026-12-03",
-        "headline": "[2026 KDA Finalist] 그래픽 부문",
+        "kind": "retail",
+        "date": "2026-12-07",
+        "headline": "기분좋은빌딩, 세 브랜드가 만드는 기분 좋은 경험",
         "headlineLang": "ko",
-        "why": "생성 툴 시대, 심사위원이 본 건 ‘태도’였다",
+        "why": "성수를 떠나 ‘머무는 팬’을 택한 브랜드의 이유",
         "title": {
-          "en": "Korea Design Award 2026: the three graphic finalists",
-          "ko": "2026 코리아디자인어워드 그래픽 부문 파이널리스트 3"
+          "en": "Oh, Lolly Day!, Wandooo and meet me share a building by Seoul Forest",
+          "ko": "오롤리데이·완두·밑미가 함께 쓰는 서울숲 건물"
         },
-        "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/01151150/20261201061145-20261201_061145-832x555.jpg",
+        "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/07113640/20261207023635-m-832x555.jpg",
         "sources": [
           {
             "outlet": "Design+",
-            "date": "2026-12-03",
-            "url": "https://design.co.kr/article/183780/",
+            "date": "2026-12-07",
+            "url": "https://design.co.kr/article/184315/",
             "lang": "ko",
             "embed": true
           }
         ],
-        "outletSummary": null,
+        "outletSummary": {
+          "outlet": "Design+",
+          "text": "오롤리데이, 완두, 밑미가 서울숲에 모인 이유"
+        },
         "happened": {
-          "en": "Monthly Design (Vol. 582) named the graphic-category finalists of the 2026 Korea Design Award. Generative tools changed how designers work this year. Because the overall standard was high, the jury looked at the practice and thinking behind each result. The three finalists are a Hangul logo archive, a temporary library inside a printing house, and a 972-page archive book on Hyundai's Ulsan plant.",
-          "ko": "월간 〈디자인〉 582호가 2026 코리아디자인어워드 그래픽 부문 파이널리스트를 발표했다. 올해는 생성형 도구가 작업 방식을 바꿨지만, 전반적 수준이 높아 심사위원단은 결과물 뒤의 실천과 사고에 주목했다. 한글 로고 아카이브북, 인쇄소 안 임시 도서관, 현대자동차 울산공장 972쪽 아카이브북이 올랐다."
+          "en": "Three brands share a three-storey building in a Seoul Forest alley, open since 13 September: lifestyle brand Oh, Lolly Day!, dessert brand Wandooo and self-growth platform meet me. Oh, Lolly Day! CEO Park Shinhoo explains the thinking in an interview.",
+          "ko": "서울숲 골목의 3층 건물에 라이프스타일 브랜드 오롤리데이, 디저트 브랜드 완두, 마음성장 플랫폼 밑미가 모여 지난 9월 13일 문을 열었다. 오롤리데이 박신후 대표가 인터뷰에서 배경을 설명했다."
         },
         "changed": [
           {
-            "en": "Hangul Logo Vol. 1 (Chuigraf): an archive of contemporary Hangul logos, setting Korean and English side by side under one rule, in a small format with thread-sewn binding and a hardcover.",
-            "ko": "〈한글로고 Vol. 1〉(취그라프): 동시대 한글 로고를 모은 아카이브. 국영문을 일관된 규칙으로 병기하고, 작은 판형에 실 제본과 하드커버를 썼다."
+            "en": "After three years on Seongsu's Yeonmujang-gil, where crowds looked at price more than brand, Oh, Lolly Day! moved to a quieter street where fans can stay.",
+            "ko": "오롤리데이는 성수 연무장길에서 3년을 보냈지만 손님들은 브랜드보다 가격에 관심을 두는 경우가 많았다. 그래서 팬이 편히 머물 한적한 골목으로 옮겼다."
           },
           {
-            "en": "In-Time Library (Lee Min-kyu): a temporary library in the In-Time printing house during the Chungmuro–Euljiro summer break, drawing on a 2,446-title database from 15 years of work and showing 1,282 books in two zones, 'main text' and 'annotations'.",
-            "ko": "〈인타임 도서관〉(이민규): 충무로·을지로 인쇄소 휴가 기간에 인쇄소 인타임에 연 임시 도서관. 15년간 제작한 2,446종 데이터베이스 중 1,282권을 ‘본문’과 ‘주석’ 두 구역에 펼쳤다."
+            "en": "Ground floor: mostly wood; where steel is needed, fabric or colour softens it.",
+            "ko": "1층은 목재 중심이다. 철제를 쓸 때는 패브릭이나 색을 더해 차가움을 줄였다."
           },
           {
-            "en": "Hyundai Ulsan Plant archive (Hong Eunjoo, Kim Hyungjae): a cloth hardcover housed in a corrugated box printed with the plant facade and column grid; original drawings keep their wear and stains.",
-            "ko": "현대차 울산공장 아카이브(홍은주·김형재): 공장 파사드와 기둥 그리드를 인쇄한 골판지 케이스에 클로스 하드커버를 담고, 원본 도면과 사진의 얼룩과 손때는 그대로 살렸다."
+            "en": "Second floor: Wandooo's timber booth holds an open kitchen and is meant to travel to department-store pop-ups and festivals.",
+            "ko": "2층 완두의 목조 부스는 오픈 키친을 품었고, 백화점 팝업이나 축제에서도 쓸 수 있게 했다."
           },
           {
-            "en": "In the same book, chapter openers and endpapers use bands in Hyundai's identity colour, which narrow from top-level to lower-level sections.",
-            "ko": "같은 책의 챕터 도비라와 면지에는 현대차 아이덴티티 컬러 띠를 썼고, 상위에서 하위 섹션으로 갈수록 띠 폭이 좁아진다."
+            "en": "Third floor: meet me kept the existing interior, with a 90-minute ritual session at individual desks facing the trees.",
+            "ko": "3층 밑미는 기존 인테리어를 살렸고, 숲이 보이는 개인 책상에서 약 90분간 리추얼을 체험한다."
+          },
+          {
+            "en": "The building's name came from needing a title for the invitation.",
+            "ko": "건물 이름은 초대장에 쓸 상징적인 이름이 필요해 붙였다."
           }
         ],
         "notice": {
-          "en": "Two of the three finalists are archives, and the Hyundai book shows a corporate identity colour working as a navigation device rather than decoration. For brand heritage or anniversary projects, this is a concrete model: keep the patina of the originals and let brand assets carry the structure.",
-          "ko": "세 작품 중 둘이 아카이브이고, 현대차 책은 기업 아이덴티티 컬러를 장식이 아니라 탐색 장치로 썼다. 브랜드 헤리티지나 기념 프로젝트라면 원본의 흔적은 살리고, 구조는 브랜드 자산이 맡게 하는 구체적 모델이 된다."
+          "en": "The choice of neighbourhood is a brand decision: less traffic, better-matched visitors. Worth raising with clients who assume Seongsu by default.",
+          "ko": "동네 선택도 브랜드 결정이다. 유동 인구는 줄어도 더 맞는 손님을 얻는다. 무조건 성수부터 떠올리는 클라이언트에게 꺼내 볼 사례다."
         },
         "images": [
-          "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/01151150/20261201061145-20261201_061145-832x555.jpg"
+          "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/07113640/20261207023635-m-832x555.jpg"
         ]
       },
       {
-        "id": "studio-brutto-lost-and-found-hb",
+        "id": "big-materialism-seoul",
         "category": "korea",
         "lens": [
           "Craft",
@@ -1380,56 +1513,52 @@
         ],
         "region": "kr",
         "kind": "exhibition",
-        "date": "2026-12-01",
-        "headline": "완벽하지 않아서 시작되는 이야기, 스튜디오 브루토의 〈LOST AND FOUND 〉 전",
+        "date": "2026-12-07",
+        "headline": "재료를 탐구하는 건축, 덴마크 건축사무소 BIG 국내 첫 전시 〈MATERIALISM〉",
         "headlineLang": "ko",
-        "why": "반송된 ‘파손품’을 작품으로, 불완전함의 가치",
+        "why": "재료 10가지로 정리한 BIG, 2월까지 서울",
         "title": {
-          "en": "Studio Brutto shows its returned, damaged works in Seoul",
-          "ko": "스튜디오 브루토, 반송된 작품으로 꾸린 서울 전시"
+          "en": "BIG's first exhibition in Korea, Materialism",
+          "ko": "BIG의 국내 첫 기획전 〈머티리얼리즘〉"
         },
-        "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/30112055/20261130022055-Polkadot.jpg",
+        "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/02115149/20261202025147-03.jpg",
         "sources": [
           {
             "outlet": "Design+",
-            "date": "2026-12-01",
-            "url": "https://design.co.kr/article/183545/",
+            "date": "2026-12-07",
+            "url": "https://design.co.kr/article/183958/",
             "lang": "ko",
             "embed": true
           }
         ],
         "outletSummary": {
           "outlet": "Design+",
-          "text": "불완전함의 가치를 묻다"
+          "text": "재료를 통해 탐구하는 건축의 미래"
         },
         "happened": {
-          "en": "Studio Brutto, the European duo of Marco Oggian and Samuel Canay, is showing LOST AND FOUND at HB Gallery in Jongno, Seoul, until 16 January 2027. The show gathers about five years of posters, artworks and objects that were damaged in transit or never reached their destination and came back to the studio. The duo were also special guest designers at Seoul Design Festival 2026.",
-          "ko": "마르코 오지안과 사무엘 카나이로 구성된 유럽 기반 듀오 스튜디오 브루토가 서울 종로 HB 갤러리에서 〈LOST AND FOUND〉 전을 2027년 1월 16일까지 연다. 배송 중 파손되거나 목적지에 닿지 못하고 돌아온 약 5년 치 포스터, 작품, 오브제를 모았다. 두 사람은 2026 서울디자인페스티벌 특별 게스트 디자이너로도 참여했다."
+          "en": "BIG's first exhibition in Korea runs at the Seoul Hall of Urbanism & Architecture until 28 February 2027. It grew out of Bjarke Ingels's time as guest editor of Domus, when each issue took one material.",
+          "ko": "BIG의 첫 국내 기획전이 서울도시건축전시관에서 2027년 2월 28일까지 열린다. 비야케 잉겔스가 〈도무스〉 객원 편집장으로 호마다 한 가지 소재를 다룬 경험에서 출발했다."
         },
         "changed": [
           {
-            "en": "Concept: dents, creases and scratches are shown as a record of each object's journey, not as defects or damaged stock.",
-            "ko": "콘셉트: 찌그러짐, 구김, 긁힘을 결함이나 파손 재고가 아니라 물건이 지나온 여정의 기록으로 보여준다."
+            "en": "'Ten thoughts on ten materials' covers stone, earth, wood, glass, metal, fabric, plants, recycled matter, concrete and plastic through BIG projects.",
+            "ko": "‘10가지 재료에 대한 10가지 생각’은 돌·흙·목재·유리·금속·직물·식물·재활용 재료·콘크리트·플라스틱을 BIG 프로젝트로 소개한다."
           },
           {
-            "en": "Visual language: the studio's signature bold primary colours, simple geometric forms, humour and irony; the studio name comes from the Italian word for 'ugly'.",
-            "ko": "시각 언어: 강렬한 원색, 단순한 기하 형태, 유머와 아이러니. 스튜디오 이름은 ‘못생긴’을 뜻하는 이탈리아어 ‘brutto’에서 왔다."
+            "en": "Material stools: cubes of each material that visitors can touch and sit on.",
+            "ko": "머티리얼 스툴은 재료를 정육면체로 만들어 만지고 앉아 볼 수 있다."
           },
           {
-            "en": "Works range from flat graphics ('Animic Different', 'Buongiorno', where type and colour fields overlap and are cropped) to 3D objects ('Pippo') and collages ('Whymsical Caos').",
-            "ko": "작품은 평면 그래픽(‘Animic Different’, 타이포와 색면이 겹치고 잘린 ‘Buongiorno’)부터 입체 오브제(‘Pippo’), 콜라주(‘Whymsical Caos’)까지 아우른다."
-          },
-          {
-            "en": "The show's argument: an object is 'finished' only when it enters someone's everyday life and gets used.",
-            "ko": "전시의 메시지: 물건은 누군가의 일상에 들어가 쓰일 때 비로소 ‘완성’된다."
+            "en": "Drawings and models include BIG HQ, the NASA lunar habitat, The Twist and Google Bay View.",
+            "ko": "BIG 본사, NASA 달 거주지, 더 트위스트, 구글 베이 뷰 등의 도면과 모형을 볼 수 있다."
           }
         ],
         "notice": {
-          "en": "A studio that works for Nike, Apple and Samsung has made its logistics failures into its content. For brands obsessed with flawless rendering, it is a reminder that traces of use and imperfection can carry a story. It is worth a team visit before the show closes in mid-January.",
-          "ko": "나이키, 애플, 삼성과 일하는 스튜디오가 물류 실패를 콘텐츠로 바꿨다. 완벽한 렌더링에 집착하는 브랜드에게 사용 흔적과 불완전함도 이야기가 될 수 있음을 보여준다. 1월 중순 폐막 전에 팀이 함께 볼 만하다."
+          "en": "A strong model for a portfolio show: sorting by material rather than by client or year gives a huge body of work one clear spine. Good for a team visit.",
+          "ko": "포트폴리오 전시의 좋은 모델이다. 클라이언트나 연도 대신 재료로 나누니 방대한 작업에 뚜렷한 뼈대가 생긴다. 팀이 함께 가 볼 만하다."
         },
         "images": [
-          "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/30112055/20261130022055-Polkadot.jpg"
+          "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/02115149/20261202025147-03.jpg"
         ]
       }
     ]
