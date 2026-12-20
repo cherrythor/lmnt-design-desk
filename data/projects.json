@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "target": {
     "total": 72,
     "asiaPerStudio": 4
@@ -13,7 +13,8 @@
       "work": "https://www.pentagram.com/work",
       "short": "Pentagram",
       "color": "#FFD9CC",
-      "order": "newest-first"
+      "order": "newest-first",
+      "note": "Dated list at news/category/work is mostly newest-first but not strictly sorted (Dec 2026 items reappear below Aug 2026 ones); go by the dates (2026-12-21)."
     },
     {
       "id": "koto",
@@ -160,7 +161,7 @@
       "short": "Tom&Nick",
       "color": "#F7E5C4",
       "order": "curated",
-      "note": "New work has been inserted below older work at the top; many \"coming soon\" entries (2026-12-10)."
+      "note": "No dates; BIBLIAN moved above Torriden, Adorish, THERAWAVE, then BYSEC and a run of 'coming soon' entries; new work gets inserted at the top (2026-12-21)."
     },
     {
       "id": "okgo",
@@ -179,8 +180,8 @@
       "work": "https://www.basedesign.com/",
       "short": "Base",
       "color": "#FFF0C7",
-      "note": "Offices incl. BaseNYC; project list on the homepage, case studies at /projects/<slug>. Homepage grid is JS-rendered and could not be read (2026-12-17); \"Next project\" links are not chronological, so likely curated.",
-      "order": "unchecked"
+      "note": "Offices incl. BaseNYC; case studies at /projects/<slug>. Homepage and /work grids are JS-rendered and unreadable; 'Next project' links are not chronological (Kanal Jan 2026 -> Federal Studio) and /press (dated, newest-first) is the best recency signal, so treated as curated (2026-12-21).",
+      "order": "curated"
     }
   ],
   "projects": [
@@ -463,6 +464,61 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "pentagram-here-journal",
+      "studio": "pentagram",
+      "brand": "H.E.R.E. Journal (The Understory)",
+      "title": "H.E.R.E. Journal",
+      "url": "https://www.pentagram.com/work/here-journal",
+      "source": null,
+      "headline": "Identity and editorial system for the bi-annual print magazine about the Hudson Valley",
+      "headlineLang": "en",
+      "date": {
+        "published": "2026-12-18",
+        "basis": "Date on Pentagram's dated work list (news/category/work); the project is tagged Brand Identity and Publishing.",
+        "press": []
+      },
+      "firstSeen": "2026-12-21",
+      "sum": {
+        "en": "An identity and editorial system for a twice-yearly Hudson Valley print magazine, with a custom signage-based headline face and a cloth-tape spine.",
+        "ko": "1년에 두 번 나오는 허드슨 밸리 인쇄 잡지의 아이덴티티와 편집 시스템이다. 뉴욕주 북부 간판에서 가져온 맞춤 제목 서체와 천 테이프 제본이 특징이다."
+      },
+      "context": {
+        "en": "H.E.R.E. (Hudson Estuary Resilience Effort) is a bi-annual print magazine about the Hudson Valley, published by the local nonprofit The Understory. Pentagram partner Matt Willey designed its identity and editorial system. Issue 1 covers the Hudson Estuary Region, and Issue 2 looks at what gets left behind, such as flooded towns, the Hudson River Superfund site and buried trash.",
+        "ko": "H.E.R.E.(Hudson Estuary Resilience Effort)는 지역 비영리 단체 The Understory가 펴내는 허드슨 밸리에 관한 반년간 인쇄 잡지다. 펜타그램 파트너 맷 윌리가 아이덴티티와 편집 시스템을 디자인했다. 1호는 허드슨 하구 지역을 다루고, 2호는 물에 잠긴 마을, 허드슨강 슈퍼펀드 부지, 묻힌 쓰레기처럼 남겨진 것들을 다룬다."
+      },
+      "decisions": [
+        {
+          "en": "Headlines are set in ilovit, a custom typeface based on various bits of upstate New York signage.",
+          "ko": "제목은 뉴욕주 북부의 여러 간판에서 가져온 맞춤 서체 ilovit으로 짰다."
+        },
+        {
+          "en": "The periods in the H.E.R.E. acronym are emphasised in different ways, a nod to the 'You Are Here' map dot.",
+          "ko": "H.E.R.E. 약어의 마침표를 여러 방식으로 강조해, 지도의 ‘현재 위치’ 점을 떠올리게 했다."
+        },
+        {
+          "en": "A strip of cloth tape binds each issue, setting bright type and colour against archival imagery.",
+          "ko": "각 호를 천 테이프 띠로 제본하고, 그 위에 밝은 글자와 색을 얹어 아카이브 이미지와 대비시켰다."
+        },
+        {
+          "en": "Archival references sit alongside contemporary photography (Stephen Shore, An-My Lê, Andrew Moore and others) and commissioned illustration.",
+          "ko": "아카이브 자료를 스티븐 쇼어, 안마이 레, 앤드루 무어 등의 현대 사진과 의뢰 일러스트와 나란히 놓았다."
+        },
+        {
+          "en": "Infographics by Francesco Muzzi take cues from classic Isotype.",
+          "ko": "프란체스코 무치의 인포그래픽은 고전적인 아이소타입에서 실마리를 얻었다."
+        },
+        {
+          "en": "Issue 1 adds a double-sided fold-out print (an Eastern Bluebird by Matt Adrian and a custom regional map) and a 100-copy collector's edition in a French-fold dust jacket.",
+          "ko": "1호에는 양면 접이식 인쇄물(맷 에이드리언의 동부파랑새 그림과 지역 맞춤 지도)을 넣었고, 프렌치 폴드 덧싸개를 두른 100부 한정 컬렉터 에디션도 만들었다."
+        }
+      ],
+      "images": [
+        "https://pentagram-production.imgix.net/10c3b446-ad34-490c-b682-06ef170e351f/HERE_Web_01_Cover_.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=40%2C0%2C3760%2C2350&w=900&s=ce85792c2e3251492bdd0eab54514726"
+      ],
+      "embed": false,
+      "lang": "en"
+    },
+    {
       "id": "pentagram-la-jolla-playhouse",
       "studio": "pentagram",
       "brand": "La Jolla Playhouse",
@@ -672,57 +728,6 @@
       "lang": "en",
       "headline": "Brand identity and photoshoot art direction for the Latin American beauty brand.",
       "headlineLang": "en",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "pentagram-parker",
-      "studio": "pentagram",
-      "brand": "Parker Institute",
-      "title": "Parker Institute",
-      "url": "https://www.pentagram.com/work/parker-institute",
-      "date": {
-        "published": "2026-11-20",
-        "basis": "Pentagram news listing",
-        "press": []
-      },
-      "sum": {
-        "en": "A shorter name, the line “Cancer Ends Here”, and a square that multiplies to show a research network.",
-        "ko": "짧아진 이름, ‘Cancer Ends Here’라는 한 줄, 그리고 증식하는 사각형으로 연구 네트워크를 보여준다."
-      },
-      "context": {
-        "en": "The Parker Institute for Cancer Immunotherapy has spent a decade linking researchers, funders and companies. Pentagram (partner Giorgia Lupi) renamed it Parker Institute and built an identity and website to widen its base of partners.",
-        "ko": "파커 암면역치료 연구소는 10년간 연구자·후원자·기업을 연결해왔다. 펜타그램(파트너 조르지아 루피)은 이름을 ‘Parker Institute’로 줄이고, 파트너층을 넓히기 위한 아이덴티티와 웹사이트를 만들었다."
-      },
-      "decisions": [
-        {
-          "en": "Name cut to “Parker Institute”; tagline “Cancer Ends Here” closes every web page.",
-          "ko": "이름을 ‘Parker Institute’로 줄였다. 웹사이트의 모든 페이지는 ‘Cancer Ends Here’로 끝난다."
-        },
-        {
-          "en": "A condensed sans logotype paired with a bookish serif for longer reading.",
-          "ko": "압축형 산세리프 로고타입에, 긴 글을 위한 책 같은 세리프를 짝지었다."
-        },
-        {
-          "en": "A single square, used alone, in motion and in multiples, stands for researchers, discoveries and spin-out companies.",
-          "ko": "사각형 하나를 단독으로, 움직임으로, 여러 개로 써서 연구자·발견·창업 기업을 나타낸다."
-        },
-        {
-          "en": "Its model of overlapping discovery phases is drawn as a ‘ripple’ graphic that animates step by step on the site.",
-          "ko": "겹치는 연구 단계를 ‘파문’ 그래픽으로 그렸고, 웹사이트에서는 단계별로 움직이며 설명한다."
-        }
-      ],
-      "images": [
-        "https://pentagram-production.imgix.net/4a7214ac-74ef-4dff-a8b6-03e970fac75c/WEB_03_Static.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1080&w=1500&crop=1&dpr=2&fit=crop&h=844&s=beb7ca6d139bddfe2bb2b0c7dd88a4e1"
-      ],
-      "embed": false,
-      "lang": "en",
-      "headline": "A striking new brand for a pioneering cancer immunotherapy nonprofit.",
-      "headlineLang": "en",
-      "video": {
-        "type": "vimeo",
-        "id": "1248482343",
-        "ratio": 1.775
-      },
       "firstSeen": "2026-12-01"
     },
     {
@@ -3159,6 +3164,68 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "named-cantata-harmony",
+      "studio": "named",
+      "brand": "Cantata",
+      "title": "Cantata Harmony",
+      "url": "https://www.named-labs.com/work/detail/all/Cantata Harmony",
+      "source": null,
+      "headline": null,
+      "headlineLang": null,
+      "date": {
+        "published": null,
+        "basis": "The named project page shows no date (only the title, the category 'food & beverage' and service tags); Design+ covered the launch on 2026-09-01.",
+        "press": [
+          {
+            "outlet": "Design+",
+            "date": "2026-09-01",
+            "url": "https://design.co.kr/article/172313/"
+          }
+        ]
+      },
+      "firstSeen": "2026-12-21",
+      "sum": {
+        "en": "Brand identity and packaging system for Cantata Harmony, a new ready-to-drink latte line.",
+        "ko": "새 RTD 라테 라인 칸타타 하모니의 브랜드 아이덴티티와 패키지 시스템이다."
+      },
+      "context": {
+        "en": "Cantata Harmony is a latte line from Lotte Chilsung's Cantata coffee brand. As usual for named, the project page has no text: only images, short videos and tags for brand identity, a visual identity design system and a package design system. Design+ reports it launched in two flavours, Vanilla Latte and Dolce Latte, in 340 ml PET bottles aimed at people in their 20s and 30s.",
+        "ko": "칸타타 하모니는 롯데칠성음료 칸타타의 라테 라인이다. 네임드 페이지가 늘 그렇듯 설명 글은 없고, 이미지와 짧은 영상, 그리고 브랜드 아이덴티티·비주얼 아이덴티티 디자인 시스템·패키지 디자인 시스템 태그만 있다. 디자인플러스 보도에 따르면 바닐라 라테와 돌체 라테 두 가지 맛, 340ml 페트병으로 출시됐고 2030세대를 겨냥했다."
+      },
+      "decisions": [
+        {
+          "en": "The named page has no text; its tags list the scope as brand identity, a visual identity design system and a package design system (food & beverage).",
+          "ko": "네임드 페이지에는 글이 없고, 태그로 브랜드 아이덴티티, 비주얼 아이덴티티 디자인 시스템, 패키지 디자인 시스템(식음료)을 작업 범위로 밝힌다."
+        },
+        {
+          "en": "Per Design+: the usual black-heavy coffee look gives way to pastel colour fields, 'vanilla beige' and 'dolce pink', one per flavour.",
+          "ko": "디자인플러스 보도에 따르면, 검정 위주의 기존 커피 패키지 대신 맛별로 ‘바닐라 베이지’와 ‘돌체 핑크’ 파스텔 색면을 썼다."
+        },
+        {
+          "en": "Per Design+: black stays as a structural frame, across the top of the bottle and as a central arch.",
+          "ko": "디자인플러스 보도에 따르면, 검정은 병 상단과 가운데 아치 형태의 구조적 프레임으로 남겼다."
+        },
+        {
+          "en": "Per Design+: a classic serif HARMONY wordmark and a matte finish on the label.",
+          "ko": "디자인플러스 보도에 따르면, 클래식한 세리프 HARMONY 워드마크와 무광 마감을 적용했다."
+        },
+        {
+          "en": "The page mixes stills with short motion clips (five MP4s) alongside the packaging images.",
+          "ko": "페이지는 패키지 이미지와 함께 짧은 모션 영상(MP4 5개)을 섞어 보여 준다."
+        }
+      ],
+      "images": [
+        "https://named-s3.s3.ap-northeast-2.amazonaws.com/portfolio/17845999381061.jpg",
+        "https://named-s3.s3.ap-northeast-2.amazonaws.com/portfolio/17845999418204.jpg",
+        "https://named-s3.s3.ap-northeast-2.amazonaws.com/portfolio/17845999420077.jpg",
+        "https://named-s3.s3.ap-northeast-2.amazonaws.com/portfolio/178459994302411.jpg",
+        "https://named-s3.s3.ap-northeast-2.amazonaws.com/portfolio/178459994345414.jpg",
+        "https://named-s3.s3.ap-northeast-2.amazonaws.com/portfolio/178459994453818.jpg"
+      ],
+      "embed": true,
+      "lang": "ko"
+    },
+    {
       "id": "okgo-ea-fc-mobile-event",
       "studio": "okgo",
       "brand": "EA SPORTS FC Mobile",
@@ -3705,58 +3772,77 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "base-very-edie",
+      "id": "base-kanal-centre-pompidou",
       "studio": "basedesign",
-      "brand": "Very Edie",
-      "title": "Very Edie",
-      "url": "https://www.basedesign.com/projects/very-edie",
+      "brand": "KANAL-Centre Pompidou",
+      "title": "Kanal-Centre Pompidou",
+      "url": "https://www.basedesign.com/projects/kanal-centre-pompidou-2",
+      "source": null,
+      "headline": "A CITY IN THE CITY",
+      "headlineLang": "en",
       "date": {
-        "published": null,
-        "basis": "Base Design project page shows no date",
-        "press": []
+        "published": "2026-01",
+        "basis": "The Base Design page says \"In January 2026, we introduced an identity for a place that was still becoming\" and that KANAL opened on November 28, 2026.",
+        "press": [
+          {
+            "outlet": "BP&O",
+            "date": "2026-02-10",
+            "url": "https://bpando.org/2026/02/10/kanal-brussels-museum-branding-by-base/"
+          },
+          {
+            "outlet": "Creative Boom",
+            "date": "2026-03-02",
+            "url": "https://www.creativeboom.com/news/base-design-creates-a-living-brand-world-for-kanal-centre-pompidou/"
+          },
+          {
+            "outlet": "PRINT",
+            "date": "2026-03-16",
+            "url": "https://www.printmag.com/branding-identity-design/flow-and-overflow-base-designs-holistic-vision-for-kanal/"
+          }
+        ]
       },
+      "firstSeen": "2026-12-21",
       "sum": {
-        "en": "A refillable lipstick worn like jewellery gets a one-idea identity: red.",
-        "ko": "보석처럼 착용하는 리필형 립스틱에, 단 하나의 아이디어 ‘빨강’으로 아이덴티티를 만들었다."
+        "en": "One concept and one variable typeface tie together a museum, library, nightclub and bakery inside Brussels' former Citroën garage.",
+        "ko": "하나의 콘셉트와 하나의 가변 서체로 브뤼셀 옛 시트로엥 차고 안의 미술관, 도서관, 클럽, 베이커리를 하나로 묶었다."
       },
       "context": {
-        "en": "Very Edie is a Belgian lipstick brand founded by make-up artist Florence Teerlinck and creative brand director Tamara De Mey: a few essentials instead of endless shades. Its sculptural, refillable case by Stéphanie D’heygere can be worn on the lips or clipped to clothes. BaseBRU had to build a brand around an object that was already “dressed” without competing with it.",
-        "ko": "Very Edie는 메이크업 아티스트 Florence Teerlinck와 크리에이티브 디렉터 Tamara De Mey가 만든 벨기에 립스틱 브랜드다. 끝없는 색상 대신 몇 가지 핵심 제품만 낸다. Stéphanie D’heygere가 디자인한 리필형 케이스는 입술에 바르거나 옷에 꽂는 브로치처럼 쓸 수 있다. 베이스 브뤼셀의 과제는 이미 ‘옷을 입은’ 오브제와 경쟁하지 않는 브랜드를 만드는 것이었다."
+        "en": "KANAL-Centre Pompidou turns a 40,000 m² former Citroën garage into a cultural complex, half of it free to enter, and opened on 28 November 2026 with more than 100,000 visitors over the weekend. BaseBRU worked with KANAL for over three years and introduced the identity in January 2026. The challenge was to connect very different experiences, from a museum show to a neighbourhood bakery, without making them look alike.",
+        "ko": "KANAL-Centre Pompidou는 4만㎡ 규모의 옛 시트로엥 차고를 복합 문화 공간으로 바꾼 곳으로, 절반은 무료로 개방된다. 2026년 11월 28일 문을 열었고 개관 주말에만 10만 명 넘게 찾았다. 베이스 브뤼셀은 3년 넘게 KANAL과 작업했고 2026년 1월 아이덴티티를 공개했다. 미술관 전시부터 동네 베이커리까지 전혀 다른 경험을 서로 닮게 만들지 않으면서 연결하는 것이 과제였다."
       },
       "decisions": [
         {
-          "en": "Red is the whole idea, not an accent: red on red, type on red, objects on red.",
-          "ko": "빨강은 포인트 컬러가 아니라 아이디어 전체다: 빨강 위의 빨강, 빨강 위의 글자, 빨강 위의 오브제."
+          "en": "The whole identity rests on one concept, \"flow and overflow\", and one variable typeface.",
+          "ko": "아이덴티티 전체를 '흐름과 넘침(flow and overflow)'이라는 하나의 콘셉트와 하나의 가변 서체 위에 세웠다."
         },
         {
-          "en": "A distinctive wordmark, a monogram and a refined typographic language.",
-          "ko": "개성 있는 워드마크, 모노그램, 정제된 타이포그래피 언어."
+          "en": "The variable typeface, developed with type designer Charlotte Rohde, moves from barely visible hairlines to exuberant, overflowing forms.",
+          "ko": "타입 디자이너 샤를로테 로데와 함께 만든 가변 서체는 거의 보이지 않는 헤어라인부터 넘쳐흐르는 과감한 형태까지 오간다."
         },
         {
-          "en": "Packaging that “knows when to make an entrance and when to leave the room”.",
-          "ko": "나설 때와 물러설 때를 아는 패키지 시스템."
+          "en": "The same system runs across the website and its interactive map, wayfinding, exhibition graphics, publications, staff uniforms and bakery packaging.",
+          "ko": "같은 체계를 웹사이트와 인터랙티브 지도, 길찾기 사인, 전시 그래픽, 출판물, 직원 유니폼, 베이커리 패키지까지 적용했다."
         },
         {
-          "en": "Art direction on close-ups, texture and materiality; website with Pablo gives the product room to move.",
-          "ko": "클로즈업·질감·소재 중심의 아트 디렉션. Pablo와 만든 웹사이트는 제품이 움직일 공간을 준다."
+          "en": "Deliberately low-tech: no screens or QR codes in public spaces, and a direct, rough-edged, \"slightly punk\" look.",
+          "ko": "일부러 로테크를 택했다. 공용 공간에는 스크린도 QR 코드도 두지 않고, 직설적이고 거칠며 '살짝 펑크한' 인상을 냈다."
         },
         {
-          "en": "The name nods to 1960s icon Edie Sedgwick.",
-          "ko": "이름은 1960년대 아이콘 에디 세지윅에서 따왔다."
+          "en": "A sonic identity by Kiosk Radio and artist Vica Pacheco became part of the venue's artistic life.",
+          "ko": "키오스크 라디오와 아티스트 비카 파체코가 만든 사운드 아이덴티티가 공간의 예술 활동 일부가 됐다."
         }
       ],
       "images": [
-        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_Thumbnail.png",
-        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_01_product.png",
-        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_02_product.png",
-        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_02_postcard.png",
-        "https://basedesign2.imgix.net/images/Very_Edie_BaseBRU_2026_03_scan_2026-11-30-181102_ycaq.jpg"
+        "https://basedesign2.imgix.net/images/Kanal_BaseBRU_2026_Campaign-3.jpg",
+        "https://basedesign2.imgix.net/images/vimeo-1255490773-thumbnail.jpg",
+        "https://basedesign2.imgix.net/images/Kanal_BaseBRU_2026_Print-1.jpg",
+        "https://basedesign2.imgix.net/images/Kanal_BaseBRU_2026_Signage-2.jpg",
+        "https://basedesign2.imgix.net/images/Kanal_BaseBRU_2026_Exhibition-1.jpg",
+        "https://basedesign2.imgix.net/images/Kanal_BaseBRU_2026_Signage-5.jpg",
+        "https://basedesign2.imgix.net/images/Kanal_BaseBRU_2026_Packaging-1.jpg"
       ],
       "embed": true,
-      "lang": "en",
-      "headline": "The art of being very.",
-      "headlineLang": "en",
-      "firstSeen": "2026-12-01"
+      "lang": "en"
     },
     {
       "id": "base-visa",
@@ -3821,56 +3907,6 @@
       "embed": true,
       "lang": "en",
       "headline": "Everywhere in the world. Everywhere in our lives.",
-      "headlineLang": "en",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "base-bvn100",
-      "studio": "basedesign",
-      "brand": "BVN",
-      "title": "BVN100",
-      "url": "https://www.basedesign.com/projects/bvn100",
-      "date": {
-        "published": null,
-        "basis": "Base Design project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "An architecture firm’s 100 years told as an open-world archive of 3D objects.",
-        "ko": "건축사무소의 100년을 3D 오브제로 된 오픈월드 아카이브로 풀었다."
-      },
-      "context": {
-        "en": "In 2026 the Australian architecture practice BVN marked 100 years since Arthur Bligh founded it in Toowoomba in 1926. After six years shaping BVN’s brand and website, Base built a centenary campaign and micro-site that brings projects, drawings, conversations and personal artefacts into public view and keeps growing after the centenary.",
-        "ko": "호주 건축사무소 BVN이 1926년 아서 블라이가 투움바에서 설립한 지 100년을 맞았다. 6년간 BVN의 브랜드와 웹사이트를 함께 만들어 온 베이스가 100주년 캠페인과 마이크로사이트를 만들었다. 프로젝트, 도면, 대화, 개인 소장품을 공개하고, 100주년 이후에도 계속 쌓이도록 설계했다."
-      },
-      "decisions": [
-        {
-          "en": "Treated as an open-world environment: part archive, part game board.",
-          "ko": "아카이브이자 게임판인 오픈월드 환경으로 설계했다."
-        },
-        {
-          "en": "A growing collection of 3D models sits on an open isometric landscape in one visual language.",
-          "ko": "계속 늘어나는 3D 모델들이 하나의 시각 언어로 아이소메트릭 지형 위에 놓인다."
-        },
-        {
-          "en": "Elastic scale: a skyscraper sits beside a gavel, a bottle or a stack of plans, giving landmarks and small traces equal standing.",
-          "ko": "스케일을 일부러 늘였다 줄였다: 고층빌딩 옆에 의사봉, 병, 도면 더미가 같은 무게로 놓인다."
-        },
-        {
-          "en": "Selecting an object opens photographs, drawings, films and conversations; related stories link discoveries.",
-          "ko": "오브제를 고르면 사진·도면·영상·대화가 열리고, 관련 이야기로 이어진다."
-        }
-      ],
-      "images": [
-        "https://basedesign2.imgix.net/images/BVN100_Cover-Media_Final.png",
-        "https://basedesign2.imgix.net/images/1812004_000_N1404_website.jpg",
-        "https://basedesign2.imgix.net/images/1812004_000_N1335.jpg",
-        "https://basedesign2.imgix.net/images/vimeo-1243502302-thumbnail.jpg",
-        "https://basedesign2.imgix.net/images/vimeo-1243502299-thumbnail.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Celebrating 100 years of collective creativity",
       "headlineLang": "en",
       "firstSeen": "2026-12-01"
     },
