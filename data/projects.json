@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-24",
   "target": {
     "total": 72,
     "asiaPerStudio": 4
@@ -93,7 +93,7 @@
       "short": "Red Antler",
       "color": "#FFC8BF",
       "order": "curated",
-      "note": "Full work index is at https://www.redantler.com/branding (50 projects, no dates; /work could not be fetched). Curated: Albert, Figure, Elm (Aug 2025) on top, Hinge and Webbys mid-list (2026-12-21)."
+      "note": "Full work index is at https://www.redantler.com/branding (50 projects, no dates). Curated: Albert, Figure, Elm on top of /branding; homepage featured list now led by BAM Labs (2026-12-24)."
     },
     {
       "id": "plusx",
@@ -464,6 +464,57 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "pentagram-macys-100th-parade",
+      "studio": "pentagram",
+      "brand": "Macy's",
+      "title": "Macy's 100th Thanksgiving Day Parade",
+      "url": "https://www.pentagram.com/work/macys-100th-thanksgiving-day-parade",
+      "source": null,
+      "headline": "A festive new identity celebrates the one hundredth edition of a beloved American tradition.",
+      "headlineLang": "en",
+      "date": {
+        "published": "2026-12-22",
+        "basis": "Date on Pentagram's dated work list (news/category/work); the project page itself shows no date. It is tagged Brand Identity, Motion Graphics & Film and Campaigns. Only one image (the centennial logo) could be read from the page.",
+        "press": []
+      },
+      "firstSeen": "2026-12-24",
+      "sum": {
+        "en": "A centennial identity for the 100th Macy's Thanksgiving Day Parade, built around Macy's red star and carried from the street to the store to screens.",
+        "ko": "100회를 맞은 메이시스 추수감사절 퍼레이드의 기념 아이덴티티다. 메이시스의 빨간 별을 중심에 두고 거리와 매장, 화면까지 이어지도록 만들었다."
+      },
+      "context": {
+        "en": "The Macy's Thanksgiving Day Parade has filled Manhattan's sidewalks every Thanksgiving morning and been broadcast nationwide, carrying on through wars, the Great Depression and a pandemic. For its 100th edition, Pentagram partner Emily Oberman's team created a festive identity that draws on Macy's archive and honours the craftspeople who have built the parade by hand.",
+        "ko": "메이시스 추수감사절 퍼레이드는 해마다 추수감사절 아침 맨해튼 거리를 메우고 전국에 중계되며, 전쟁과 대공황, 팬데믹 속에서도 이어져 왔다. 100회를 맞아 펜타그램 파트너 에밀리 오버먼 팀이 메이시스의 아카이브를 바탕으로, 퍼레이드를 손으로 만들어 온 장인들에게 경의를 표하는 축제 분위기의 아이덴티티를 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "Macy's existing red star anchors a new centennial mark.",
+          "ko": "메이시스가 원래 쓰던 빨간 별을 새 100주년 마크의 중심에 두었다."
+        },
+        {
+          "en": "The star also drives a pattern system used on title cards, social templates, retail displays and merchandise.",
+          "ko": "같은 별로 패턴 시스템을 만들어 타이틀 카드, 소셜 템플릿, 매장 디스플레이, 머천다이즈에 썼다."
+        },
+        {
+          "en": "Typography draws on decades of old Macy's newspaper ads, with bold headlines.",
+          "ko": "타이포그래피는 수십 년에 걸친 메이시스의 옛 신문 광고에서 가져와 굵은 헤드라인으로 풀었다."
+        },
+        {
+          "en": "Illustrations by Adam Nickel show marching bands, floats and balloons, inspired by Tony Sarg, who made the parade's first balloons.",
+          "ko": "애덤 니컬의 일러스트는 행진 악대, 퍼레이드 차량, 풍선을 그렸고, 퍼레이드의 첫 풍선을 만든 토니 사그에게서 영감을 받았다."
+        },
+        {
+          "en": "A campaign toolkit runs through the holiday season, from the 34th Street flagship store to screens nationwide.",
+          "ko": "캠페인 툴킷을 만들어 연말 시즌 내내 34번가 본점부터 전국의 화면까지 이어지게 했다."
+        }
+      ],
+      "images": [
+        "https://pentagram-production.imgix.net/0767807b-81d8-442d-a5bd-ff5c63f8a9fd/01_Macys_Parade_100_CS_Logo.png?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=384%2C0%2C6912%2C4320&w=900&s=94bb09c7f0f6ac7ee6702fecd3b6e6fc"
+      ],
+      "embed": false,
+      "lang": "en"
+    },
+    {
       "id": "pentagram-here-journal",
       "studio": "pentagram",
       "brand": "H.E.R.E. Journal (The Understory)",
@@ -673,62 +724,6 @@
       "headline": "Visual identity for an award celebrating the legacy of Storefront for Art and Architecture.",
       "headlineLang": "en",
       "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "pentagram-esika",
-      "studio": "pentagram",
-      "brand": "Ésika",
-      "title": "Ésika",
-      "url": "https://www.pentagram.com/work/esika",
-      "date": {
-        "published": "2026-11-26",
-        "basis": "Pentagram news listing",
-        "press": []
-      },
-      "sum": {
-        "en": "A 1970s–80s fashion-magazine logotype and a fruit-and-berry palette lift a Latin American beauty brand.",
-        "ko": "70~80년대 패션 잡지풍 로고타입과 과일·베리 팔레트로 라틴아메리카 뷰티 브랜드의 격을 끌어올렸다."
-      },
-      "context": {
-        "en": "Ésika is a Peru-based beauty company sold through a network of independent consultants, many of them women building their own businesses. Pentagram (partner Marina Willer, London) was asked to raise the identity to the quality of the products and to make one system work across every product line.",
-        "ko": "에시카는 페루 기반 뷰티 기업으로, 독립 뷰티 컨설턴트 네트워크를 통해 판매한다. 펜타그램(파트너 마리나 윌러, 런던)은 제품 품질에 걸맞게 아이덴티티를 끌어올리고, 모든 제품 라인에 통하는 하나의 시스템을 만드는 과제를 맡았다."
-      },
-      "decisions": [
-        {
-          "en": "Logotype: a bold uppercase mark customised from Blaze Type's Relais Display, referencing high-fashion magazines of the late 1970s and 1980s.",
-          "ko": "로고타입: Blaze Type의 Relais Display를 커스터마이즈한 굵은 대문자. 70년대 말~80년대 하이패션 잡지를 참조했다."
-        },
-        {
-          "en": "Secondary type: Displaay's Hellix, a variable geometric sans with enough range to flex across the portfolio.",
-          "ko": "보조 서체: Displaay의 Hellix. 가변 기하학 산세리프로, 폭넓은 스타일 덕에 제품군 전반에 맞춰 쓸 수 있다."
-        },
-        {
-          "en": "Colour: the signature red is kept; four fruit- and berry-inspired shades join it, with black, white, beige and occasional bright yellow.",
-          "ko": "컬러: 시그니처 레드는 유지하고, 과일·베리에서 온 네 가지 색과 블랙·화이트·베이지, 가끔 쓰는 밝은 옐로를 더했다."
-        },
-        {
-          "en": "Sub-brands: Colorfix (long-wear make-up) and ÉsikaPro (professional artistry) each get a distinct identity inside the system.",
-          "ko": "서브 브랜드: 롱웨어 메이크업 Colorfix와 전문가 라인 ÉsikaPro에 각각 구분되는 아이덴티티를 줬다."
-        },
-        {
-          "en": "Photography art-directed end to end by Pentagram, balancing aspirational and relatable with an editorial lens.",
-          "ko": "사진은 펜타그램이 준비부터 리터칭까지 직접 아트 디렉팅했다. 동경과 친근함 사이의 균형을 에디토리얼 시선으로 잡았다."
-        }
-      ],
-      "images": [
-        "https://pentagram-production.imgix.net/d921fbc1-19df-4321-babc-579a9ff80335/MW_Esika_01B.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=150%2C0%2C2699%2C1687&w=1500&fit=crop&dpr=2&h=935&s=0e1db3ff608e8dcaab182e0493955b74",
-        "https://pentagram-production.imgix.net/f8a26db8-60f8-4502-b71a-3bb396f38ac3/MW_Esika_02C.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=effedcc0257996a3e1f71ce8d75d6061",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_04.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=935666cb9715349456a1e40166b42da2",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=f38a21b5fdb41187d82768cf87438f41",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_07.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=b613198896caa43f865be32024d9cbd8",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_08.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=f6a1b59660f7fc701bc6f553ce2a3207",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_10.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=9ea8e6874082465ef4eeb334c1996fdf"
-      ],
-      "embed": false,
-      "lang": "en",
-      "headline": "Brand identity and photoshoot art direction for the Latin American beauty brand.",
-      "headlineLang": "en",
-      "firstSeen": "2026-12-01"
     },
     {
       "id": "koto-aws",
@@ -1501,6 +1496,62 @@
       "headline": "How can you evolve packaging to work harder for you and your customers?",
       "headlineLang": "en",
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "ra-bam-labs",
+      "studio": "redantler",
+      "brand": "BAM Labs",
+      "title": "BAM Labs",
+      "url": "https://www.redantler.com/work/bam-labs",
+      "source": null,
+      "headline": "BAM Labs Arrives in New York City",
+      "headlineLang": "en",
+      "date": {
+        "published": null,
+        "basis": "Red Antler's page states no project date (footer © 2026 only). It leads the featured work list on redantler.com.",
+        "press": []
+      },
+      "firstSeen": "2026-12-24",
+      "sum": {
+        "en": "Brand and New York launch for BAM Labs, a guided group strength-training studio, built on persistence and a three-punch symbol for progressive overload.",
+        "ko": "그룹 근력 운동 스튜디오 BAM Labs의 브랜드와 뉴욕 론칭 작업이다. ‘끈기’를 축으로, 점진적 과부하를 세 번의 펀치로 표현한 심볼을 만들었다."
+      },
+      "context": {
+        "en": "BAM Labs is a guided group strength-training studio that started in Mexico City, Torrejón and Madrid and is now opening in New York. Red Antler built the brand around persistence and launched the New York studio with an out-of-home campaign, followed by social content.",
+        "ko": "BAM Labs는 멕시코시티, 토레혼, 마드리드에서 시작한 코치 주도형 그룹 근력 운동 스튜디오로, 이번에 뉴욕에 진출했다. 레드 앤틀러는 ‘끈기’를 중심으로 브랜드를 세우고, 옥외 광고 캠페인과 이어지는 소셜 콘텐츠로 뉴욕 스튜디오를 알렸다."
+      },
+      "decisions": [
+        {
+          "en": "The symbol brings progressive overload to life as three punches, each landing louder than the one before.",
+          "ko": "심볼은 점진적 과부하를 세 번의 펀치로 표현했다. 펀치는 갈수록 더 크게 꽂힌다."
+        },
+        {
+          "en": "The brand idea is persistence, carried through atmospheric art direction and bold copy.",
+          "ko": "브랜드의 핵심 개념은 ‘끈기’이고, 분위기 있는 아트 디렉션과 대담한 카피로 풀었다."
+        },
+        {
+          "en": "The launch out-of-home campaign takes its cue from ancient Greek statues and ran across SoHo, NoHo and Flatiron.",
+          "ko": "론칭 옥외 광고는 고대 그리스 조각상에서 영감을 받아 소호, 노호, 플랫아이언 일대에 걸렸다."
+        },
+        {
+          "en": "Social content followed the OOH launch; Red Antler also handled messaging, content production and UX design.",
+          "ko": "옥외 광고 뒤에 소셜 콘텐츠가 이어졌고, 레드 앤틀러는 메시지, 콘텐츠 제작, UX 디자인까지 맡았다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/6q3eaif3/production/fc18a21516e4da36f2cfbf4aa611cff055a64fc2-4224x2376.jpg?fm=webp&w=3840&q=75",
+        "https://cdn.sanity.io/images/6q3eaif3/production/c03c3be2a2b721d721271cc6865f009423fcf2d4-3186x3984.jpg?fm=webp&w=3840&q=75",
+        "https://cdn.sanity.io/images/6q3eaif3/production/7cf57b2b30d469a92edc59fc9bf8905257f9f3cc-1824x2304.jpg?fm=webp&w=3840&q=75",
+        "https://cdn.sanity.io/images/6q3eaif3/production/7798b38962ab2ab2a4cb1d046bd197bf0cd0e5aa-5800x3263.jpg?fm=webp&w=3840&q=75",
+        "https://cdn.sanity.io/images/6q3eaif3/production/f92e7276edf9287f84a1cec75abbe55249ccfefc-4394x2472.jpg?fm=webp&w=3840&q=75",
+        "https://cdn.sanity.io/images/6q3eaif3/production/6d52d96d2b3d0e9649f38b69bdc44b4b7e4e9989-2970x1670.jpg?fm=webp&w=3840&q=75"
+      ],
+      "video": {
+        "type": "mp4",
+        "src": "https://cdn.sanity.io/files/6q3eaif3/production/5faf36023d05b4773c45bdbabafbf7b0c226736a.mp4"
+      },
+      "embed": true,
+      "lang": "en"
     },
     {
       "id": "ra-webbys",
@@ -2958,64 +3009,6 @@
       "video": {
         "type": "mp4",
         "src": "https://cdn.sanity.io/files/6q3eaif3/production/de8dce8c3a4bdff95e39788d175b958980920999.mp4"
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "mother-keen",
-      "studio": "mother",
-      "brand": "Keen",
-      "title": "Keen",
-      "url": "https://www.motherdesign.com/work/keen",
-      "date": {
-        "published": null,
-        "basis": "Mother Design project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "Psychics as wellness: a maximalist illustrated world and circular motifs instead of sterile wellness minimalism.",
-        "ko": "심령 상담을 웰니스로: 무균실 같은 미니멀리즘 대신 맥시멀한 일러스트 세계와 원형 모티프."
-      },
-      "context": {
-        "en": "Keen connects people to psychics online and had a loyal but niche following over 25 years. The brief was to make talking to a psychic feel as natural as a mindfulness app — redefining the category, not just the brand. Research showed people value psychics for their humanity and fresh perspective, not prediction.",
-        "ko": "킨은 25년간 충성도 높지만 좁은 팬층을 가진 온라인 심령 상담 플랫폼이다. 과제는 심령 상담을 명상 앱처럼 자연스럽게 느끼게 하는 것, 즉 브랜드가 아니라 카테고리를 다시 정의하는 일이었다. 리서치 결과 사람들은 예언보다 상담사의 인간미와 다른 관점을 원했다."
-      },
-      "decisions": [
-        {
-          "en": "An immersive illustrated “tapestry”, made with María Jesús Contreras, weaves spiritual symbols into everyday scenes.",
-          "ko": "일러스트레이터 마리아 헤수스 콘트레라스와 함께, 일상 장면에 영적 상징을 엮은 거대한 일러스트 세계를 만들었다."
-        },
-        {
-          "en": "Circles act as the compass of the identity, drawn from astronomy, astrology and the overview effect.",
-          "ko": "천문학, 점성술, ‘오버뷰 이펙트’에서 가져온 원이 아이덴티티의 나침반 역할을 한다."
-        },
-        {
-          "en": "Colourful framing devices crop and spotlight relatable moments.",
-          "ko": "컬러풀한 프레임 장치로 공감 가는 순간을 잘라 보여 준다."
-        },
-        {
-          "en": "The wordmark combines sweeping curves with symmetrical letterforms and softened junctions.",
-          "ko": "워드마크는 크게 휘는 곡선과 대칭 글자, 부드럽게 처리한 이음새를 결합했다."
-        },
-        {
-          "en": "Deliberately maximalist, in contrast to the minimal look of most wellness tech.",
-          "ko": "대부분의 웰니스 테크가 미니멀한 것과 반대로 의도적으로 맥시멀하게 갔다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/a7img0jk/production/355bbe6a6dbda17ab8bfc46ba44e808e0671f0cc-2816x1576.png",
-        "https://cdn.sanity.io/images/a7img0jk/production/eb7e810e54dca4dfb91d423b194abdf99868b14a-2160x1223.png",
-        "https://cdn.sanity.io/images/a7img0jk/production/2df5622b0990038e5c3c9d1947e456ca42c4f3ba-1731x1152.png",
-        "https://cdn.sanity.io/images/a7img0jk/production/39f11f655961632d8ae6bc8ecb9f2fa8cf7f7c95-1392x1958.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Taking psychic services from a niche audience to a mass-wellness audience",
-      "headlineLang": "en",
-      "video": {
-        "type": "vimeo",
-        "id": "1225566163",
-        "ratio": 1.775
       },
       "firstSeen": "2026-12-01"
     },
