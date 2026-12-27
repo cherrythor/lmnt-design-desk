@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-28",
   "target": {
     "total": 72,
     "asiaPerStudio": 4
@@ -50,7 +50,7 @@
       "name": "Further",
       "region": "global",
       "work": "https://www.further.group/work",
-      "note": "formerly DesignStudio Projects mixed with themed collections, no dates (2026-12-10).",
+      "note": "formerly DesignStudio. Projects mixed with themed collections, no dates. Trustpilot (2026, per Further's dated news interview) sits at #6 below older work, so newer work is not always on top (2026-12-28).",
       "short": "Further",
       "color": "#E6DCFF",
       "order": "curated"
@@ -83,7 +83,7 @@
       "short": "Mother",
       "color": "#CCF0EE",
       "order": "curated",
-      "note": "Homepage list not chronological: Fhirst (2025) above M&S and Purple Garden (2026) (2026-12-14)."
+      "note": "Homepage list not chronological: now MLB, Keen (Sept 2026 launch, newly 2nd), Fhirst (2025), M&S, Purple Garden (2026), MarketWatch, Brooklyn Org (2026-12-28)."
     },
     {
       "id": "redantler",
@@ -161,7 +161,7 @@
       "short": "Tom&Nick",
       "color": "#F7E5C4",
       "order": "curated",
-      "note": "No dates; BIBLIAN moved above Torriden, Adorish, THERAWAVE, then BYSEC and a run of 'coming soon' entries; new work gets inserted at the top (2026-12-21)."
+      "note": "No dates; BIBLIAN moved above Torriden, Adorish, THERAWAVE, then BYSEC and a run of 'coming soon' entries; new work gets inserted at the top (2026-12-21). Torriden now labelled 'Coming Soon' in the grid, but /torriden is still a full case study (2026-12-28)."
     },
     {
       "id": "okgo",
@@ -859,6 +859,78 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "mother-keen",
+      "studio": "mother",
+      "brand": "Keen",
+      "title": "Keen",
+      "url": "https://www.motherdesign.com/work/keen",
+      "source": null,
+      "headline": "Taking psychic services from a niche audience to a mass-wellness audience",
+      "headlineLang": "en",
+      "date": {
+        "published": null,
+        "basis": "The Mother Design case study shows no date (only services, the industry 'Spiritual Wellness' and credits). The rebrand launched in September 2026, when LBB and Creative Boom covered it on 2026-09-10. It now sits second on Mother's homepage work list, between MLB and Fhirst.",
+        "press": [
+          {
+            "outlet": "LBB Online",
+            "date": "2026-09-10",
+            "url": "https://lbbonline.com/news/Keen-Repositions-Psychic-and-Spiritual-Services-for-Modern-Wellbeing-Era"
+          },
+          {
+            "outlet": "Creative Boom",
+            "date": "2026-09-10",
+            "url": "https://www.creativeboom.com/news/mother-design-gives-psychic-platform-keen-a-folk-art-rebrand-that-takes-on-minimalist-wellness/"
+          }
+        ]
+      },
+      "firstSeen": "2026-12-28",
+      "sum": {
+        "en": "A rebrand that takes the online psychic platform Keen from a niche following to a mass-wellness audience, built on a dense folk-art illustration world, circles and earthy reds.",
+        "ko": "온라인 심령 상담 플랫폼 킨을 소수 마니아층에서 대중적인 웰니스 브랜드로 넓힌 리브랜딩이다. 촘촘한 포크아트풍 일러스트 세계와 원, 흙빛 빨강을 바탕으로 했다."
+      },
+      "context": {
+        "en": "Keen, run by Ingenio for over 25 years, connects people with psychic advisors but had a loyal, niche audience. Mother Design was asked to make talking to a psychic feel as ordinary as using a mindfulness app or checking a horoscope. Research showed people value psychics for their humanity and a fresh perspective rather than predictions, so the brand presents human guidance as an everyday wellbeing tool.",
+        "ko": "인제니오가 25년 넘게 운영해 온 킨은 사람들을 심령 상담사와 연결해 주는 서비스지만, 충성도는 높아도 이용층이 좁았다. 마더 디자인은 심령 상담을 마음챙김 앱이나 별자리 운세처럼 평범한 일로 느끼게 해 달라는 의뢰를 받았다. 조사해 보니 사람들은 예언보다 상담사의 인간미와 새로운 관점을 더 중요하게 여겼고, 그래서 브랜드는 사람의 조언을 일상의 웰빙 도구로 내세운다."
+      },
+      "decisions": [
+        {
+          "en": "Illustrator María Jesús Contreras drew a vast digital 'tapestry' in a folk-art style, mixing cityscapes, countryside, everyday scenes, surreal touches and spiritual symbols. It is deliberately dense, a contrast to minimalist wellness design.",
+          "ko": "일러스트레이터 마리아 헤수스 콘트레라스가 포크아트풍의 거대한 디지털 '태피스트리'를 그렸다. 도시와 시골 풍경, 일상 장면, 초현실적 요소, 영적 상징을 섞었고, 미니멀한 웰니스 디자인과 대비되도록 일부러 빽빽하게 채웠다."
+        },
+        {
+          "en": "Scenes and symbols are cut out of the tapestry as micro-illustrations for the app, ads and social posts, and the website lets users zoom in and out of the landscape instead of scrolling.",
+          "ko": "태피스트리에서 장면과 상징을 떼어 내 앱, 광고, 소셜 게시물용 작은 일러스트로 쓰고, 웹사이트에서는 스크롤 대신 풍경을 확대·축소하며 둘러보게 했다."
+        },
+        {
+          "en": "Circles are the organising device, framing imagery and echoing astronomy and astrology. They also shape the curves and symmetrical letterforms of the wordmark and small icons.",
+          "ko": "원이 전체를 정리하는 장치로, 이미지를 담는 틀이 되고 천문학과 점성술을 떠올리게 한다. 워드마크의 곡선과 대칭 글자꼴, 작은 아이콘에도 원형이 이어진다."
+        },
+        {
+          "en": "Typography pairs three cuts of the carved-serif typeface Season with a humanist sans serif for clarity on screens.",
+          "ko": "타이포그래피는 새긴 듯한 세리프체 시즌(Season)의 세 가지 굵기에 화면에서 잘 읽히는 휴머니스트 산세리프를 짝지었다."
+        },
+        {
+          "en": "The main palette is earthy reds such as red ochre and burnt umber, drawn from some of the earliest pigments in human art, with brighter digital colours to support the illustrations.",
+          "ko": "주 색상은 인류 미술의 가장 오래된 안료에서 가져온 레드 오커, 번트 엄버 같은 흙빛 빨강이고, 일러스트를 받쳐 주는 밝은 디지털 색을 보조로 쓴다."
+        },
+        {
+          "en": "A warm, reassuring and conversational tone of voice is paired with photography of the real advisors, setting human guidance apart from AI alternatives.",
+          "ko": "따뜻하고 안심되는 대화체 말투에 실제 상담사들을 찍은 사진을 더해, AI 서비스와 다른 사람의 조언임을 강조했다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/a7img0jk/production/355bbe6a6dbda17ab8bfc46ba44e808e0671f0cc-2816x1576.png",
+        "https://cdn.sanity.io/images/a7img0jk/production/3a42f69f535418530660ad3c08efdaa50031e6d6-2816x1576.png",
+        "https://cdn.sanity.io/images/a7img0jk/production/27698707cb1f154c19f643490a7a5cf9d1a437d8-2328x1310.png",
+        "https://cdn.sanity.io/images/a7img0jk/production/992a67ea894d0dcff8b05ec10af88dcb1783c133-2816x1665.png",
+        "https://cdn.sanity.io/images/a7img0jk/production/cd87580d37c6ab95e34ca31fe890fe583c735d44-1392x1748.png",
+        "https://cdn.sanity.io/images/a7img0jk/production/2df5622b0990038e5c3c9d1947e456ca42c4f3ba-1731x1152.png",
+        "https://cdn.sanity.io/images/a7img0jk/production/22ba8c81e1eab28a9100370aa2d0f28f370423c0-2816x1576.png"
+      ],
+      "embed": true,
+      "lang": "en"
+    },
+    {
       "id": "mother-mlb",
       "studio": "mother",
       "brand": "Major League Baseball",
@@ -1282,6 +1354,67 @@
         "src": "https://videos.ctfassets.net/4rnblstkg79m/1NLrEDiKE9KkvlgBnmOAbY/422a5b601062c5312b8af15a920c48e8/DKT_CS_01_Header_Footage_3000x2000_1.mp4"
       },
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "further-trustpilot",
+      "studio": "further",
+      "brand": "Trustpilot",
+      "title": "Trustpilot",
+      "url": "https://www.further.group/work/trustpilot",
+      "source": null,
+      "headline": "Millions of voices making trust visible",
+      "headlineLang": "en",
+      "date": {
+        "published": null,
+        "basis": "The Further project page states no date. Further's news interview about the work ('One Voice, Millions Strong: Evolving the Trustpilot Brand') is dated only 2026, and no press coverage of the Further identity was found.",
+        "press": []
+      },
+      "firstSeen": "2026-12-28",
+      "sum": {
+        "en": "A brand identity and design system for review platform Trustpilot, built on its star rating and the voices of real customers.",
+        "ko": "리뷰 플랫폼 트러스트파일럿의 브랜드 아이덴티티와 디자인 시스템이다. 별점과 실제 고객의 목소리를 바탕으로 만들었다."
+      },
+      "context": {
+        "en": "Further frames trust as something that builds up from many individual experiences rather than one opinion, and built the identity around that idea of single voices adding up to a bigger picture. In Further's own interview the team describes the work as an evolution, not a replacement: the star rating stays the core asset, and the aim was to restore its meaning.",
+        "ko": "퍼더는 신뢰를 한 사람의 의견이 아니라 수많은 개별 경험이 쌓여 생기는 것으로 보고, 하나하나의 목소리가 모여 큰 그림이 된다는 생각을 중심으로 아이덴티티를 만들었다. 퍼더의 인터뷰에서 팀은 이 작업을 교체가 아닌 진화라고 설명한다. 별점을 핵심 자산으로 그대로 두고 그 의미를 되살리는 것이 목표였다."
+      },
+      "decisions": [
+        {
+          "en": "The star rating's proportions and square shape become the base of a visual system of blocks, layouts and behaviours.",
+          "ko": "별점의 비율과 정사각형 형태를 블록, 레이아웃, 움직임으로 이루어진 시각 시스템의 바탕으로 삼았다."
+        },
+        {
+          "en": "Reviews, ratings and content blocks are core assets, putting real customer experiences at the centre of layouts.",
+          "ko": "리뷰, 별점, 콘텐츠 블록을 핵심 자산으로 두어 실제 고객 경험이 레이아웃의 중심에 오게 했다."
+        },
+        {
+          "en": "A 'Signal Device' breaks colour, imagery and type into expressive signals that highlight key stories and moments across the customer journey.",
+          "ko": "'시그널 디바이스'는 색, 이미지, 타이포그래피를 표현적인 신호로 쪼개 고객 여정 곳곳에서 중요한 이야기와 순간을 강조한다."
+        },
+        {
+          "en": "The Trustpilot Sans typeface carries both large headlines and functional information.",
+          "ko": "트러스트파일럿 산스 서체 하나로 큰 헤드라인과 기능적인 정보를 모두 소화한다."
+        },
+        {
+          "en": "Photography favours warm, authentic, relatable moments that feel curated rather than staged.",
+          "ko": "사진은 연출된 느낌보다 골라낸 듯한, 따뜻하고 진솔하며 공감 가는 순간을 담는다."
+        },
+        {
+          "en": "The system is applied across product, campaigns, business and consumer touchpoints under the goal of 'Trustpilot everywhere', with looping motion on most sections of the page.",
+          "ko": "'어디에나 트러스트파일럿'이라는 목표 아래 제품, 캠페인, 기업용·소비자용 접점 전반에 시스템을 적용했고, 페이지 대부분의 섹션은 반복 재생되는 모션으로 보여준다."
+        }
+      ],
+      "images": [
+        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6ae0967854c8ca1c52f88d98_signal-of-trust-1793103255909.jpg",
+        "https://further.b-cdn.net/Work%20CMS/Trustpilot/06_Trustpilot_CS.jpg",
+        "https://further.b-cdn.net/Work%20CMS/Trustpilot/07_Trustpilot_CS.jpg",
+        "https://further.b-cdn.net/Work%20CMS/Trustpilot/08_Trustpilot_CS.jpg",
+        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6ae095b3d1990f9fbc9a7e8e_Trustpilot_Laptop.jpg",
+        "https://further.b-cdn.net/Work%20CMS/Trustpilot/20_Trustpilot_CS.png",
+        "https://further.b-cdn.net/Work%20CMS/Trustpilot/26_Trustpilot_CS.png"
+      ],
+      "embed": true,
+      "lang": "en"
     },
     {
       "id": "further-krafton",
@@ -2736,175 +2869,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "further-eurostar",
-      "studio": "further",
-      "brand": "Eurostar",
-      "title": "Eurostar",
-      "url": "https://www.further.group/work/eurostar",
-      "date": {
-        "published": null,
-        "basis": "Further project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "Eurostar and Thalys merge under one brand, and the new symbol gives Eurostar “its star back”.",
-        "ko": "유로스타와 탈리스가 하나의 브랜드로 합쳐지며, 새 심볼로 유로스타가 ‘별을 되찾았다’."
-      },
-      "context": {
-        "en": "Eurostar merged with Thalys in 2022 and set out to become a single brand by the end of 2023, aiming to double passengers to 30 million a year by 2030. Further ran workshops with both companies to carry the essence of each into one identity and design system.",
-        "ko": "유로스타는 2022년 탈리스와 합병해 2023년 말까지 단일 브랜드가 되기로 했고, 2030년까지 연간 승객을 3,000만 명으로 두 배 늘리는 목표를 세웠다. Further는 두 회사와 워크숍을 거쳐 각자의 본질을 하나의 아이덴티티와 디자인 시스템으로 묶었다."
-      },
-      "decisions": [
-        {
-          "en": "Brand idea and creative platform: “Spark New”.",
-          "ko": "브랜드 아이디어이자 크리에이티브 플랫폼은 ‘Spark New’."
-        },
-        {
-          "en": "The new symbol combines the Eurostar E with a star — a new north star for the brand.",
-          "ko": "새 심볼은 유로스타의 E와 별을 합친 형태로, 브랜드의 새로운 북극성 역할을 한다."
-        },
-        {
-          "en": "The bespoke wordmark nods to the 1994 version with lowercase italic letterforms.",
-          "ko": "전용 워드마크는 소문자 이탤릭으로 1994년 버전을 떠올리게 했다."
-        },
-        {
-          "en": "“The Spark” breaks out of the symbol as a graphic device across livery, stations, web, apps, social and TV.",
-          "ko": "‘스파크’는 심볼에서 떨어져 나와 열차 외관, 역사, 웹·앱, 소셜, TV 광고까지 쓰이는 그래픽 장치가 된다."
-        },
-        {
-          "en": "In motion the Spark rotates, extrudes and drops into place, working like a navigational compass.",
-          "ko": "모션에서는 스파크가 회전하고 튀어나오고 제자리에 떨어지며 방향을 알려 주는 나침반처럼 움직인다."
-        }
-      ],
-      "images": [
-        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/686be91c336756e5de231509_FeatureImage1_Eurostar_DesignStudio.jpg",
-        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/689380e2e526b67a5e7d96da_4%20Eurostar_casestudy_RESIZED.png",
-        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/68aee7a98e9f38519fe4e044_5%20Eurostar_casestudy_RESIZED-min.jpg",
-        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6893821de526b67a5e7ea33e_10_Eurostar%20RESIZED.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Merging rail giants with a spark",
-      "headlineLang": "en",
-      "video": {
-        "type": "mp4",
-        "src": "https://player.vimeo.com/progressive_redirect/playback/853368596/rendition/1080p/file.mp4?loc=external&signature=e4305d083ff9b357d3d620c6b15c6d05edd5ee10d43895dd6bd9c91a8bcc5530"
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "saffron-cupra",
-      "studio": "saffron",
-      "brand": "CUPRA",
-      "title": "CUPRA",
-      "url": "https://saffron-consultants.com/work/cupra",
-      "date": {
-        "published": null,
-        "basis": "Saffron project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "Saffron gives fast-growing CUPRA guardrails so its rebellious edge stays recognisable at global scale.",
-        "ko": "급성장한 쿠프라에 ‘가드레일’을 줘서, 반항적인 개성이 전 세계 규모에서도 알아보이게 했다."
-      },
-      "context": {
-        "en": "Born inside the Volkswagen Group in 2018, CUPRA became a design-led brand and overtook its former parent SEAT in annual deliveries. Expansion across markets, products and partnerships made the brand harder to recognise, so Saffron worked on strategy, architecture, identity and a delivery system.",
-        "ko": "2018년 폭스바겐 그룹 안에서 태어난 쿠프라는 디자인 중심 브랜드로 성장해 연간 판매량에서 모기업이었던 세아트를 넘어섰다. 시장·제품·제휴가 늘면서 브랜드가 흐려지자, 사프란은 전략, 브랜드 아키텍처, 아이덴티티, 운영 체계를 함께 다뤘다."
-      },
-      "decisions": [
-        {
-          "en": "Strategy protects the “instinct” that made CUPRA distinctive while adding rules for scale.",
-          "ko": "쿠프라를 특별하게 만든 ‘본능’은 지키면서, 규모에 필요한 규칙을 더하는 전략을 세웠다."
-        },
-        {
-          "en": "Clear guardrails let fast-moving teams stay coherent across cultures and touchpoints.",
-          "ko": "빠르게 움직이는 팀이 문화권과 접점이 달라도 일관되게 만들 수 있도록 명확한 가드레일을 두었다."
-        },
-        {
-          "en": "Recognisability was treated as just as important as design expression.",
-          "ko": "디자인 표현만큼 ‘알아보기 쉬움’을 중요한 목표로 삼았다."
-        },
-        {
-          "en": "A brand system and delivery system were built so the identity can be rolled out consistently.",
-          "ko": "아이덴티티를 일관되게 전개할 수 있도록 브랜드 시스템과 운영 체계를 함께 만들었다."
-        }
-      ],
-      "images": [
-        "https://saffron.imgix.net/Case-Studies/Cupra_CS/Cupra_CS_Brand-Awareness_1.png",
-        "https://saffron.imgix.net/Case-Studies/Cupra_CS/Cupra_CS_Overview_2.png",
-        "https://saffron.imgix.net/Case-Studies/Cupra_CS/Latest/Cupra_CS_Brand-awareness_1.1.png",
-        "https://saffron.imgix.net/Case-Studies/Cupra_CS/Cupra_CS_Instinct_2.png",
-        "https://saffron.imgix.net/Case-Studies/Cupra_CS/Latest/Cupra_CS_Brand-systems_3.1.png",
-        "https://saffron.imgix.net/Case-Studies/Cupra_CS/Latest/Cupra_CS_Edge_5.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "The impulse of a new generation",
-      "headlineLang": "en",
-      "video": {
-        "type": "vimeo",
-        "id": "1168032878",
-        "ratio": 1.775
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "saffron-galp",
-      "studio": "saffron",
-      "brand": "Galp",
-      "title": "Galp",
-      "url": "https://saffron-consultants.com/work/galp",
-      "date": {
-        "published": null,
-        "basis": "Saffron project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "Galp drops the flame from its wordmark to become a multi-energy brand, keeping only its heritage orange.",
-        "ko": "갈프가 워드마크에서 불꽃을 떼어 내고 멀티 에너지 브랜드가 됐다. 남긴 것은 유산인 오렌지색."
-      },
-      "context": {
-        "en": "Galp dates back to Lisbon’s gas street lighting in 1846 and is now an integrated operator combining many energy sources. Saffron repositioned it from an oil-and-gas legacy to a people-centred partner that powers everyday life, under the idea “Heart of Communities”.",
-        "ko": "갈프는 1846년 리스본의 가스 가로등에서 시작해, 지금은 여러 에너지원을 함께 다루는 통합 에너지 기업이다. 사프란은 석유·가스 이미지에서 벗어나 일상을 움직이는 사람 중심의 파트너로 위치를 바꾸고, ‘Heart of Communities’라는 아이디어로 묶었다."
-      },
-      "decisions": [
-        {
-          "en": "The flame symbol was removed from the wordmark so the name stands on its own, not tied to one kind of energy.",
-          "ko": "워드마크에서 불꽃 심볼을 빼, 특정 에너지 하나에 묶이지 않고 이름만으로 서게 했다."
-        },
-        {
-          "en": "Heritage orange is kept for equity and expanded into a richer palette for wider audiences.",
-          "ko": "자산인 오렌지는 유지하고, 더 넓은 대상과 맥락을 위해 팔레트를 풍부하게 늘렸다."
-        },
-        {
-          "en": "A system of biomorphic shapes stands for the constant flux of energy sources.",
-          "ko": "유기적인 형태 시스템으로 계속 바뀌는 에너지원의 흐름을 표현했다."
-        },
-        {
-          "en": "Icons, type, animation and art direction work as one language around “Heart of Communities”.",
-          "ko": "아이콘, 서체, 애니메이션, 아트 디렉션이 모두 ‘Heart of Communities’ 아래 하나의 언어로 움직인다."
-        }
-      ],
-      "images": [
-        "https://saffron.imgix.net/Case-Studies/Galp_CS/Galp_CS_Overview_1_4x.webp",
-        "https://saffron.imgix.net/Case-Studies/Galp_CS/Galp_CS_Progress_3_4x.webp",
-        "https://saffron.imgix.net/Case-Studies/Galp_CS/Galp_CS_Language_7_4x.webp",
-        "https://saffron.imgix.net/Case-Studies/Galp_CS/Galp_CS_Shape-Shifting_2_4x.webp",
-        "https://saffron.imgix.net/Case-Studies/Galp_CS/Galp_CS_Room-to-grow_2_4x.webp",
-        "https://saffron.imgix.net/Case-Studies/Galp_CS/Galp_CS_Room-to-grow_6_4x.webp"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Evolving energy for life",
-      "headlineLang": "en",
-      "video": {
-        "type": "vimeo",
-        "id": "1189101273",
-        "ratio": 1.775
-      },
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "koto-oxford-street",
       "studio": "koto",
       "brand": "Oxford Street",
@@ -2957,59 +2921,6 @@
       "lang": "en",
       "headline": "Where London meets culture",
       "headlineLang": "en",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "ra-hinge",
-      "studio": "redantler",
-      "brand": "Hinge",
-      "title": "Hinge",
-      "url": "https://www.redantler.com/work/hinge",
-      "date": {
-        "published": null,
-        "basis": "Red Antler project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "“Designed to be Deleted”: Hinge’s app-icon mascot meets its end every time a couple hits it off.",
-        "ko": "‘지우려고 만든 앱’: 커플이 맺어질 때마다 앱 아이콘 캐릭터가 최후를 맞는다."
-      },
-      "context": {
-        "en": "Hinge wanted to pull away from swipe-driven competitors and be where good people make meaningful connections. Red Antler evolved the brand as Hinge rebuilt its interface, then, after the Match Group acquisition, created a campaign that told the world Hinge wants to get you off the apps.",
-        "ko": "힌지는 스와이프 중심의 경쟁 앱과 거리를 두고, 좋은 사람들이 의미 있는 관계를 만드는 곳이 되고 싶었다. 레드앤틀러는 힌지가 인터페이스를 다시 만드는 동안 브랜드를 함께 진화시켰고, 매치그룹 인수 뒤에는 ‘앱을 떠나게 하는 게 목표’라는 메시지를 캠페인으로 풀었다."
-      },
-      "decisions": [
-        {
-          "en": "The brand evolved alongside a new interface that moved away from swiping and snap judgements.",
-          "ko": "스와이프와 순간 판단에서 벗어난 새 인터페이스와 함께 브랜드를 다듬었다."
-        },
-        {
-          "en": "Campaign idea “Designed to be Deleted” states the product’s goal outright.",
-          "ko": "‘Designed to be Deleted’라는 캠페인 아이디어로 제품의 목표를 그대로 말했다."
-        },
-        {
-          "en": "Hingie, an anthropomorphic app icon, dramatically meets its demise each time a couple connects.",
-          "ko": "앱 아이콘을 의인화한 ‘힝기’가 커플이 맺어질 때마다 극적으로 사라진다."
-        },
-        {
-          "en": "Three campaign waves followed, including international expansion and a Gen Z version voiced by TikTok creators.",
-          "ko": "해외 확장, 틱톡 크리에이터가 내레이션한 Z세대 버전까지 세 차례 이어졌다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/6q3eaif3/production/ef99e6e92a7c2ee83824ca5cd09417f7f6356858-2560x1707.png",
-        "https://cdn.sanity.io/images/6q3eaif3/production/8c4167036e92229e88ee85cb1cfb318263b607b2-2560x1440.png",
-        "https://cdn.sanity.io/images/6q3eaif3/production/c34c1b9e3bfd085544e7598a160ca1fca094ffd2-2560x1439.png",
-        "https://cdn.sanity.io/images/6q3eaif3/production/741504ed277afab7f181e7b24018a0132fa55d9c-2560x3200.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "A dating app that brings love back to the category",
-      "headlineLang": "en",
-      "video": {
-        "type": "mp4",
-        "src": "https://cdn.sanity.io/files/6q3eaif3/production/de8dce8c3a4bdff95e39788d175b958980920999.mp4"
-      },
       "firstSeen": "2026-12-01"
     },
     {
@@ -3763,6 +3674,156 @@
       "headline": null,
       "headlineLang": null,
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "base-the-hyundai-hi",
+      "studio": "basedesign",
+      "brand": "The Hyundai",
+      "title": "The Hyundai Hi",
+      "titleKo": "더현대 하이",
+      "url": "https://www.basedesign.com/projects/-the-hyundai-hi",
+      "source": null,
+      "headline": "A GEM OF AN APP",
+      "headlineLang": "en",
+      "date": {
+        "published": null,
+        "basis": "The Base Design case study states no project year (only the footer's © 2026 and 2026 image filenames). Base's dated press page lists coverage from July 2026: WWD on 2026-07-08 and Creative Review on 2026-07-09.",
+        "press": [
+          {
+            "outlet": "WWD",
+            "date": "2026-07-08",
+            "url": "https://wwd.com/business-news/retail/south-korean-the-hyundai-launches-experimental-e-commerce-1239057492/"
+          },
+          {
+            "outlet": "Creative Review",
+            "date": "2026-07-09",
+            "url": "https://www.creativereview.co.uk/the-hyundai-hi-online-shopping-app-base-design/"
+          },
+          {
+            "outlet": "Retail Brew",
+            "date": "2026-07-22",
+            "url": "https://www.retailbrew.com/stories/move-over-faster-checkout-this-iconic-south-korean-department-store-wants-shoppers-to-linger"
+          },
+          {
+            "outlet": "Forbes",
+            "date": "2026-09-21",
+            "url": "https://www.forbes.com/sites/sharonedelson/2026/09/21/korean-retailer-the-hyundai-launches-immersive-digital-platform/"
+          }
+        ]
+      },
+      "firstSeen": "2026-12-28",
+      "sum": {
+        "en": "A digital brand and shopping app for The Hyundai department store, called HiHi, that swaps search-and-compare for discovering, collecting and sharing, built around collectible 'gems'.",
+        "ko": "더현대 백화점의 디지털 브랜드이자 쇼핑 앱 '하이하이(HiHi)'다. 검색하고 비교하는 쇼핑 대신 발견하고 모으고 공유하는 경험을 내세우며, 모을 수 있는 '보석'을 중심에 두었다."
+      },
+      "context": {
+        "en": "Korean e-commerce competes on speed and price, where a premium department store struggles to keep its hospitality and curation. Ten years after naming The Hyundai, Base Design (BaseNYC) returned to create a mobile platform meant to compete with feeds and content platforms rather than other stores. The page reports 700,000 users in the first month.",
+        "ko": "한국 이커머스는 속도와 가격으로 경쟁하기 때문에, 프리미엄 백화점이 특유의 환대와 큐레이션을 지키기 어렵다. 더현대의 이름을 지은 지 10년 만에 베이스 디자인(BaseNYC)이 다시 맡아, 다른 백화점이 아니라 피드와 콘텐츠 플랫폼과 겨루는 모바일 플랫폼을 만들었다. 케이스 스터디에 따르면 첫 달 사용자가 70만 명이었다."
+      },
+      "decisions": [
+        {
+          "en": "The digital brand is named HiHi, a playful, welcoming name; Base also handled the naming and copywriting.",
+          "ko": "디지털 브랜드 이름은 장난스럽고 반가운 느낌의 '하이하이'로, 네이밍과 카피라이팅도 베이스가 맡았다."
+        },
+        {
+          "en": "A glossy, tactile 'gem' icon is the core device: users collect gems while browsing, and the gems shape their feed.",
+          "ko": "반짝이고 손에 잡힐 듯한 '보석' 아이콘이 핵심 장치다. 사용자는 둘러보면서 보석을 모으고, 모은 보석이 피드를 바꾼다."
+        },
+        {
+          "en": "About 3,000 brands are organised as shop-in-shops and curated rooms, with tastemaker features and a personal 'Me Space' room; tagging products is framed as self-expression.",
+          "ko": "약 3,000개 브랜드를 숍인숍과 큐레이션 룸으로 묶고, 테이스트메이커 코너와 개인 공간 '미 스페이스'를 두었다. 상품 태그 달기를 자기표현으로 풀었다."
+        },
+        {
+          "en": "Korean typography was made with MHTL; the page describes the look as warm, lighthearted and generous but does not name typefaces or colours.",
+          "ko": "한글 타이포그래피는 MHTL과 함께 작업했다. 케이스 스터디는 분위기를 따뜻하고 경쾌하며 넉넉하다고만 설명하고, 서체나 색상 이름은 밝히지 않는다."
+        },
+        {
+          "en": "The launch ran across campaigns built around gem collections, out-of-home billboards, pink shopping bags, live video streams in the app, editorial features and a show called Kill It, with ad films by Innocean.",
+          "ko": "출시는 보석 컬렉션을 중심으로 한 캠페인, 옥외 빌보드, 분홍색 쇼핑백, 앱 안 라이브 방송, 에디토리얼 콘텐츠, 'Kill It'이라는 쇼로 이어졌고, 광고 영상은 이노션이 만들었다."
+        }
+      ],
+      "images": [
+        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_OOH_01_2026-07-06-194923_qdud.png?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_MobileIcon.png?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_PinkBag_2026-07-06-185547_ckck.png?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/Pink_Bubble_Phone_0706.png?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/Boxes_Stacked_063026.png?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/HH_OOH_Billboard2_2026-07-06-185837_aizs.png?auto=format&q=90&fit=max&w=4040"
+      ],
+      "embed": true,
+      "lang": "en"
+    },
+    {
+      "id": "base-rays-waterfront",
+      "studio": "basedesign",
+      "brand": "Ray's Waterfront",
+      "title": "Ray's Waterfront",
+      "url": "https://www.basedesign.com/projects/rays-waterfront-2",
+      "source": null,
+      "headline": "A new chapter for a local Alaskan legend",
+      "headlineLang": "en",
+      "date": {
+        "published": null,
+        "basis": "The Base Design case study states no project year (only the footer's © 2026 and images uploaded 2026-06-12). BP&O covered it in June 2026 and The Brand Identity on 2026-10-12, both listed on Base's dated press page.",
+        "press": [
+          {
+            "outlet": "BP&O",
+            "date": "2026-06-18",
+            "url": "https://bpando.org/2026/06/18/base-design-rays-waterfront-seafood-branding/"
+          },
+          {
+            "outlet": "The Brand Identity",
+            "date": "2026-10-12",
+            "url": "https://the-brandidentity.com/project/the-idea-of-home-shapes-base-designs-identity-for-rays-waterfront"
+          }
+        ]
+      },
+      "firstSeen": "2026-12-28",
+      "sum": {
+        "en": "A refreshed identity for Ray's Waterfront, a family-run seafood restaurant in Seward, Alaska, built from its original neon sign and decades of family memorabilia.",
+        "ko": "알래스카 수어드의 가족 운영 해산물 식당 레이스 워터프런트의 아이덴티티를 새로 다듬었다. 원래 있던 네온사인과 수십 년간 쌓인 가족의 기념품에서 출발했다."
+      },
+      "context": {
+        "en": "Ray's Waterfront has sat on Resurrection Bay since 1988, founded by Ray and Leslie Simutis; their daughters Anna and Nina, now running it, wanted a refresh. BaseNYC avoided a generic makeover and drew on the restaurant's history to make an identity that feels current yet timeless for locals and visitors alike.",
+        "ko": "레이스 워터프런트는 1988년 레이와 레슬리 시무티스 부부가 리저렉션 만에 문을 연 식당으로, 지금은 운영을 이어받은 딸 애나와 니나가 새 단장을 원했다. BaseNYC는 흔한 리뉴얼을 피하고 식당의 역사를 끌어내, 동네 사람과 관광객 모두에게 지금 같으면서도 오래 갈 아이덴티티를 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "The logo is redrawn from the letterforms of the restaurant's old neon sign, with slightly sharpened edges, and extended into a family of lockups.",
+          "ko": "로고는 식당의 옛 네온사인 글자꼴을 바탕으로 모서리를 조금 날카롭게 다듬어 다시 그렸고, 여러 조합형 로고로 넓혔다."
+        },
+        {
+          "en": "A custom rope version of the logo ties the identity to the maritime setting.",
+          "ko": "밧줄로 만든 듯한 전용 로고 버전으로 바닷가 분위기를 담았다."
+        },
+        {
+          "en": "The visual system draws on home and family—patterns, tchotchkes and old family photos—so menus, print, the website and interiors feel like a scrapbook built over decades.",
+          "ko": "무늬, 자잘한 장식품, 옛 가족사진 등 집과 가족에서 가져온 요소로 메뉴, 인쇄물, 웹사이트, 실내를 꾸며 수십 년간 쌓인 스크랩북처럼 느끼게 했다."
+        },
+        {
+          "en": "Illustrations by Jake Foreman reinterpret everyday moments at the restaurant.",
+          "ko": "제이크 포먼의 일러스트가 식당의 일상적인 순간을 새롭게 그렸다."
+        },
+        {
+          "en": "Facade signage revives the big red neon channel letters on weathered shingles seen in 1980s family photos, produced by Seattle's National Sign Corp.",
+          "ko": "외관 간판은 1980년대 가족사진 속 낡은 널빤지 벽 위의 커다란 빨간 네온 채널 글자를 되살렸고, 시애틀의 내셔널 사인 코프가 제작했다."
+        },
+        {
+          "en": "Applications include printed pieces, postcards, coins and a new website; the page does not name typefaces or a colour palette.",
+          "ko": "인쇄물, 엽서, 코인, 새 웹사이트에 적용했다. 케이스 스터디에는 서체나 색상 팔레트 이름이 나오지 않는다."
+        }
+      ],
+      "images": [
+        "https://basedesign2.imgix.net/images/Ray4_2026-06-12-133316_rpia.png?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/Rays-Printed-Apps2_2026-06-12-133459_mdfw.jpg?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/Rays_Postcard1_2026-06-12-134358_cyvf.jpg?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/RaysWebsite_2026-06-12-140054_loub.png?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/Ray10_2026-06-12-140405_ujjp.jpg?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/RaysCoin_2026-06-12-140237_pkzm.png?auto=format&q=90&fit=max&w=4040",
+        "https://basedesign2.imgix.net/images/RaysRope.pmg_2026-06-12-141217_tezh.png?auto=format&q=90&fit=max&w=4040"
+      ],
+      "embed": true,
+      "lang": "en"
     },
     {
       "id": "base-kanal-centre-pompidou",
