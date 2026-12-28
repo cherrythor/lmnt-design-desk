@@ -210,7 +210,8 @@ function startVid(box) {
     const f = document.createElement('iframe');
     f.src = `https://player.vimeo.com/video/${encodeURIComponent(box.dataset.src)}?background=1&autoplay=1&muted=1&loop=1&dnt=1`;
     f.allow = 'autoplay; fullscreen; picture-in-picture'; f.tabIndex = -1; f.title = '';
-    f.addEventListener('load', () => setTimeout(() => box.classList.add('is-ready'), 900), { once: true });
+    // Reveal only once Vimeo reports real playback; an unavailable or blocked video never covers the cover image.
+    f.addEventListener('load', () => { try { ['play', 'playProgress', 'timeupdate'].forEach(ev => f.contentWindow.postMessage(JSON.stringify({ method: 'addEventListener', value: ev }), 'https://player.vimeo.com')); } catch (e) {} });
     box.appendChild(f); fitFrame(box);
   }
 }
@@ -219,6 +220,15 @@ function stopVid(box) {
   const v = box.querySelector('video'); if (v) v.pause();
   const f = box.querySelector('iframe'); if (f && f.contentWindow) f.contentWindow.postMessage('{"method":"pause"}', '*');
 }
+window.addEventListener('message', e => {
+  if (e.origin !== 'https://player.vimeo.com') return;
+  let d = e.data; if (typeof d === 'string') { try { d = JSON.parse(d); } catch (x) { return; } }
+  if (!d || !d.event) return;
+  const f = [...document.querySelectorAll('.vid iframe')].find(x => x.contentWindow === e.source); if (!f) return;
+  if (d.event === 'ready') ['play', 'playProgress', 'timeupdate'].forEach(ev => f.contentWindow.postMessage(JSON.stringify({ method: 'addEventListener', value: ev }), 'https://player.vimeo.com'));
+  else if (d.event === 'play' || d.event === 'playProgress' || d.event === 'timeupdate') f.parentElement.classList.add('is-ready');
+  else if (d.event === 'error') f.parentElement.classList.remove('is-ready');
+});
 const vidIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? startVid(e.target) : stopVid(e.target)), { threshold: 0.35 }) : null;
 function watchVids(root = document) { if (noMotion || !vidIO) return; root.querySelectorAll('.vid:not([data-w])').forEach(b => { b.dataset.w = '1'; vidIO.observe(b); }); }
 new MutationObserver(() => watchVids()).observe(document.body, { childList: true, subtree: true });
