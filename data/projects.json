@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "target": {
     "total": 72,
     "asiaPerStudio": 4
@@ -23,7 +23,8 @@
       "work": "https://koto.com/work",
       "short": "Koto",
       "color": "#FFF4A8",
-      "order": "curated"
+      "order": "curated",
+      "note": "Curated grid with no dates on cards; year shown on each project page (e.g. AWS 2026, Amazon 2025). Amazon (2025) sits at #2 but is not in the file (2026-12-31)."
     },
     {
       "id": "wolffolins",
@@ -83,7 +84,7 @@
       "short": "Mother",
       "color": "#CCF0EE",
       "order": "curated",
-      "note": "Homepage list not chronological: now MLB, Keen (Sept 2026 launch, newly 2nd), Fhirst (2025), M&S, Purple Garden (2026), MarketWatch, Brooklyn Org (2026-12-28)."
+      "note": "Homepage list not chronological: MLB, Keen (Sept 2026), Fhirst (2025), M&S, Purple Garden (2026), MarketWatch, Brooklyn Org. /work grid: MLB, Purple Garden, M&S, Keen, Ozen (Jul 2026), USDC (Apr 2026)... (2026-12-31)."
     },
     {
       "id": "redantler",
@@ -93,7 +94,7 @@
       "short": "Red Antler",
       "color": "#FFC8BF",
       "order": "curated",
-      "note": "Full work index is at https://www.redantler.com/branding (50 projects, no dates). Curated: Albert, Figure, Elm on top of /branding; homepage featured list now led by BAM Labs (2026-12-24)."
+      "note": "Full work index is at https://www.redantler.com/branding (50 projects, no dates); top: Albert, Figure, Elm. Homepage featured (campaigns + brands): BAM Labs, Elm, Daydream, Knix, Figure, Ramp, Albert Campaign (fall 2026), McKinsey, ICAT, Gatorade, Hinge, Cotopaxi; Webbys no longer featured (2026-12-31)."
     },
     {
       "id": "plusx",
@@ -141,7 +142,8 @@
       "work": "https://studiofnt.com/Projects",
       "short": "studio fnt",
       "color": "#E4E4E0",
-      "order": "newest-first"
+      "order": "newest-first",
+      "note": "/Projects grid is JS-rendered; sitemap.xml lists pages in creation order, and its newest entries come last (2026-12-31)."
     },
     {
       "id": "named",
@@ -170,8 +172,8 @@
       "work": "https://okgocorp.com/works",
       "short": "OKGO",
       "color": "#FFE3E3",
-      "order": "newest-first",
-      "note": "Mostly newest-first, but undated Korean Street Market and Wellness Kit now sit above the 2026 projects (2026-12-17)."
+      "order": "curated",
+      "note": "Not strictly newest-first: undated or older items (Hanwha VIP KIT with a 2025 award, Korean Street Market, Wellness Kit) sit above the 2026 projects; new additions appear at the top (2026-12-31)."
     },
     {
       "id": "basedesign",
@@ -2277,6 +2279,125 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "fnt-secret-christmas-station-2026",
+      "studio": "fnt",
+      "brand": "Culture Station Seoul 284 · KCDF",
+      "title": "Secret Christmas Station 2026",
+      "url": "https://studiofnt.com/Secret-Christmas-Station-2026",
+      "source": null,
+      "headline": null,
+      "headlineLang": null,
+      "date": {
+        "published": "2026-12",
+        "basis": "The studio page gives the year as December 2026 (event ran 18–20 December 2026).",
+        "press": []
+      },
+      "firstSeen": "2026-12-31",
+      "sum": {
+        "en": "Graphics and merchandise for the third Secret Christmas Station market, built around the old Seoul Station clock given a face.",
+        "ko": "세 번째 시크릿 크리스마스 스테이션 마켓의 그래픽과 굿즈. 옛 서울역 시계에 얼굴을 그려 넣은 것이 중심이다."
+      },
+      "context": {
+        "en": "Secret Christmas Station is a Christmas market presented by the Korea Craft & Design Foundation and run by TWL. Its third edition took place at Culture Station Seoul 284 on 18–20 December 2026 and drew about 30,000 visitors. studio fnt designed the graphics and merchandise with French illustrator Manon Cezaro.",
+        "ko": "시크릿 크리스마스 스테이션은 한국공예디자인문화진흥원이 주최하고 TWL이 기획·운영하는 크리스마스 마켓이다. 세 번째 행사는 2026년 12월 18~20일 문화역서울284에서 열렸고 약 3만 명이 찾았다. studio fnt가 프랑스 일러스트레이터 마농 세자로와 함께 그래픽과 굿즈를 디자인했다."
+      },
+      "decisions": [
+        {
+          "en": "The old Seoul Station clock is given a face and surrounded by elves, ghosts, a cat and other figures.",
+          "ko": "옛 서울역 시계에 얼굴을 주고, 그 둘레에 요정, 유령, 고양이 같은 캐릭터를 배치했다."
+        },
+        {
+          "en": "Rough brushstrokes and offhand but tender faces hint at the 'secret' in the name rather than standard Christmas cheer.",
+          "ko": "거친 붓질과 무심하지만 다정한 표정으로, 흔한 크리스마스 분위기보다 이름 속 ‘비밀’을 드러냈다."
+        },
+        {
+          "en": "Illustration by French illustrator Manon Cezaro.",
+          "ko": "일러스트는 프랑스 일러스트레이터 마농 세자로가 맡았다."
+        },
+        {
+          "en": "Graphics run across online and offline promotion, including bus ads, and spatial graphics in the venue.",
+          "ko": "그래픽은 버스 광고를 포함한 온·오프라인 홍보물과 행사장 공간 그래픽으로 이어졌다."
+        },
+        {
+          "en": "Official merchandise includes a clock, cups and socks.",
+          "ko": "공식 굿즈로 시계, 컵, 양말을 만들었다."
+        }
+      ],
+      "images": [
+        "https://freight.cargo.site/t/original/i/145a61e483118be5c75143742f62e0bedd9125dc25a2f9f3f2e0c7b66b5427ef/web__1_min.jpg",
+        "https://freight.cargo.site/t/original/i/551c9a4b7d98345747f413f5a33f4657a34640615316dc36629e01134b5e0afd/web_DSC00176.jpg",
+        "https://freight.cargo.site/t/original/i/fdbce08401a912251348b90217e55fcb7a04a12b0c4d20b45d414126097442ea/web__2.jpg",
+        "https://freight.cargo.site/t/original/i/cb551dd0dfd99dd7dcc1189a9078c6a1165aa10381a60d4352f556bc185b0bb0/web__24.jpg",
+        "https://freight.cargo.site/t/original/i/1c1b12fb1ed5a51075e798c4b9bd6c35b2bc04fb062160e27286fc77f90e962e/web_LSA06004_min.jpg",
+        "https://freight.cargo.site/t/original/i/7e3528a57419178b9ba6e5c6b7170f11856a6b27b8ee398b8ee15a05e89101cf/web_DSC00320.jpg",
+        "https://freight.cargo.site/t/original/i/fa598bff8e280f78b7bb525ca297b9cc5e1ddea0f96771ccfaa0e42fec755891/web_DSC00437.jpg"
+      ],
+      "video": {
+        "type": "vimeo",
+        "id": "1257746978",
+        "ratio": 1.775
+      },
+      "embed": true,
+      "lang": "en"
+    },
+    {
+      "id": "fnt-seoul-record-fair-15",
+      "studio": "fnt",
+      "brand": "Seoul Record Fair",
+      "title": "15th Seoul Record Fair",
+      "url": "https://studiofnt.com/15th-Seoul-Record-Fair",
+      "source": null,
+      "headline": null,
+      "headlineLang": null,
+      "date": {
+        "published": "2026-10",
+        "basis": "The studio page gives the year as October 2026.",
+        "press": []
+      },
+      "firstSeen": "2026-12-31",
+      "sum": {
+        "en": "For the 15th Seoul Record Fair, fifteen black discs, one per edition, are stacked into a single mountain-like form.",
+        "ko": "제15회 서울레코드페어를 위해, 회차마다 하나씩 열다섯 장의 검은 레코드를 산처럼 겹쳐 하나의 형태로 만들었다."
+      },
+      "context": {
+        "en": "Seoul Record Fair brings record labels, musicians and fans together, and studio fnt has shaped its visual language since 2011. Each year the design starts from the black disc and its fine grooves.",
+        "ko": "서울레코드페어는 음반사, 음악가, 팬이 만나는 행사로, studio fnt가 2011년부터 시각 언어를 만들어 왔다. 해마다 검은 레코드판과 그 가는 홈에서 디자인을 시작한다."
+      },
+      "decisions": [
+        {
+          "en": "Fifteen discs, one for each edition, are stacked into one form.",
+          "ko": "회차마다 한 장씩, 열다섯 장의 레코드를 하나로 겹쳤다."
+        },
+        {
+          "en": "The overlapping arcs read as a range of peaks, loosely recalling the Joseon court painting Irworobongdo.",
+          "ko": "겹친 호들이 산봉우리처럼 보이도록 해 조선 궁중 회화 ‘일월오봉도’를 느슨하게 떠올리게 했다."
+        },
+        {
+          "en": "The record grooves run down like the painting's waterfalls.",
+          "ko": "레코드의 홈이 그림 속 폭포처럼 흘러내린다."
+        },
+        {
+          "en": "Motion design by Soojin Chae extends the poster into a moving version.",
+          "ko": "채수진의 모션 디자인으로 포스터를 움직이는 버전으로 확장했다."
+        }
+      ],
+      "images": [
+        "https://freight.cargo.site/t/original/i/d5cec4036ccb19cd1e687437f2a8650671c307c101f8b1b2e19235ec458e8781/web_DSC08310.jpg",
+        "https://freight.cargo.site/t/original/i/551285cefe3a45df2d680dd58658fdf8c5b1fee78af9b830f0d62604ab08f05e/web_DSC00172.jpg",
+        "https://freight.cargo.site/t/original/i/5c0378a3b98676647c973050671a0b26532c8d298a5876e960a090166c406841/web_DSC00174.jpg",
+        "https://freight.cargo.site/t/original/i/a560bf04f143be63aa4f29c56174af0d3c0edb3754ff1ab5e5d3b2551383f0be/web_DSC00178.jpg",
+        "https://freight.cargo.site/t/original/i/87dbe14e3d88e908405133bee3a40683afcb4b9e88d084f2ee231f6ab5ec08c4/web_DSC08287.jpg",
+        "https://freight.cargo.site/t/original/i/8ee67032c4009d3621393aee5976a02806cf31e501131fd4bd8a9e80db3145d6/web_DSC08275.jpg"
+      ],
+      "video": {
+        "type": "vimeo",
+        "id": "1257762998",
+        "ratio": 1.775
+      },
+      "embed": true,
+      "lang": "en"
+    },
+    {
       "id": "fnt-public-design-festival-2026",
       "studio": "fnt",
       "brand": "KCDF",
@@ -2381,108 +2502,6 @@
         "https://freight.cargo.site/w/2000/q/94/i/e30aab564bcd446faebbd30b7fcaef09f206789df84d35abc4804a2c86575d5c/web_DSC07883.jpg",
         "https://freight.cargo.site/w/2000/q/94/i/2fcf710442bcc23e43b84fc77acc792d30f59e666766120b860a6c65d801890e/web_63_ap04.jpg",
         "https://freight.cargo.site/w/2000/q/94/i/971f9ead9bdbbc7e67f1edaf54b24e0e531192f6a63a0eb1f6505968ea4e91bf/web_DSC00025.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": null,
-      "headlineLang": null,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "fnt-galaxy-watch",
-      "studio": "fnt",
-      "brand": "Samsung Electronics",
-      "title": "Galaxy Watch Face — Heritage Classic",
-      "titleKo": "갤럭시 워치 페이스 헤리티지 클래식",
-      "url": "https://studiofnt.com/Samsung-Galaxy-Watch-Face-Heritage-Classic",
-      "date": {
-        "published": "2025-07",
-        "basis": "Year field on the studio fnt project page (July 2025)",
-        "press": []
-      },
-      "sum": {
-        "en": "A Galaxy Watch 8 face that brings guilloché dials and a sun-and-moon complication onto a screen.",
-        "ko": "갤럭시 워치8 화면 위에 기요셰 다이얼과 해·달 컴플리케이션을 옮겼다."
-      },
-      "context": {
-        "en": "studio fnt designed the Heritage Classic watch face for the Galaxy Watch 8 series, aiming to recreate the depth and tactility of traditional luxury watches in a digital environment. Interaction design was by Samsung Electronics.",
-        "ko": "스튜디오 fnt가 갤럭시 워치8 시리즈의 ‘헤리티지 클래식’ 워치 페이스를 디자인했다. 전통 고급 시계의 깊이와 촉감을 디지털 화면에서 되살리는 것이 목표였다. 인터랙션 디자인은 삼성전자가 맡았다."
-      },
-      "decisions": [
-        {
-          "en": "An all-over guilloché pattern brings the sheen, depth and light-scattering texture of high-end watchmaking to the dial.",
-          "ko": "다이얼 전체에 기요셰 패턴을 넣어 고급 시계의 광택·깊이·빛 번짐을 화면에 옮겼다."
-        },
-        {
-          "en": "A Day & Night complication shows the sun and moon moving across 24 hours.",
-          "ko": "Day & Night 컴플리케이션이 24시간 동안 해와 달의 움직임을 보여준다."
-        },
-        {
-          "en": "Shows the rhythm of the day, not just the time — linking analogue feel and smart display.",
-          "ko": "시간만이 아니라 하루의 리듬을 전하며 아날로그 감성과 스마트 디스플레이를 잇는다."
-        }
-      ],
-      "images": [
-        "https://freight.cargo.site/w/2000/q/94/i/4b1a5cca6354c93beda1ab751fd71b9d4d7eb8952880d328abc3ccb942063b40/web_DSC00026_alter.jpg",
-        "https://freight.cargo.site/w/2000/q/94/i/8448ce91309ba045dfecdb531907ef42c4c92b124cf1b7253a29f9995c4c6d2d/galaxy-watch-face-2025_portfolio-03.jpg",
-        "https://freight.cargo.site/w/2000/q/94/i/c1213f87dd98e92a01b78cd48e996a7130f9738d654cf59e5268da0bef24dc5d/galaxy-watch-face-2025_portfolio-04.jpg",
-        "https://freight.cargo.site/w/2000/q/94/i/6568e1ab763c13aee73b546cb1eab87fbbb3dd22a62a7173e054da6e9396b8b3/galaxy-watch-face-2025_portfolio-07.jpg",
-        "https://freight.cargo.site/w/2000/q/94/i/bfb5fa93728bad7bc1644cb7894ce5a34c892c57721576754b332c55f1205bad/web_DSC00136.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": null,
-      "headlineLang": null,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "fnt-juno-hair",
-      "studio": "fnt",
-      "brand": "Juno Hair",
-      "title": "Juno Hair",
-      "titleKo": "준오헤어",
-      "url": "https://studiofnt.com/Juno-Hair",
-      "date": {
-        "published": "2025-09",
-        "basis": "Year field on the studio fnt project page (September 2025)",
-        "press": []
-      },
-      "sum": {
-        "en": "Korea’s largest salon chain drops “pretty and luxurious” for a sturdy sans wordmark and a motif drawn from hair’s flow.",
-        "ko": "국내 최대 미용실 브랜드가 ‘예쁘고 고급스러운’ 공식을 버리고, 단단한 산세리프와 머릿결의 흐름을 모티프로 삼았다."
-      },
-      "context": {
-        "en": "Juno Hair, Korea’s largest hair salon brand, is expanding abroad and needed to redefine its awareness and positioning. studio fnt redesigned the visual system from the ground up — logo, typography, colour and graphic motifs — as one identity across many touchpoints.",
-        "ko": "국내 최대 헤어살롱 브랜드 준오헤어가 해외 확장을 앞두고 브랜드 인지도와 포지셔닝을 다시 정의해야 했다. 스튜디오 fnt는 로고·서체·컬러·그래픽 모티프까지 시각 체계를 처음부터 다시 만들어, 다양한 접점에서 일관되게 쓰이는 아이덴티티를 구축했다."
-      },
-      "decisions": [
-        {
-          "en": "The design language starts from the texture of hair and the direction of a stylist’s hands.",
-          "ko": "디자인 언어는 머리카락의 겹진 질감과 스타일리스트 손이 만드는 방향성에서 출발했다."
-        },
-        {
-          "en": "Key motif: a gently flowing curve that also suggests concentrated inner energy, built to vary across media.",
-          "ko": "핵심 모티프는 부드럽게 흐르면서 안쪽으로 모인 에너지를 담은 곡선으로, 매체마다 변주할 수 있게 짰다."
-        },
-        {
-          "en": "The wordmark is a declarative, robust sans serif — away from the beauty industry’s “pretty and luxurious” formula.",
-          "ko": "워드마크는 뷰티 업계의 ‘예쁘고 고급스러운’ 공식 대신 단호하고 단단한 산세리프다."
-        },
-        {
-          "en": "Details such as the mirrored J and r and the curved junction of u and n add flexibility and refinement.",
-          "ko": "J와 r의 대칭 관계, u와 n의 곡선 연결 같은 디테일로 유연함과 세련미를 더했다."
-        },
-        {
-          "en": "Also reflects “endless innovation” through Juno Academy education and partnerships at home and abroad.",
-          "ko": "Juno 아카데미 교육과 국내외 협업으로 이어지는 ‘끝없는 혁신’도 함께 담았다."
-        }
-      ],
-      "images": [
-        "https://freight.cargo.site/w/2000/q/94/i/50a2c59c83cb260a4b969c84a79650ecb636d5cc35437276602459b9db32a5e8/RGB_1_DSC01215.jpg",
-        "https://freight.cargo.site/w/2000/q/75/i/e86d15ad4e44ecc2c6284ca6507944a6c4c0c80117021fe4a39e09e46f3b0eb0/RGB_0-3_logo.jpg",
-        "https://freight.cargo.site/w/2000/q/94/i/50274e760018475d184722e303f893ec8a88582959fcc5a48486530b631a15e4/RGB_2_DSC01194.jpg",
-        "https://freight.cargo.site/w/2000/q/94/i/ca188874bc59b9e3a93fac2d27f4214a648e0fe4803b8234e490105033c38482/RGB_3_DSC05412.jpg",
-        "https://freight.cargo.site/w/2000/q/94/i/f48d931376555595d9dcbbb51518fc0a5bf449cf322e21a5931de401c0e26963/RGB_6_DSC05394_alter.jpg"
       ],
       "embed": true,
       "lang": "en",
@@ -3120,6 +3139,63 @@
       "lang": "ko"
     },
     {
+      "id": "okgo-hanwha-vip-kit",
+      "studio": "okgo",
+      "brand": "Hanwha General Insurance",
+      "title": "Hanwha General Insurance VIP KIT",
+      "url": "https://okgocorp.com/works/amc3ljh32cjehe7djg8p69s0",
+      "source": null,
+      "headline": null,
+      "headlineLang": null,
+      "date": {
+        "published": null,
+        "basis": "The page has no project date; the only year shown is 2025, next to a K-Design Award Gold Winner credit, which is an award year and not a publish date.",
+        "press": []
+      },
+      "firstSeen": "2026-12-31",
+      "sum": {
+        "en": "A 'Rest in Orbit' VIP kit for Hanwha General Insurance: tea, a ceramic cup and incense in packaging that turns into a tray.",
+        "ko": "한화손해보험의 ‘Rest in Orbit’ VIP 키트. 찻잔과 차, 인센스를 담은 패키지가 그대로 트레이가 된다."
+      },
+      "context": {
+        "en": "Hanwha General Insurance wants to be a 'Wellness Partner' that gives more than insurance, with a focus on women's well-being. STUDIO OKGO designed a kit meant as a ritual object for pausing and recharging in daily life. The page lists a 2025 K-Design Award Gold.",
+        "ko": "한화손해보험은 보험을 넘어 삶을 돌보는 ‘웰니스 파트너’를 지향하며, 특히 여성의 웰빙에 주목한다. 스튜디오 오케이고는 일상에서 잠시 멈추고 재충전하는 의식용 오브제로 이 키트를 만들었다. 2025 K-디자인 어워드 골드를 받았다."
+      },
+      "decisions": [
+        {
+          "en": "Concept 'Rest in Orbit': the kit is framed as a ritual object for rest.",
+          "ko": "‘Rest in Orbit’ 콘셉트로, 키트를 쉼을 위한 의식용 오브제로 설정했다."
+        },
+        {
+          "en": "Contents: a ceramic teacup, curated tea blends, palo santo incense with matches and a guide leaflet.",
+          "ko": "구성품은 도자기 찻잔, 블렌딩 차, 팔로산토 인센스와 성냥, 가이드 리플릿이다."
+        },
+        {
+          "en": "The packaging becomes a working tray.",
+          "ko": "패키지가 그대로 쓸 수 있는 트레이가 된다."
+        },
+        {
+          "en": "Form draws on the Korean soban low table, described as 'mindfulness furniture'.",
+          "ko": "한국의 소반에서 형태를 가져와 ‘마음챙김 가구’로 풀었다."
+        },
+        {
+          "en": "A QR code links to Hanwha's meditation platform, joining the physical kit to a digital touchpoint.",
+          "ko": "QR 코드로 한화의 명상 플랫폼에 연결해 실물 키트와 디지털 접점을 이었다."
+        }
+      ],
+      "images": [
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Hanwha_Portfolio_Behance_Version_52_c7e5a40841.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Hanwha_Portfolio_Behance_Version_51_790632a6ad.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/07_d293486f24.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/04_07c940205e.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/05_e7b2956ad0.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/03_3ad39c13c0.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/08_7409539712.jpg"
+      ],
+      "embed": true,
+      "lang": "en"
+    },
+    {
       "id": "okgo-ea-fc-mobile-event",
       "studio": "okgo",
       "brand": "EA SPORTS FC Mobile",
@@ -3224,58 +3300,6 @@
         "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/3_d8f57afae2.png",
         "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/4_5092426876.png",
         "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/5_9bb2df18e4.png"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": null,
-      "headlineLang": null,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "okgo-hanwha-wellness",
-      "studio": "okgo",
-      "brand": "Hanwha General Insurance",
-      "title": "Hanwha General Insurance Wellness Kit",
-      "titleKo": "한화손해보험 웰니스 키트",
-      "url": "https://okgocorp.com/works/xhwwgcebbplzi8p699p5tudc",
-      "date": {
-        "published": null,
-        "basis": "STUDIO OKGO project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "A rest kit for parents caring for hospitalised children, down to a pillow sized for the carer’s bed.",
-        "ko": "입원한 아이 곁을 지키는 보호자를 위한 휴식 키트. 보호자 침대 크기에 맞춘 베개까지."
-      },
-      "context": {
-        "en": "With Hanwha General Insurance, STUDIO OKGO designed “Voices for Long Nights”, a wellness kit for caregivers who stay beside hospitalised children around the clock and keep putting off their own rest. It creates small moments of rest and self-care inside the hospital.",
-        "ko": "스튜디오 오케이고가 한화손해보험과 함께, 입원한 아이 곁을 24시간 지키느라 자기 휴식을 미루는 보호자를 위한 웰니스 키트 ‘Voices for Long Nights’를 만들었다. 병원 안에서 짧은 휴식과 자기 돌봄의 순간을 만들어 준다."
-      },
-      "decisions": [
-        {
-          "en": "A pillow tailored to the dimensions of a caregiver’s hospital bed, plus eye mask and earplugs.",
-          "ko": "보호자용 병원 침대 치수에 맞춘 베개, 안대, 귀마개."
-        },
-        {
-          "en": "An aroma roll-on and gua sha comb for moments of sensory relaxation.",
-          "ko": "아로마 롤온과 괄사 빗으로 감각적인 이완을 돕는다."
-        },
-        {
-          "en": "An NFC-enabled voicebook plays encouragement from caregivers who walked a similar path.",
-          "ko": "NFC 보이스북으로 비슷한 길을 걸어온 보호자들의 응원 메시지를 들려준다."
-        },
-        {
-          "en": "Packaging and UX follow the moments of a caregiver’s day — resting, closing the eyes, softening noise, releasing tension.",
-          "ko": "패키지와 사용 경험을 보호자의 하루 순간(기대기, 눈 감기, 소음 줄이기, 긴장 풀기)에 맞춰 설계했다."
-        }
-      ],
-      "images": [
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/01_10f0aaf99a.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/02_fe3f6b7a1d.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/03_2f91f2412a.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/04_1_c89a4c0adb.png",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/05_1_8dec788fec.jpg",
-        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/09_1_27f3dfca9c.png"
       ],
       "embed": true,
       "lang": "en",
@@ -4211,6 +4235,27 @@
       "url": "https://www.tomandnick.com/portfolio",
       "status": "coming soon",
       "seen": "2026-12-10"
+    },
+    {
+      "studio": "saffron",
+      "title": "Proxity (Expo Real stand)",
+      "url": "https://saffron-consultants.com/journal/proxity-a-distinctive-presence-designed-for-connection",
+      "status": "studio journal post only (2026-10-14), no case study on /work yet",
+      "seen": "2026-12-31"
+    },
+    {
+      "studio": "redantler",
+      "title": "Small Wonder",
+      "url": "https://www.redantler.com/branding",
+      "status": "press only, studio page not yet published (Dieline, 2026-12-18)",
+      "seen": "2026-12-31"
+    },
+    {
+      "studio": "redantler",
+      "title": "Albert: All Over It",
+      "url": "https://www.redantler.com/work/albert-campaign",
+      "status": "live page with video spots only and no still images; held until an official still is available",
+      "seen": "2026-12-31"
     }
   ]
 }
